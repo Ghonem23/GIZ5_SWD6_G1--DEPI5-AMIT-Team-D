@@ -1,0 +1,1251 @@
+timeStamp,elapsed,label,responseCode,responseMessage,threadName,dataType,success,failureMessage,bytes,sentBytes,grpThreads,allThreads,URL,Latency,IdleTime,Connect
+1796600841113,83,POST Login,200,,Thread Group 1-1,text,true,,1157,232,1,1,http://localhost:8080/api/auth/login,82,0,3
+1796600841196,7,GET Patients,200,,Thread Group 1-1,text,true,,3346,427,1,1,http://localhost:8080/api/patients,7,0,0
+1796600841204,7,GET Doctors,200,,Thread Group 1-1,text,true,,1891,426,1,1,http://localhost:8080/api/doctors,7,0,0
+1796600841212,9,GET Patient Appointments,200,,Thread Group 1-1,text,true,,1828,441,1,1,http://localhost:8080/api/appointments/patient/1,9,0,0
+1796600841221,8,GET Patient Invoices,200,,Thread Group 1-1,text,true,,663,445,1,1,http://localhost:8080/api/billing/invoices/patient/1,8,0,0
+1796600841230,72,POST Login,200,,Thread Group 1-1,text,true,,1157,232,1,1,http://localhost:8080/api/auth/login,72,0,0
+1796600841303,7,GET Patients,200,,Thread Group 1-1,text,true,,3346,427,1,1,http://localhost:8080/api/patients,7,0,0
+1796600841310,8,GET Doctors,200,,Thread Group 1-1,text,true,,1891,426,1,1,http://localhost:8080/api/doctors,8,0,0
+1796600841318,9,GET Patient Appointments,200,,Thread Group 1-1,text,true,,1828,441,1,1,http://localhost:8080/api/appointments/patient/1,9,0,0
+1796600841328,7,GET Patient Invoices,200,,Thread Group 1-1,text,true,,663,445,1,1,http://localhost:8080/api/billing/invoices/patient/1,7,0,0
+1796600841336,75,POST Login,200,,Thread Group 1-1,text,true,,1157,232,1,1,http://localhost:8080/api/auth/login,75,0,0
+1796600841411,9,GET Patients,200,,Thread Group 1-1,text,true,,3346,427,1,1,http://localhost:8080/api/patients,9,0,0
+1796600841421,9,GET Doctors,200,,Thread Group 1-1,text,true,,1891,426,1,1,http://localhost:8080/api/doctors,9,0,0
+1796600841430,10,GET Patient Appointments,200,,Thread Group 1-1,text,true,,1828,441,1,1,http://localhost:8080/api/appointments/patient/1,10,0,0
+1796600841441,7,GET Patient Invoices,200,,Thread Group 1-1,text,true,,663,445,1,1,http://localhost:8080/api/billing/invoices/patient/1,7,0,0
+1796600841449,78,POST Login,200,,Thread Group 1-1,text,true,,1157,232,2,2,http://localhost:8080/api/auth/login,78,0,0
+1796600841527,7,GET Patients,200,,Thread Group 1-1,text,true,,3346,427,2,2,http://localhost:8080/api/patients,6,0,0
+1796600841534,6,GET Doctors,200,,Thread Group 1-1,text,true,,1891,426,2,2,http://localhost:8080/api/doctors,6,0,0
+1796600841541,8,GET Patient Appointments,200,,Thread Group 1-1,text,true,,1828,441,2,2,http://localhost:8080/api/appointments/patient/1,8,0,0
+1796600841550,7,GET Patient Invoices,200,,Thread Group 1-1,text,true,,663,445,2,2,http://localhost:8080/api/billing/invoices/patient/1,7,0,0
+1796600841515,82,POST Login,200,,Thread Group 1-2,text,true,,1157,232,2,2,http://localhost:8080/api/auth/login,82,0,2
+1796600841598,7,GET Patients,200,,Thread Group 1-2,text,true,,3346,427,2,2,http://localhost:8080/api/patients,7,0,0
+1796600841605,7,GET Doctors,200,,Thread Group 1-2,text,true,,1891,426,2,2,http://localhost:8080/api/doctors,7,0,0
+1796600841612,9,GET Patient Appointments,200,,Thread Group 1-2,text,true,,1828,441,2,2,http://localhost:8080/api/appointments/patient/1,8,0,0
+1796600841621,6,GET Patient Invoices,200,,Thread Group 1-2,text,true,,663,445,2,2,http://localhost:8080/api/billing/invoices/patient/1,6,0,0
+1796600841558,74,POST Login,200,,Thread Group 1-1,text,true,,1157,232,2,2,http://localhost:8080/api/auth/login,74,0,0
+1796600841633,6,GET Patients,200,,Thread Group 1-1,text,true,,3346,427,2,2,http://localhost:8080/api/patients,6,0,0
+1796600841639,7,GET Doctors,200,,Thread Group 1-1,text,true,,1891,426,2,2,http://localhost:8080/api/doctors,7,0,0
+1796600841646,10,GET Patient Appointments,200,,Thread Group 1-1,text,true,,1828,441,2,2,http://localhost:8080/api/appointments/patient/1,10,0,0
+1796600841656,8,GET Patient Invoices,200,,Thread Group 1-1,text,true,,663,445,2,2,http://localhost:8080/api/billing/invoices/patient/1,8,0,0
+1796600841628,76,POST Login,200,,Thread Group 1-2,text,true,,1157,232,2,2,http://localhost:8080/api/auth/login,76,0,0
+1796600841705,7,GET Patients,200,,Thread Group 1-2,text,true,,3346,427,2,2,http://localhost:8080/api/patients,7,0,0
+1796600841713,6,GET Doctors,200,,Thread Group 1-2,text,true,,1891,426,2,2,http://localhost:8080/api/doctors,6,0,0
+1796600841719,8,GET Patient Appointments,200,,Thread Group 1-2,text,true,,1828,441,2,2,http://localhost:8080/api/appointments/patient/1,8,0,0
+1796600841727,7,GET Patient Invoices,200,,Thread Group 1-2,text,true,,663,445,2,2,http://localhost:8080/api/billing/invoices/patient/1,7,0,0
+1796600841664,76,POST Login,200,,Thread Group 1-1,text,true,,1157,232,2,2,http://localhost:8080/api/auth/login,76,0,0
+1796600841740,7,GET Patients,200,,Thread Group 1-1,text,true,,3346,427,2,2,http://localhost:8080/api/patients,7,0,0
+1796600841748,6,GET Doctors,200,,Thread Group 1-1,text,true,,1891,426,2,2,http://localhost:8080/api/doctors,6,0,0
+1796600841755,10,GET Patient Appointments,200,,Thread Group 1-1,text,true,,1828,441,2,2,http://localhost:8080/api/appointments/patient/1,10,0,0
+1796600841766,6,GET Patient Invoices,200,,Thread Group 1-1,text,true,,663,445,2,2,http://localhost:8080/api/billing/invoices/patient/1,6,0,0
+1796600841735,75,POST Login,200,,Thread Group 1-2,text,true,,1157,232,2,2,http://localhost:8080/api/auth/login,75,0,0
+1796600841810,8,GET Patients,200,,Thread Group 1-2,text,true,,3346,427,2,2,http://localhost:8080/api/patients,8,0,0
+1796600841818,6,GET Doctors,200,,Thread Group 1-2,text,true,,1891,426,2,2,http://localhost:8080/api/doctors,6,0,0
+1796600841825,9,GET Patient Appointments,200,,Thread Group 1-2,text,true,,1828,441,2,2,http://localhost:8080/api/appointments/patient/1,9,0,0
+1796600841835,7,GET Patient Invoices,200,,Thread Group 1-2,text,true,,663,445,2,2,http://localhost:8080/api/billing/invoices/patient/1,7,0,0
+1796600841773,75,POST Login,200,,Thread Group 1-1,text,true,,1157,232,2,2,http://localhost:8080/api/auth/login,75,0,0
+1796600841849,8,GET Patients,200,,Thread Group 1-1,text,true,,3346,427,2,2,http://localhost:8080/api/patients,8,0,0
+1796600841857,8,GET Doctors,200,,Thread Group 1-1,text,true,,1891,426,2,2,http://localhost:8080/api/doctors,8,0,0
+1796600841866,8,GET Patient Appointments,200,,Thread Group 1-1,text,true,,1828,441,2,2,http://localhost:8080/api/appointments/patient/1,8,0,0
+1796600841875,6,GET Patient Invoices,200,,Thread Group 1-1,text,true,,663,445,2,2,http://localhost:8080/api/billing/invoices/patient/1,6,0,0
+1796600841843,78,POST Login,200,,Thread Group 1-2,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,78,0,0
+1796600841922,8,GET Patients,200,,Thread Group 1-2,text,true,,3346,427,3,3,http://localhost:8080/api/patients,8,0,0
+1796600841931,7,GET Doctors,200,,Thread Group 1-2,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,7,0,0
+1796600841939,9,GET Patient Appointments,200,,Thread Group 1-2,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,9,0,0
+1796600841949,7,GET Patient Invoices,200,,Thread Group 1-2,text,true,,663,445,3,3,http://localhost:8080/api/billing/invoices/patient/1,7,0,0
+1796600841881,83,POST Login,200,,Thread Group 1-1,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,83,0,0
+1796600841964,7,GET Patients,200,,Thread Group 1-1,text,true,,3346,427,3,3,http://localhost:8080/api/patients,7,0,0
+1796600841972,7,GET Doctors,200,,Thread Group 1-1,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,7,0,0
+1796600841979,9,GET Patient Appointments,200,,Thread Group 1-1,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,9,0,0
+1796600841988,8,GET Patient Invoices,200,,Thread Group 1-1,text,true,,663,445,3,3,http://localhost:8080/api/billing/invoices/patient/1,8,0,0
+1796600841913,92,POST Login,200,,Thread Group 1-3,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,92,0,2
+1796600842006,7,GET Patients,200,,Thread Group 1-3,text,true,,3346,427,3,3,http://localhost:8080/api/patients,7,0,0
+1796600842014,8,GET Doctors,200,,Thread Group 1-3,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,7,0,0
+1796600842022,10,GET Patient Appointments,200,,Thread Group 1-3,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,9,0,0
+1796600842032,8,GET Patient Invoices,200,,Thread Group 1-3,text,true,,663,445,3,3,http://localhost:8080/api/billing/invoices/patient/1,8,0,0
+1796600841956,89,POST Login,200,,Thread Group 1-2,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,89,0,0
+1796600842046,7,GET Patients,200,,Thread Group 1-2,text,true,,3346,427,3,3,http://localhost:8080/api/patients,7,0,0
+1796600842053,8,GET Doctors,200,,Thread Group 1-2,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,8,0,0
+1796600842062,11,GET Patient Appointments,200,,Thread Group 1-2,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,11,0,0
+1796600842074,8,GET Patient Invoices,200,,Thread Group 1-2,text,true,,663,445,3,3,http://localhost:8080/api/billing/invoices/patient/1,8,0,0
+1796600841996,96,POST Login,200,,Thread Group 1-1,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,96,0,0
+1796600842092,9,GET Patients,200,,Thread Group 1-1,text,true,,3346,427,3,3,http://localhost:8080/api/patients,9,0,0
+1796600842101,9,GET Doctors,200,,Thread Group 1-1,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,9,0,0
+1796600842111,13,GET Patient Appointments,200,,Thread Group 1-1,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,11,0,0
+1796600842124,10,GET Patient Invoices,200,,Thread Group 1-1,text,true,,663,445,3,3,http://localhost:8080/api/billing/invoices/patient/1,10,0,0
+1796600842040,103,POST Login,200,,Thread Group 1-3,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,102,0,0
+1796600842143,16,GET Patients,200,,Thread Group 1-3,text,true,,3346,427,3,3,http://localhost:8080/api/patients,15,0,0
+1796600842160,10,GET Doctors,200,,Thread Group 1-3,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,10,0,0
+1796600842171,15,GET Patient Appointments,200,,Thread Group 1-3,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,15,0,0
+1796600842083,112,POST Login,200,,Thread Group 1-2,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,112,0,0
+1796600842186,12,GET Patient Invoices,200,,Thread Group 1-3,text,true,,663,445,3,3,http://localhost:8080/api/billing/invoices/patient/1,12,0,0
+1796600842196,11,GET Patients,200,,Thread Group 1-2,text,true,,3346,427,3,3,http://localhost:8080/api/patients,11,0,0
+1796600842208,8,GET Doctors,200,,Thread Group 1-2,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,8,0,0
+1796600842217,10,GET Patient Appointments,200,,Thread Group 1-2,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,10,0,0
+1796600842227,7,GET Patient Invoices,200,,Thread Group 1-2,text,true,,663,445,3,3,http://localhost:8080/api/billing/invoices/patient/1,7,0,0
+1796600842135,110,POST Login,200,,Thread Group 1-1,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,110,0,0
+1796600842245,8,GET Patients,200,,Thread Group 1-1,text,true,,3346,427,3,3,http://localhost:8080/api/patients,8,0,0
+1796600842253,7,GET Doctors,200,,Thread Group 1-1,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,7,0,0
+1796600842261,8,GET Patient Appointments,200,,Thread Group 1-1,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,8,0,0
+1796600842270,7,GET Patient Invoices,200,,Thread Group 1-1,text,true,,663,445,3,3,http://localhost:8080/api/billing/invoices/patient/1,7,0,0
+1796600842199,89,POST Login,200,,Thread Group 1-3,text,true,,1157,232,2,2,http://localhost:8080/api/auth/login,89,0,0
+1796600842289,6,GET Patients,200,,Thread Group 1-3,text,true,,3346,427,2,2,http://localhost:8080/api/patients,6,0,0
+1796600842295,5,GET Doctors,200,,Thread Group 1-3,text,true,,1891,426,2,2,http://localhost:8080/api/doctors,5,0,0
+1796600842301,7,GET Patient Appointments,200,,Thread Group 1-3,text,true,,1828,441,2,2,http://localhost:8080/api/appointments/patient/1,7,0,0
+1796600842309,7,GET Patient Invoices,200,,Thread Group 1-3,text,true,,663,445,3,3,http://localhost:8080/api/billing/invoices/patient/1,7,0,0
+1796600842235,84,POST Login,200,,Thread Group 1-2,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,84,0,0
+1796600842320,8,GET Patients,200,,Thread Group 1-2,text,true,,3346,427,3,3,http://localhost:8080/api/patients,8,0,0
+1796600842328,7,GET Doctors,200,,Thread Group 1-2,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,7,0,0
+1796600842335,7,GET Patient Appointments,200,,Thread Group 1-2,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,7,0,0
+1796600842342,6,GET Patient Invoices,200,,Thread Group 1-2,text,true,,663,445,3,3,http://localhost:8080/api/billing/invoices/patient/1,6,0,0
+1796600842317,90,POST Login,200,,Thread Group 1-3,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,89,0,0
+1796600842313,99,POST Login,200,,Thread Group 1-4,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,99,0,2
+1796600842407,9,GET Patients,200,,Thread Group 1-3,text,true,,3346,427,3,3,http://localhost:8080/api/patients,9,0,0
+1796600842413,9,GET Patients,200,,Thread Group 1-4,text,true,,3346,427,3,3,http://localhost:8080/api/patients,9,0,0
+1796600842417,9,GET Doctors,200,,Thread Group 1-3,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,9,0,0
+1796600842423,8,GET Doctors,200,,Thread Group 1-4,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,8,0,0
+1796600842348,87,POST Login,200,,Thread Group 1-2,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,87,0,0
+1796600842427,10,GET Patient Appointments,200,,Thread Group 1-3,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,10,0,0
+1796600842432,11,GET Patient Appointments,200,,Thread Group 1-4,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,11,0,0
+1796600842436,9,GET Patients,200,,Thread Group 1-2,text,true,,3346,427,3,3,http://localhost:8080/api/patients,9,0,0
+1796600842438,8,GET Patient Invoices,200,,Thread Group 1-3,text,true,,663,445,3,3,http://localhost:8080/api/billing/invoices/patient/1,8,0,0
+1796600842444,9,GET Patient Invoices,200,,Thread Group 1-4,text,true,,663,445,3,3,http://localhost:8080/api/billing/invoices/patient/1,8,0,0
+1796600842445,9,GET Doctors,200,,Thread Group 1-2,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,9,0,0
+1796600842455,10,GET Patient Appointments,200,,Thread Group 1-2,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,10,0,0
+1796600842466,7,GET Patient Invoices,200,,Thread Group 1-2,text,true,,663,445,3,3,http://localhost:8080/api/billing/invoices/patient/1,7,0,0
+1796600842447,85,POST Login,200,,Thread Group 1-3,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,85,0,0
+1796600842453,84,POST Login,200,,Thread Group 1-4,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,84,0,0
+1796600842532,9,GET Patients,200,,Thread Group 1-3,text,true,,3346,427,3,3,http://localhost:8080/api/patients,8,0,0
+1796600842537,9,GET Patients,200,,Thread Group 1-4,text,true,,3346,427,3,3,http://localhost:8080/api/patients,8,0,0
+1796600842541,7,GET Doctors,200,,Thread Group 1-3,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,7,0,0
+1796600842546,14,GET Doctors,200,,Thread Group 1-4,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,14,0,0
+1796600842473,87,POST Login,200,,Thread Group 1-2,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,87,0,0
+1796600842549,16,GET Patient Appointments,200,,Thread Group 1-3,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,16,0,0
+1796600842561,9,GET Patients,200,,Thread Group 1-2,text,true,,3346,427,3,3,http://localhost:8080/api/patients,9,0,0
+1796600842561,11,GET Patient Appointments,200,,Thread Group 1-4,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,11,0,0
+1796600842565,9,GET Patient Invoices,200,,Thread Group 1-3,text,true,,663,445,3,3,http://localhost:8080/api/billing/invoices/patient/1,9,0,0
+1796600842570,10,GET Doctors,200,,Thread Group 1-2,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,10,0,0
+1796600842573,7,GET Patient Invoices,200,,Thread Group 1-4,text,true,,663,445,3,3,http://localhost:8080/api/billing/invoices/patient/1,7,0,0
+1796600842581,10,GET Patient Appointments,200,,Thread Group 1-2,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,10,0,0
+1796600842591,8,GET Patient Invoices,200,,Thread Group 1-2,text,true,,663,445,3,3,http://localhost:8080/api/billing/invoices/patient/1,8,0,0
+1796600842574,98,POST Login,200,,Thread Group 1-3,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,98,0,0
+1796600842673,8,GET Patients,200,,Thread Group 1-3,text,true,,3346,427,3,3,http://localhost:8080/api/patients,8,0,0
+1796600842581,102,POST Login,200,,Thread Group 1-4,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,102,0,0
+1796600842682,7,GET Doctors,200,,Thread Group 1-3,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,7,0,0
+1796600842683,8,GET Patients,200,,Thread Group 1-4,text,true,,3346,427,3,3,http://localhost:8080/api/patients,8,0,0
+1796600842691,8,GET Doctors,200,,Thread Group 1-4,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,8,0,0
+1796600842690,9,GET Patient Appointments,200,,Thread Group 1-3,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,9,0,0
+1796600842599,103,POST Login,200,,Thread Group 1-2,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,103,0,0
+1796600842699,10,GET Patient Invoices,200,,Thread Group 1-3,text,true,,663,445,3,3,http://localhost:8080/api/billing/invoices/patient/1,10,0,0
+1796600842702,9,GET Patients,200,,Thread Group 1-2,text,true,,3346,427,3,3,http://localhost:8080/api/patients,9,0,0
+1796600842699,12,GET Patient Appointments,200,,Thread Group 1-4,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,12,0,0
+1796600842711,11,GET Doctors,200,,Thread Group 1-2,text,true,,1891,426,4,4,http://localhost:8080/api/doctors,11,0,0
+1796600842712,14,GET Patient Invoices,200,,Thread Group 1-4,text,true,,663,445,4,4,http://localhost:8080/api/billing/invoices/patient/1,14,0,0
+1796600842723,11,GET Patient Appointments,200,,Thread Group 1-2,text,true,,1828,441,4,4,http://localhost:8080/api/appointments/patient/1,10,0,0
+1796600842734,13,GET Patient Invoices,200,,Thread Group 1-2,text,true,,663,445,4,4,http://localhost:8080/api/billing/invoices/patient/1,13,0,0
+1796600842710,94,POST Login,200,,Thread Group 1-3,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,94,0,0
+1796600842804,7,GET Patients,200,,Thread Group 1-3,text,true,,3346,427,3,3,http://localhost:8080/api/patients,7,0,0
+1796600842712,103,POST Login,200,,Thread Group 1-5,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,103,0,2
+1796600842811,7,GET Doctors,200,,Thread Group 1-3,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,7,0,0
+1796600842727,94,POST Login,200,,Thread Group 1-4,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,94,0,0
+1796600842816,9,GET Patients,200,,Thread Group 1-5,text,true,,3346,427,3,3,http://localhost:8080/api/patients,8,0,0
+1796600842819,12,GET Patient Appointments,200,,Thread Group 1-3,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,12,0,0
+1796600842822,9,GET Patients,200,,Thread Group 1-4,text,true,,3346,427,3,3,http://localhost:8080/api/patients,9,0,0
+1796600842826,10,GET Doctors,200,,Thread Group 1-5,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,9,0,0
+1796600842831,8,GET Doctors,200,,Thread Group 1-4,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,8,0,0
+1796600842831,8,GET Patient Invoices,200,,Thread Group 1-3,text,true,,663,445,3,3,http://localhost:8080/api/billing/invoices/patient/1,8,0,0
+1796600842836,10,GET Patient Appointments,200,,Thread Group 1-5,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,10,0,0
+1796600842839,12,GET Patient Appointments,200,,Thread Group 1-4,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,12,0,0
+1796600842847,8,GET Patient Invoices,200,,Thread Group 1-5,text,true,,663,445,3,3,http://localhost:8080/api/billing/invoices/patient/1,8,0,0
+1796600842852,8,GET Patient Invoices,200,,Thread Group 1-4,text,true,,663,445,3,3,http://localhost:8080/api/billing/invoices/patient/1,8,0,0
+1796600842839,86,POST Login,200,,Thread Group 1-3,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,86,0,0
+1796600842926,8,GET Patients,200,,Thread Group 1-3,text,true,,3346,427,3,3,http://localhost:8080/api/patients,8,0,0
+1796600842934,8,GET Doctors,200,,Thread Group 1-3,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,7,0,0
+1796600842855,91,POST Login,200,,Thread Group 1-5,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,91,0,0
+1796600842861,92,POST Login,200,,Thread Group 1-4,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,92,0,0
+1796600842942,12,GET Patient Appointments,200,,Thread Group 1-3,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,12,0,0
+1796600842947,11,GET Patients,200,,Thread Group 1-5,text,true,,3346,427,3,3,http://localhost:8080/api/patients,11,0,0
+1796600842954,9,GET Patients,200,,Thread Group 1-4,text,true,,3346,427,3,3,http://localhost:8080/api/patients,9,0,0
+1796600842954,9,GET Patient Invoices,200,,Thread Group 1-3,text,true,,663,445,3,3,http://localhost:8080/api/billing/invoices/patient/1,9,0,0
+1796600842959,9,GET Doctors,200,,Thread Group 1-5,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,9,0,0
+1796600842963,8,GET Doctors,200,,Thread Group 1-4,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,8,0,0
+1796600842968,10,GET Patient Appointments,200,,Thread Group 1-5,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,10,0,0
+1796600842972,10,GET Patient Appointments,200,,Thread Group 1-4,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,10,0,0
+1796600842979,8,GET Patient Invoices,200,,Thread Group 1-5,text,true,,663,445,3,3,http://localhost:8080/api/billing/invoices/patient/1,8,0,0
+1796600842983,9,GET Patient Invoices,200,,Thread Group 1-4,text,true,,663,445,3,3,http://localhost:8080/api/billing/invoices/patient/1,9,0,0
+1796600842963,86,POST Login,200,,Thread Group 1-3,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,86,0,0
+1796600843049,8,GET Patients,200,,Thread Group 1-3,text,true,,3346,427,3,3,http://localhost:8080/api/patients,8,0,0
+1796600843057,7,GET Doctors,200,,Thread Group 1-3,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,7,0,0
+1796600843064,11,GET Patient Appointments,200,,Thread Group 1-3,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,11,0,0
+1796600842988,96,POST Login,200,,Thread Group 1-5,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,96,0,0
+1796600843076,9,GET Patient Invoices,200,,Thread Group 1-3,text,true,,663,445,3,3,http://localhost:8080/api/billing/invoices/patient/1,9,0,0
+1796600842992,102,POST Login,200,,Thread Group 1-4,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,102,0,0
+1796600843085,13,GET Patients,200,,Thread Group 1-5,text,true,,3346,427,3,3,http://localhost:8080/api/patients,13,0,0
+1796600843096,12,GET Patients,200,,Thread Group 1-4,text,true,,3346,427,3,3,http://localhost:8080/api/patients,12,0,0
+1796600843098,20,GET Doctors,200,,Thread Group 1-5,text,true,,1891,426,4,4,http://localhost:8080/api/doctors,20,0,0
+1796600843108,20,GET Doctors,200,,Thread Group 1-4,text,true,,1891,426,4,4,http://localhost:8080/api/doctors,20,0,0
+1796600843118,24,GET Patient Appointments,200,,Thread Group 1-5,text,true,,1828,441,4,4,http://localhost:8080/api/appointments/patient/1,24,0,0
+1796600843129,13,GET Patient Appointments,200,,Thread Group 1-4,text,true,,1828,441,4,4,http://localhost:8080/api/appointments/patient/1,13,0,0
+1796600843142,12,GET Patient Invoices,200,,Thread Group 1-4,text,true,,663,445,4,4,http://localhost:8080/api/billing/invoices/patient/1,12,0,0
+1796600843142,18,GET Patient Invoices,200,,Thread Group 1-5,text,true,,663,445,4,4,http://localhost:8080/api/billing/invoices/patient/1,16,0,0
+1796600843086,109,POST Login,200,,Thread Group 1-3,text,true,,1157,232,4,4,http://localhost:8080/api/auth/login,109,0,0
+1796600843195,8,GET Patients,200,,Thread Group 1-3,text,true,,3346,427,4,4,http://localhost:8080/api/patients,8,0,0
+1796600843203,9,GET Doctors,200,,Thread Group 1-3,text,true,,1891,426,4,4,http://localhost:8080/api/doctors,9,0,0
+1796600843212,10,GET Patient Appointments,200,,Thread Group 1-3,text,true,,1828,441,4,4,http://localhost:8080/api/appointments/patient/1,10,0,0
+1796600843114,110,POST Login,200,,Thread Group 1-6,text,true,,1157,232,4,4,http://localhost:8080/api/auth/login,110,0,2
+1796600843223,9,GET Patient Invoices,200,,Thread Group 1-3,text,true,,663,445,4,4,http://localhost:8080/api/billing/invoices/patient/1,9,0,0
+1796600843225,7,GET Patients,200,,Thread Group 1-6,text,true,,3346,427,4,4,http://localhost:8080/api/patients,7,0,0
+1796600843233,6,GET Doctors,200,,Thread Group 1-6,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,6,0,0
+1796600843240,7,GET Patient Appointments,200,,Thread Group 1-6,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,7,0,0
+1796600843155,96,POST Login,200,,Thread Group 1-4,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,96,0,0
+1796600843160,92,POST Login,200,,Thread Group 1-5,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,92,0,0
+1796600843248,9,GET Patient Invoices,200,,Thread Group 1-6,text,true,,663,445,3,3,http://localhost:8080/api/billing/invoices/patient/1,8,0,0
+1796600843252,8,GET Patients,200,,Thread Group 1-4,text,true,,3346,427,3,3,http://localhost:8080/api/patients,8,0,0
+1796600843253,9,GET Patients,200,,Thread Group 1-5,text,true,,3346,427,3,3,http://localhost:8080/api/patients,9,0,0
+1796600843261,8,GET Doctors,200,,Thread Group 1-4,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,8,0,0
+1796600843262,9,GET Doctors,200,,Thread Group 1-5,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,9,0,0
+1796600843270,11,GET Patient Appointments,200,,Thread Group 1-4,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,11,0,0
+1796600843271,12,GET Patient Appointments,200,,Thread Group 1-5,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,11,0,0
+1796600843282,9,GET Patient Invoices,200,,Thread Group 1-4,text,true,,663,445,3,3,http://localhost:8080/api/billing/invoices/patient/1,9,0,0
+1796600843283,8,GET Patient Invoices,200,,Thread Group 1-5,text,true,,663,445,3,3,http://localhost:8080/api/billing/invoices/patient/1,8,0,0
+1796600843257,96,POST Login,200,,Thread Group 1-6,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,96,0,0
+1796600843354,8,GET Patients,200,,Thread Group 1-6,text,true,,3346,427,3,3,http://localhost:8080/api/patients,7,0,0
+1796600843362,6,GET Doctors,200,,Thread Group 1-6,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,6,0,0
+1796600843368,8,GET Patient Appointments,200,,Thread Group 1-6,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,8,0,0
+1796600843291,87,POST Login,200,,Thread Group 1-5,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,87,0,0
+1796600843291,89,POST Login,200,,Thread Group 1-4,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,89,0,0
+1796600843376,8,GET Patient Invoices,200,,Thread Group 1-6,text,true,,660,445,3,3,http://localhost:8080/api/billing/invoices/patient/1,8,0,0
+1796600843379,7,GET Patients,200,,Thread Group 1-5,text,true,,3346,427,3,3,http://localhost:8080/api/patients,7,0,0
+1796600843381,8,GET Patients,200,,Thread Group 1-4,text,true,,3346,427,3,3,http://localhost:8080/api/patients,8,0,0
+1796600843387,6,GET Doctors,200,,Thread Group 1-5,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,6,0,0
+1796600843390,7,GET Doctors,200,,Thread Group 1-4,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,7,0,0
+1796600843394,9,GET Patient Appointments,200,,Thread Group 1-5,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,9,0,0
+1796600843397,10,GET Patient Appointments,200,,Thread Group 1-4,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,10,0,0
+1796600843404,7,GET Patient Invoices,200,,Thread Group 1-5,text,true,,663,445,3,3,http://localhost:8080/api/billing/invoices/patient/1,7,0,0
+1796600843407,8,GET Patient Invoices,200,,Thread Group 1-4,text,true,,663,445,3,3,http://localhost:8080/api/billing/invoices/patient/1,8,0,0
+1796600843385,81,POST Login,200,,Thread Group 1-6,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,81,0,0
+1796600843466,6,GET Patients,200,,Thread Group 1-6,text,true,,3346,427,3,3,http://localhost:8080/api/patients,5,0,0
+1796600843472,5,GET Doctors,200,,Thread Group 1-6,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,5,0,0
+1796600843477,7,GET Patient Appointments,200,,Thread Group 1-6,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,7,0,0
+1796600843412,74,POST Login,200,,Thread Group 1-5,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,74,0,0
+1796600843416,74,POST Login,200,,Thread Group 1-4,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,74,0,0
+1796600843485,8,GET Patient Invoices,200,,Thread Group 1-6,text,true,,663,445,3,3,http://localhost:8080/api/billing/invoices/patient/1,8,0,0
+1796600843487,7,GET Patients,200,,Thread Group 1-5,text,true,,3346,427,3,3,http://localhost:8080/api/patients,7,0,0
+1796600843491,7,GET Patients,200,,Thread Group 1-4,text,true,,3346,427,3,3,http://localhost:8080/api/patients,7,0,0
+1796600843495,6,GET Doctors,200,,Thread Group 1-5,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,6,0,0
+1796600843499,7,GET Doctors,200,,Thread Group 1-4,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,7,0,0
+1796600843501,13,GET Patient Appointments,200,,Thread Group 1-5,text,true,,1828,441,4,4,http://localhost:8080/api/appointments/patient/1,13,0,0
+1796600843507,11,GET Patient Appointments,200,,Thread Group 1-4,text,true,,1828,441,4,4,http://localhost:8080/api/appointments/patient/1,11,0,0
+1796600843515,8,GET Patient Invoices,200,,Thread Group 1-5,text,true,,663,445,4,4,http://localhost:8080/api/billing/invoices/patient/1,8,0,0
+1796600843519,8,GET Patient Invoices,200,,Thread Group 1-4,text,true,,663,445,4,4,http://localhost:8080/api/billing/invoices/patient/1,8,0,0
+1796600843493,97,POST Login,200,,Thread Group 1-6,text,true,,1157,232,4,4,http://localhost:8080/api/auth/login,97,0,0
+1796600843590,7,GET Patients,200,,Thread Group 1-6,text,true,,3346,427,4,4,http://localhost:8080/api/patients,7,0,0
+1796600843599,9,GET Doctors,200,,Thread Group 1-6,text,true,,1891,426,4,4,http://localhost:8080/api/doctors,8,0,0
+1796600843512,104,POST Login,200,,Thread Group 1-7,text,true,,1157,232,4,4,http://localhost:8080/api/auth/login,104,0,2
+1796600843609,9,GET Patient Appointments,200,,Thread Group 1-6,text,true,,1828,441,4,4,http://localhost:8080/api/appointments/patient/1,9,0,0
+1796600843524,99,POST Login,200,,Thread Group 1-5,text,true,,1157,232,4,4,http://localhost:8080/api/auth/login,99,0,0
+1796600843618,9,GET Patients,200,,Thread Group 1-7,text,true,,3346,427,4,4,http://localhost:8080/api/patients,9,0,0
+1796600843619,8,GET Patient Invoices,200,,Thread Group 1-6,text,true,,663,445,4,4,http://localhost:8080/api/billing/invoices/patient/1,8,0,0
+1796600843528,104,POST Login,200,,Thread Group 1-4,text,true,,1157,232,4,4,http://localhost:8080/api/auth/login,104,0,0
+1796600843625,10,GET Patients,200,,Thread Group 1-5,text,true,,3346,427,4,4,http://localhost:8080/api/patients,10,0,0
+1796600843627,10,GET Doctors,200,,Thread Group 1-7,text,true,,1891,426,4,4,http://localhost:8080/api/doctors,10,0,0
+1796600843634,8,GET Patients,200,,Thread Group 1-4,text,true,,3346,427,4,4,http://localhost:8080/api/patients,8,0,0
+1796600843636,7,GET Doctors,200,,Thread Group 1-5,text,true,,1891,426,4,4,http://localhost:8080/api/doctors,7,0,0
+1796600843637,11,GET Patient Appointments,200,,Thread Group 1-7,text,true,,1828,441,4,4,http://localhost:8080/api/appointments/patient/1,11,0,0
+1796600843642,10,GET Doctors,200,,Thread Group 1-4,text,true,,1891,426,4,4,http://localhost:8080/api/doctors,10,0,0
+1796600843643,13,GET Patient Appointments,200,,Thread Group 1-5,text,true,,1828,441,4,4,http://localhost:8080/api/appointments/patient/1,13,0,0
+1796600843649,11,GET Patient Invoices,200,,Thread Group 1-7,text,true,,663,445,4,4,http://localhost:8080/api/billing/invoices/patient/1,10,0,0
+1796600843653,11,GET Patient Appointments,200,,Thread Group 1-4,text,true,,1828,441,4,4,http://localhost:8080/api/appointments/patient/1,11,0,0
+1796600843657,7,GET Patient Invoices,200,,Thread Group 1-5,text,true,,663,445,4,4,http://localhost:8080/api/billing/invoices/patient/1,7,0,0
+1796600843665,9,GET Patient Invoices,200,,Thread Group 1-4,text,true,,663,445,4,4,http://localhost:8080/api/billing/invoices/patient/1,9,0,0
+1796600843627,92,POST Login,200,,Thread Group 1-6,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,92,0,0
+1796600843719,5,GET Patients,200,,Thread Group 1-6,text,true,,3346,427,3,3,http://localhost:8080/api/patients,5,0,0
+1796600843725,5,GET Doctors,200,,Thread Group 1-6,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,4,0,0
+1796600843730,6,GET Patient Appointments,200,,Thread Group 1-6,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,6,0,0
+1796600843736,6,GET Patient Invoices,200,,Thread Group 1-6,text,true,,663,445,3,3,http://localhost:8080/api/billing/invoices/patient/1,6,0,0
+1796600843661,84,POST Login,200,,Thread Group 1-7,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,84,0,0
+1796600843665,85,POST Login,200,,Thread Group 1-5,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,85,0,0
+1796600843746,6,GET Patients,200,,Thread Group 1-7,text,true,,3346,427,3,3,http://localhost:8080/api/patients,6,0,0
+1796600843751,7,GET Patients,200,,Thread Group 1-5,text,true,,3346,427,3,3,http://localhost:8080/api/patients,6,0,0
+1796600843753,7,GET Doctors,200,,Thread Group 1-7,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,7,0,0
+1796600843758,7,GET Doctors,200,,Thread Group 1-5,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,7,0,0
+1796600843760,9,GET Patient Appointments,200,,Thread Group 1-7,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,9,0,0
+1796600843766,9,GET Patient Appointments,200,,Thread Group 1-5,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,9,0,0
+1796600843769,7,GET Patient Invoices,200,,Thread Group 1-7,text,true,,663,445,3,3,http://localhost:8080/api/billing/invoices/patient/1,7,0,0
+1796600843775,7,GET Patient Invoices,200,,Thread Group 1-5,text,true,,663,445,3,3,http://localhost:8080/api/billing/invoices/patient/1,7,0,0
+1796600843742,82,POST Login,200,,Thread Group 1-6,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,82,0,0
+1796600843824,7,GET Patients,200,,Thread Group 1-6,text,true,,3346,427,3,3,http://localhost:8080/api/patients,7,0,0
+1796600843831,5,GET Doctors,200,,Thread Group 1-6,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,5,0,0
+1796600843837,6,GET Patient Appointments,200,,Thread Group 1-6,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,6,0,0
+1796600843843,6,GET Patient Invoices,200,,Thread Group 1-6,text,true,,663,445,3,3,http://localhost:8080/api/billing/invoices/patient/1,6,0,0
+1796600843777,76,POST Login,200,,Thread Group 1-7,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,76,0,0
+1796600843782,74,POST Login,200,,Thread Group 1-5,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,74,0,0
+1796600843854,6,GET Patients,200,,Thread Group 1-7,text,true,,3346,427,3,3,http://localhost:8080/api/patients,6,0,0
+1796600843856,7,GET Patients,200,,Thread Group 1-5,text,true,,3346,427,3,3,http://localhost:8080/api/patients,7,0,0
+1796600843860,7,GET Doctors,200,,Thread Group 1-7,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,7,0,0
+1796600843863,7,GET Doctors,200,,Thread Group 1-5,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,7,0,0
+1796600843867,9,GET Patient Appointments,200,,Thread Group 1-7,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,8,0,0
+1796600843870,8,GET Patient Appointments,200,,Thread Group 1-5,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,8,0,0
+1796600843876,8,GET Patient Invoices,200,,Thread Group 1-7,text,true,,663,445,3,3,http://localhost:8080/api/billing/invoices/patient/1,7,0,0
+1796600843879,7,GET Patient Invoices,200,,Thread Group 1-5,text,true,,663,445,3,3,http://localhost:8080/api/billing/invoices/patient/1,7,0,0
+1796600843849,80,POST Login,200,,Thread Group 1-6,text,true,,1157,232,4,4,http://localhost:8080/api/auth/login,80,0,0
+1796600843930,5,GET Patients,200,,Thread Group 1-6,text,true,,3346,427,4,4,http://localhost:8080/api/patients,5,0,0
+1796600843935,7,GET Doctors,200,,Thread Group 1-6,text,true,,1891,426,4,4,http://localhost:8080/api/doctors,6,0,0
+1796600843942,8,GET Patient Appointments,200,,Thread Group 1-6,text,true,,1828,441,4,4,http://localhost:8080/api/appointments/patient/1,8,0,0
+1796600843950,7,GET Patient Invoices,200,,Thread Group 1-6,text,true,,663,445,4,4,http://localhost:8080/api/billing/invoices/patient/1,7,0,0
+1796600843887,80,POST Login,200,,Thread Group 1-5,text,true,,1157,232,4,4,http://localhost:8080/api/auth/login,80,0,0
+1796600843884,83,POST Login,200,,Thread Group 1-7,text,true,,1157,232,4,4,http://localhost:8080/api/auth/login,83,0,0
+1796600843967,7,GET Patients,200,,Thread Group 1-5,text,true,,3346,427,4,4,http://localhost:8080/api/patients,7,0,0
+1796600843967,7,GET Patients,200,,Thread Group 1-7,text,true,,3346,427,4,4,http://localhost:8080/api/patients,7,0,0
+1796600843974,6,GET Doctors,200,,Thread Group 1-7,text,true,,1891,426,4,4,http://localhost:8080/api/doctors,6,0,0
+1796600843974,6,GET Doctors,200,,Thread Group 1-5,text,true,,1891,426,4,4,http://localhost:8080/api/doctors,6,0,0
+1796600843981,7,GET Patient Appointments,200,,Thread Group 1-5,text,true,,1828,441,4,4,http://localhost:8080/api/appointments/patient/1,7,0,0
+1796600843981,7,GET Patient Appointments,200,,Thread Group 1-7,text,true,,1828,441,4,4,http://localhost:8080/api/appointments/patient/1,7,0,0
+1796600843989,7,GET Patient Invoices,200,,Thread Group 1-7,text,true,,663,445,4,4,http://localhost:8080/api/billing/invoices/patient/1,7,0,0
+1796600843989,7,GET Patient Invoices,200,,Thread Group 1-5,text,true,,663,445,4,4,http://localhost:8080/api/billing/invoices/patient/1,7,0,0
+1796600843913,89,POST Login,200,,Thread Group 1-8,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,89,0,1
+1796600844002,8,GET Patients,200,,Thread Group 1-8,text,true,,3346,427,3,3,http://localhost:8080/api/patients,8,0,0
+1796600844010,6,GET Doctors,200,,Thread Group 1-8,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,6,0,0
+1796600844016,9,GET Patient Appointments,200,,Thread Group 1-8,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,9,0,0
+1796600844025,7,GET Patient Invoices,200,,Thread Group 1-8,text,true,,663,445,3,3,http://localhost:8080/api/billing/invoices/patient/1,7,0,0
+1796600843957,87,POST Login,200,,Thread Group 1-6,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,87,0,0
+1796600844045,12,GET Patients,200,,Thread Group 1-6,text,true,,3346,427,3,3,http://localhost:8080/api/patients,12,0,0
+1796600844058,7,GET Doctors,200,,Thread Group 1-6,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,7,0,0
+1796600844066,8,GET Patient Appointments,200,,Thread Group 1-6,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,8,0,0
+1796600844074,6,GET Patient Invoices,200,,Thread Group 1-6,text,true,,663,445,3,3,http://localhost:8080/api/billing/invoices/patient/1,6,0,0
+1796600843997,90,POST Login,200,,Thread Group 1-7,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,90,0,0
+1796600844088,6,GET Patients,200,,Thread Group 1-7,text,true,,3346,427,3,3,http://localhost:8080/api/patients,6,0,0
+1796600844094,6,GET Doctors,200,,Thread Group 1-7,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,6,0,0
+1796600844101,7,GET Patient Appointments,200,,Thread Group 1-7,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,6,0,0
+1796600844108,6,GET Patient Invoices,200,,Thread Group 1-7,text,true,,663,445,3,3,http://localhost:8080/api/billing/invoices/patient/1,6,0,0
+1796600844033,89,POST Login,200,,Thread Group 1-8,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,89,0,0
+1796600844123,6,GET Patients,200,,Thread Group 1-8,text,true,,3346,427,3,3,http://localhost:8080/api/patients,6,0,0
+1796600844129,7,GET Doctors,200,,Thread Group 1-8,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,7,0,0
+1796600844136,8,GET Patient Appointments,200,,Thread Group 1-8,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,8,0,0
+1796600844144,8,GET Patient Invoices,200,,Thread Group 1-8,text,true,,663,445,3,3,http://localhost:8080/api/billing/invoices/patient/1,7,0,0
+1796600844080,87,POST Login,200,,Thread Group 1-6,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,87,0,0
+1796600844167,8,GET Patients,200,,Thread Group 1-6,text,true,,3346,427,3,3,http://localhost:8080/api/patients,8,0,0
+1796600844175,7,GET Doctors,200,,Thread Group 1-6,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,7,0,0
+1796600844182,9,GET Patient Appointments,200,,Thread Group 1-6,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,9,0,0
+1796600844191,7,GET Patient Invoices,200,,Thread Group 1-6,text,true,,663,445,3,3,http://localhost:8080/api/billing/invoices/patient/1,7,0,0
+1796600844114,88,POST Login,200,,Thread Group 1-7,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,88,0,0
+1796600844203,7,GET Patients,200,,Thread Group 1-7,text,true,,3346,427,3,3,http://localhost:8080/api/patients,7,0,0
+1796600844210,7,GET Doctors,200,,Thread Group 1-7,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,7,0,0
+1796600844217,9,GET Patient Appointments,200,,Thread Group 1-7,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,9,0,0
+1796600844226,7,GET Patient Invoices,200,,Thread Group 1-7,text,true,,663,445,3,3,http://localhost:8080/api/billing/invoices/patient/1,7,0,0
+1796600844152,92,POST Login,200,,Thread Group 1-8,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,92,0,0
+1796600844244,7,GET Patients,200,,Thread Group 1-8,text,true,,3346,427,3,3,http://localhost:8080/api/patients,7,0,0
+1796600844251,6,GET Doctors,200,,Thread Group 1-8,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,6,0,0
+1796600844257,9,GET Patient Appointments,200,,Thread Group 1-8,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,9,0,0
+1796600844266,7,GET Patient Invoices,200,,Thread Group 1-8,text,true,,663,445,3,3,http://localhost:8080/api/billing/invoices/patient/1,7,0,0
+1796600844199,88,POST Login,200,,Thread Group 1-6,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,88,0,0
+1796600844288,7,GET Patients,200,,Thread Group 1-6,text,true,,3346,427,3,3,http://localhost:8080/api/patients,7,0,0
+1796600844295,7,GET Doctors,200,,Thread Group 1-6,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,7,0,0
+1796600844302,8,GET Patient Appointments,200,,Thread Group 1-6,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,8,0,0
+1796600844310,7,GET Patient Invoices,200,,Thread Group 1-6,text,true,,663,445,4,4,http://localhost:8080/api/billing/invoices/patient/1,7,0,0
+1796600844233,87,POST Login,200,,Thread Group 1-7,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,87,0,0
+1796600844320,8,GET Patients,200,,Thread Group 1-7,text,true,,3346,427,3,3,http://localhost:8080/api/patients,8,0,0
+1796600844328,7,GET Doctors,200,,Thread Group 1-7,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,7,0,0
+1796600844335,8,GET Patient Appointments,200,,Thread Group 1-7,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,8,0,0
+1796600844344,7,GET Patient Invoices,200,,Thread Group 1-7,text,true,,663,445,3,3,http://localhost:8080/api/billing/invoices/patient/1,7,0,0
+1796600844274,90,POST Login,200,,Thread Group 1-8,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,90,0,0
+1796600844364,7,GET Patients,200,,Thread Group 1-8,text,true,,3346,427,3,3,http://localhost:8080/api/patients,7,0,0
+1796600844372,7,GET Doctors,200,,Thread Group 1-8,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,7,0,0
+1796600844379,9,GET Patient Appointments,200,,Thread Group 1-8,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,9,0,0
+1796600844389,8,GET Patient Invoices,200,,Thread Group 1-8,text,true,,663,445,3,3,http://localhost:8080/api/billing/invoices/patient/1,7,0,0
+1796600844314,96,POST Login,200,,Thread Group 1-9,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,96,0,2
+1796600844411,8,GET Patients,200,,Thread Group 1-9,text,true,,3346,427,3,3,http://localhost:8080/api/patients,8,0,0
+1796600844419,8,GET Doctors,200,,Thread Group 1-9,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,7,0,0
+1796600844427,9,GET Patient Appointments,200,,Thread Group 1-9,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,9,0,0
+1796600844437,7,GET Patient Invoices,200,,Thread Group 1-9,text,true,,663,445,3,3,http://localhost:8080/api/billing/invoices/patient/1,7,0,0
+1796600844351,97,POST Login,200,,Thread Group 1-7,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,97,0,0
+1796600844449,7,GET Patients,200,,Thread Group 1-7,text,true,,3346,427,3,3,http://localhost:8080/api/patients,7,0,0
+1796600844456,8,GET Doctors,200,,Thread Group 1-7,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,8,0,0
+1796600844464,8,GET Patient Appointments,200,,Thread Group 1-7,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,8,0,0
+1796600844473,6,GET Patient Invoices,200,,Thread Group 1-7,text,true,,663,445,3,3,http://localhost:8080/api/billing/invoices/patient/1,6,0,0
+1796600844397,93,POST Login,200,,Thread Group 1-8,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,93,0,0
+1796600844490,7,GET Patients,200,,Thread Group 1-8,text,true,,3346,427,3,3,http://localhost:8080/api/patients,7,0,0
+1796600844497,6,GET Doctors,200,,Thread Group 1-8,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,6,0,0
+1796600844504,8,GET Patient Appointments,200,,Thread Group 1-8,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,8,0,0
+1796600844512,7,GET Patient Invoices,200,,Thread Group 1-8,text,true,,663,445,3,3,http://localhost:8080/api/billing/invoices/patient/1,7,0,0
+1796600844444,85,POST Login,200,,Thread Group 1-9,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,85,0,0
+1796600844530,7,GET Patients,200,,Thread Group 1-9,text,true,,3346,427,3,3,http://localhost:8080/api/patients,7,0,0
+1796600844537,6,GET Doctors,200,,Thread Group 1-9,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,6,0,0
+1796600844544,8,GET Patient Appointments,200,,Thread Group 1-9,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,8,0,0
+1796600844552,7,GET Patient Invoices,200,,Thread Group 1-9,text,true,,663,445,3,3,http://localhost:8080/api/billing/invoices/patient/1,7,0,0
+1796600844480,83,POST Login,200,,Thread Group 1-7,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,83,0,0
+1796600844563,9,GET Patients,200,,Thread Group 1-7,text,true,,3346,427,3,3,http://localhost:8080/api/patients,9,0,0
+1796600844572,8,GET Doctors,200,,Thread Group 1-7,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,7,0,0
+1796600844580,9,GET Patient Appointments,200,,Thread Group 1-7,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,9,0,0
+1796600844589,8,GET Patient Invoices,200,,Thread Group 1-7,text,true,,663,445,3,3,http://localhost:8080/api/billing/invoices/patient/1,8,0,0
+1796600844519,91,POST Login,200,,Thread Group 1-8,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,91,0,0
+1796600844611,9,GET Patients,200,,Thread Group 1-8,text,true,,3346,427,3,3,http://localhost:8080/api/patients,8,0,0
+1796600844620,6,GET Doctors,200,,Thread Group 1-8,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,6,0,0
+1796600844627,9,GET Patient Appointments,200,,Thread Group 1-8,text,true,,1825,441,3,3,http://localhost:8080/api/appointments/patient/1,9,0,0
+1796600844636,7,GET Patient Invoices,200,,Thread Group 1-8,text,true,,663,445,3,3,http://localhost:8080/api/billing/invoices/patient/1,7,0,0
+1796600844560,96,POST Login,200,,Thread Group 1-9,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,96,0,0
+1796600844657,7,GET Patients,200,,Thread Group 1-9,text,true,,3346,427,3,3,http://localhost:8080/api/patients,7,0,0
+1796600844664,7,GET Doctors,200,,Thread Group 1-9,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,7,0,0
+1796600844671,8,GET Patient Appointments,200,,Thread Group 1-9,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,8,0,0
+1796600844680,7,GET Patient Invoices,200,,Thread Group 1-9,text,true,,663,445,3,3,http://localhost:8080/api/billing/invoices/patient/1,7,0,0
+1796600844597,91,POST Login,200,,Thread Group 1-7,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,91,0,0
+1796600844688,7,GET Patients,200,,Thread Group 1-7,text,true,,3346,427,3,3,http://localhost:8080/api/patients,7,0,0
+1796600844696,6,GET Doctors,200,,Thread Group 1-7,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,6,0,0
+1796600844702,8,GET Patient Appointments,200,,Thread Group 1-7,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,8,0,0
+1796600844710,8,GET Patient Invoices,200,,Thread Group 1-7,text,true,,663,445,4,4,http://localhost:8080/api/billing/invoices/patient/1,8,0,0
+1796600844644,89,POST Login,200,,Thread Group 1-8,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,89,0,0
+1796600844733,8,GET Patients,200,,Thread Group 1-8,text,true,,3346,427,3,3,http://localhost:8080/api/patients,8,0,0
+1796600844741,6,GET Doctors,200,,Thread Group 1-8,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,6,0,0
+1796600844748,9,GET Patient Appointments,200,,Thread Group 1-8,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,9,0,0
+1796600844757,8,GET Patient Invoices,200,,Thread Group 1-8,text,true,,663,445,3,3,http://localhost:8080/api/billing/invoices/patient/1,8,0,0
+1796600844687,91,POST Login,200,,Thread Group 1-9,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,91,0,0
+1796600844779,6,GET Patients,200,,Thread Group 1-9,text,true,,3346,427,3,3,http://localhost:8080/api/patients,6,0,0
+1796600844785,7,GET Doctors,200,,Thread Group 1-9,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,6,0,0
+1796600844792,7,GET Patient Appointments,200,,Thread Group 1-9,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,7,0,0
+1796600844800,6,GET Patient Invoices,200,,Thread Group 1-9,text,true,,663,445,3,3,http://localhost:8080/api/billing/invoices/patient/1,6,0,0
+1796600844714,92,POST Login,200,,Thread Group 1-10,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,92,0,2
+1796600844807,6,GET Patients,200,,Thread Group 1-10,text,true,,3346,427,3,3,http://localhost:8080/api/patients,6,0,0
+1796600844814,6,GET Doctors,200,,Thread Group 1-10,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,6,0,0
+1796600844820,8,GET Patient Appointments,200,,Thread Group 1-10,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,8,0,0
+1796600844828,7,GET Patient Invoices,200,,Thread Group 1-10,text,true,,663,445,3,3,http://localhost:8080/api/billing/invoices/patient/1,7,0,0
+1796600844765,89,POST Login,200,,Thread Group 1-8,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,89,0,0
+1796600844854,7,GET Patients,200,,Thread Group 1-8,text,true,,3346,427,3,3,http://localhost:8080/api/patients,7,0,0
+1796600844861,7,GET Doctors,200,,Thread Group 1-8,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,7,0,0
+1796600844868,7,GET Patient Appointments,200,,Thread Group 1-8,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,7,0,0
+1796600844875,6,GET Patient Invoices,200,,Thread Group 1-8,text,true,,663,445,3,3,http://localhost:8080/api/billing/invoices/patient/1,6,0,0
+1796600844806,86,POST Login,200,,Thread Group 1-9,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,86,0,0
+1796600844892,6,GET Patients,200,,Thread Group 1-9,text,true,,3346,427,3,3,http://localhost:8080/api/patients,6,0,0
+1796600844898,7,GET Doctors,200,,Thread Group 1-9,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,7,0,0
+1796600844905,8,GET Patient Appointments,200,,Thread Group 1-9,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,8,0,0
+1796600844835,83,POST Login,200,,Thread Group 1-10,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,83,0,0
+1796600844913,6,GET Patient Invoices,200,,Thread Group 1-9,text,true,,663,445,3,3,http://localhost:8080/api/billing/invoices/patient/1,6,0,0
+1796600844919,6,GET Patients,200,,Thread Group 1-10,text,true,,3346,427,3,3,http://localhost:8080/api/patients,6,0,0
+1796600844925,6,GET Doctors,200,,Thread Group 1-10,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,6,0,0
+1796600844931,9,GET Patient Appointments,200,,Thread Group 1-10,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,9,0,0
+1796600844940,8,GET Patient Invoices,200,,Thread Group 1-10,text,true,,663,445,3,3,http://localhost:8080/api/billing/invoices/patient/1,8,0,0
+1796600844882,84,POST Login,200,,Thread Group 1-8,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,84,0,0
+1796600844966,7,GET Patients,200,,Thread Group 1-8,text,true,,3346,427,3,3,http://localhost:8080/api/patients,7,0,0
+1796600844973,7,GET Doctors,200,,Thread Group 1-8,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,7,0,0
+1796600844980,8,GET Patient Appointments,200,,Thread Group 1-8,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,8,0,0
+1796600844988,7,GET Patient Invoices,200,,Thread Group 1-8,text,true,,663,445,3,3,http://localhost:8080/api/billing/invoices/patient/1,7,0,0
+1796600844920,89,POST Login,200,,Thread Group 1-9,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,88,0,0
+1796600845009,8,GET Patients,200,,Thread Group 1-9,text,true,,3346,427,3,3,http://localhost:8080/api/patients,8,0,0
+1796600845018,8,GET Doctors,200,,Thread Group 1-9,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,8,0,0
+1796600845026,9,GET Patient Appointments,200,,Thread Group 1-9,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,9,0,0
+1796600844948,92,POST Login,200,,Thread Group 1-10,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,92,0,0
+1796600845036,7,GET Patient Invoices,200,,Thread Group 1-9,text,true,,663,445,3,3,http://localhost:8080/api/billing/invoices/patient/1,7,0,0
+1796600845040,8,GET Patients,200,,Thread Group 1-10,text,true,,3346,427,3,3,http://localhost:8080/api/patients,8,0,0
+1796600845048,7,GET Doctors,200,,Thread Group 1-10,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,7,0,0
+1796600845055,8,GET Patient Appointments,200,,Thread Group 1-10,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,8,0,0
+1796600845063,7,GET Patient Invoices,200,,Thread Group 1-10,text,true,,663,445,3,3,http://localhost:8080/api/billing/invoices/patient/1,7,0,0
+1796600844996,92,POST Login,200,,Thread Group 1-8,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,92,0,0
+1796600845089,7,GET Patients,200,,Thread Group 1-8,text,true,,3346,427,3,3,http://localhost:8080/api/patients,7,0,0
+1796600845096,7,GET Doctors,200,,Thread Group 1-8,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,7,0,0
+1796600845104,9,GET Patient Appointments,200,,Thread Group 1-8,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,9,0,0
+1796600845113,8,GET Patient Invoices,200,,Thread Group 1-8,text,true,,663,445,4,4,http://localhost:8080/api/billing/invoices/patient/1,8,0,0
+1796600845044,91,POST Login,200,,Thread Group 1-9,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,91,0,0
+1796600845135,7,GET Patients,200,,Thread Group 1-9,text,true,,3346,427,3,3,http://localhost:8080/api/patients,7,0,0
+1796600845142,7,GET Doctors,200,,Thread Group 1-9,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,7,0,0
+1796600845149,10,GET Patient Appointments,200,,Thread Group 1-9,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,10,0,0
+1796600845070,98,POST Login,200,,Thread Group 1-10,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,98,0,0
+1796600845160,9,GET Patient Invoices,200,,Thread Group 1-9,text,true,,663,445,3,3,http://localhost:8080/api/billing/invoices/patient/1,9,0,0
+1796600845168,8,GET Patients,200,,Thread Group 1-10,text,true,,3346,427,3,3,http://localhost:8080/api/patients,8,0,0
+1796600845176,6,GET Doctors,200,,Thread Group 1-10,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,6,0,0
+1796600845183,8,GET Patient Appointments,200,,Thread Group 1-10,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,8,0,0
+1796600845192,6,GET Patient Invoices,200,,Thread Group 1-10,text,true,,663,445,3,3,http://localhost:8080/api/billing/invoices/patient/1,6,0,0
+1796600845114,105,POST Login,200,,Thread Group 1-11,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,105,0,2
+1796600845220,6,GET Patients,200,,Thread Group 1-11,text,true,,3346,427,3,3,http://localhost:8080/api/patients,6,0,0
+1796600845227,6,GET Doctors,200,,Thread Group 1-11,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,6,0,0
+1796600845234,8,GET Patient Appointments,200,,Thread Group 1-11,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,8,0,0
+1796600845242,7,GET Patient Invoices,200,,Thread Group 1-11,text,true,,663,445,3,3,http://localhost:8080/api/billing/invoices/patient/1,7,0,0
+1796600845169,88,POST Login,200,,Thread Group 1-9,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,88,0,0
+1796600845258,6,GET Patients,200,,Thread Group 1-9,text,true,,3346,427,3,3,http://localhost:8080/api/patients,6,0,0
+1796600845264,6,GET Doctors,200,,Thread Group 1-9,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,6,0,0
+1796600845271,6,GET Patient Appointments,200,,Thread Group 1-9,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,6,0,0
+1796600845278,5,GET Patient Invoices,200,,Thread Group 1-9,text,true,,663,445,3,3,http://localhost:8080/api/billing/invoices/patient/1,5,0,0
+1796600845198,89,POST Login,200,,Thread Group 1-10,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,89,0,0
+1796600845287,6,GET Patients,200,,Thread Group 1-10,text,true,,3346,427,3,3,http://localhost:8080/api/patients,6,0,0
+1796600845294,7,GET Doctors,200,,Thread Group 1-10,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,7,0,0
+1796600845301,7,GET Patient Appointments,200,,Thread Group 1-10,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,7,0,0
+1796600845309,4,GET Patient Invoices,200,,Thread Group 1-10,text,true,,663,445,3,3,http://localhost:8080/api/billing/invoices/patient/1,4,0,0
+1796600845249,86,POST Login,200,,Thread Group 1-11,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,86,0,0
+1796600845336,5,GET Patients,200,,Thread Group 1-11,text,true,,3346,427,3,3,http://localhost:8080/api/patients,5,0,0
+1796600845341,5,GET Doctors,200,,Thread Group 1-11,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,5,0,0
+1796600845347,8,GET Patient Appointments,200,,Thread Group 1-11,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,8,0,0
+1796600845355,8,GET Patient Invoices,200,,Thread Group 1-11,text,true,,663,445,3,3,http://localhost:8080/api/billing/invoices/patient/1,7,0,0
+1796600845284,84,POST Login,200,,Thread Group 1-9,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,84,0,0
+1796600845369,5,GET Patients,200,,Thread Group 1-9,text,true,,3346,427,3,3,http://localhost:8080/api/patients,5,0,0
+1796600845375,6,GET Doctors,200,,Thread Group 1-9,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,6,0,0
+1796600845381,7,GET Patient Appointments,200,,Thread Group 1-9,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,7,0,0
+1796600845388,6,GET Patient Invoices,200,,Thread Group 1-9,text,true,,663,445,3,3,http://localhost:8080/api/billing/invoices/patient/1,6,0,0
+1796600845314,81,POST Login,200,,Thread Group 1-10,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,81,0,0
+1796600845395,10,GET Patients,200,,Thread Group 1-10,text,true,,3346,427,3,3,http://localhost:8080/api/patients,10,0,0
+1796600845405,7,GET Doctors,200,,Thread Group 1-10,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,7,0,0
+1796600845413,8,GET Patient Appointments,200,,Thread Group 1-10,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,8,0,0
+1796600845422,7,GET Patient Invoices,200,,Thread Group 1-10,text,true,,663,445,3,3,http://localhost:8080/api/billing/invoices/patient/1,7,0,0
+1796600845363,85,POST Login,200,,Thread Group 1-11,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,85,0,0
+1796600845449,5,GET Patients,200,,Thread Group 1-11,text,true,,3346,427,3,3,http://localhost:8080/api/patients,5,0,0
+1796600845454,5,GET Doctors,200,,Thread Group 1-11,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,5,0,0
+1796600845460,6,GET Patient Appointments,200,,Thread Group 1-11,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,6,0,0
+1796600845466,5,GET Patient Invoices,200,,Thread Group 1-11,text,true,,663,445,3,3,http://localhost:8080/api/billing/invoices/patient/1,5,0,0
+1796600845394,86,POST Login,200,,Thread Group 1-9,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,86,0,0
+1796600845480,6,GET Patients,200,,Thread Group 1-9,text,true,,3346,427,3,3,http://localhost:8080/api/patients,6,0,0
+1796600845486,7,GET Doctors,200,,Thread Group 1-9,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,7,0,0
+1796600845493,7,GET Patient Appointments,200,,Thread Group 1-9,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,6,0,0
+1796600845500,6,GET Patient Invoices,200,,Thread Group 1-9,text,true,,663,445,3,3,http://localhost:8080/api/billing/invoices/patient/1,6,0,0
+1796600845429,83,POST Login,200,,Thread Group 1-10,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,83,0,0
+1796600845512,7,GET Patients,200,,Thread Group 1-10,text,true,,3346,427,3,3,http://localhost:8080/api/patients,7,0,0
+1796600845519,6,GET Doctors,200,,Thread Group 1-10,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,6,0,0
+1796600845525,6,GET Patient Appointments,200,,Thread Group 1-10,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,6,0,0
+1796600845531,6,GET Patient Invoices,200,,Thread Group 1-10,text,true,,663,445,3,3,http://localhost:8080/api/billing/invoices/patient/1,5,0,0
+1796600845472,84,POST Login,200,,Thread Group 1-11,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,84,0,0
+1796600845556,6,GET Patients,200,,Thread Group 1-11,text,true,,3346,427,3,3,http://localhost:8080/api/patients,6,0,0
+1796600845562,7,GET Doctors,200,,Thread Group 1-11,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,7,0,0
+1796600845569,15,GET Patient Appointments,200,,Thread Group 1-11,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,15,0,0
+1796600845584,7,GET Patient Invoices,200,,Thread Group 1-11,text,true,,663,445,3,3,http://localhost:8080/api/billing/invoices/patient/1,7,0,0
+1796600845512,90,POST Login,200,,Thread Group 1-12,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,90,0,2
+1796600845603,6,GET Patients,200,,Thread Group 1-12,text,true,,3346,427,3,3,http://localhost:8080/api/patients,6,0,0
+1796600845609,7,GET Doctors,200,,Thread Group 1-12,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,7,0,0
+1796600845537,86,POST Login,200,,Thread Group 1-10,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,86,0,0
+1796600845616,9,GET Patient Appointments,200,,Thread Group 1-12,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,9,0,0
+1796600845624,7,GET Patients,200,,Thread Group 1-10,text,true,,3346,427,3,3,http://localhost:8080/api/patients,7,0,0
+1796600845625,8,GET Patient Invoices,200,,Thread Group 1-12,text,true,,663,445,3,3,http://localhost:8080/api/billing/invoices/patient/1,7,0,0
+1796600845631,7,GET Doctors,200,,Thread Group 1-10,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,7,0,0
+1796600845638,7,GET Patient Appointments,200,,Thread Group 1-10,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,7,0,0
+1796600845645,7,GET Patient Invoices,200,,Thread Group 1-10,text,true,,663,445,3,3,http://localhost:8080/api/billing/invoices/patient/1,7,0,0
+1796600845592,86,POST Login,200,,Thread Group 1-11,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,86,0,0
+1796600845678,8,GET Patients,200,,Thread Group 1-11,text,true,,3346,427,3,3,http://localhost:8080/api/patients,8,0,0
+1796600845687,8,GET Doctors,200,,Thread Group 1-11,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,8,0,0
+1796600845695,9,GET Patient Appointments,200,,Thread Group 1-11,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,9,0,0
+1796600845704,8,GET Patient Invoices,200,,Thread Group 1-11,text,true,,663,445,3,3,http://localhost:8080/api/billing/invoices/patient/1,7,0,0
+1796600845633,94,POST Login,200,,Thread Group 1-12,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,94,0,0
+1796600845728,7,GET Patients,200,,Thread Group 1-12,text,true,,3346,427,3,3,http://localhost:8080/api/patients,7,0,0
+1796600845736,7,GET Doctors,200,,Thread Group 1-12,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,7,0,0
+1796600845743,8,GET Patient Appointments,200,,Thread Group 1-12,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,8,0,0
+1796600845652,100,POST Login,200,,Thread Group 1-10,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,100,0,0
+1796600845752,10,GET Patients,200,,Thread Group 1-10,text,true,,3346,427,3,3,http://localhost:8080/api/patients,10,0,0
+1796600845752,11,GET Patient Invoices,200,,Thread Group 1-12,text,true,,663,445,3,3,http://localhost:8080/api/billing/invoices/patient/1,11,0,0
+1796600845762,8,GET Doctors,200,,Thread Group 1-10,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,8,0,0
+1796600845770,10,GET Patient Appointments,200,,Thread Group 1-10,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,9,0,0
+1796600845780,9,GET Patient Invoices,200,,Thread Group 1-10,text,true,,663,445,3,3,http://localhost:8080/api/billing/invoices/patient/1,9,0,0
+1796600845712,102,POST Login,200,,Thread Group 1-11,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,102,0,0
+1796600845815,6,GET Patients,200,,Thread Group 1-11,text,true,,3346,427,3,3,http://localhost:8080/api/patients,6,0,0
+1796600845821,6,GET Doctors,200,,Thread Group 1-11,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,6,0,0
+1796600845827,6,GET Patient Appointments,200,,Thread Group 1-11,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,6,0,0
+1796600845834,6,GET Patient Invoices,200,,Thread Group 1-11,text,true,,663,445,3,3,http://localhost:8080/api/billing/invoices/patient/1,6,0,0
+1796600845764,93,POST Login,200,,Thread Group 1-12,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,93,0,0
+1796600845857,8,GET Patients,200,,Thread Group 1-12,text,true,,3346,427,3,3,http://localhost:8080/api/patients,8,0,0
+1796600845865,10,GET Doctors,200,,Thread Group 1-12,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,10,0,0
+1796600845789,95,POST Login,200,,Thread Group 1-10,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,95,0,0
+1796600845876,9,GET Patient Appointments,200,,Thread Group 1-12,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,9,0,0
+1796600845885,6,GET Patients,200,,Thread Group 1-10,text,true,,3346,427,3,3,http://localhost:8080/api/patients,6,0,0
+1796600845885,8,GET Patient Invoices,200,,Thread Group 1-12,text,true,,663,445,3,3,http://localhost:8080/api/billing/invoices/patient/1,8,0,0
+1796600845892,7,GET Doctors,200,,Thread Group 1-10,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,7,0,0
+1796600845899,12,GET Patient Appointments,200,,Thread Group 1-10,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,12,0,0
+1796600845912,10,GET Patient Invoices,200,,Thread Group 1-10,text,true,,663,445,4,4,http://localhost:8080/api/billing/invoices/patient/1,10,0,0
+1796600845840,97,POST Login,200,,Thread Group 1-11,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,97,0,0
+1796600845937,15,GET Patients,200,,Thread Group 1-11,text,true,,3346,427,3,3,http://localhost:8080/api/patients,15,0,0
+1796600845952,9,GET Doctors,200,,Thread Group 1-11,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,9,0,0
+1796600845961,7,GET Patient Appointments,200,,Thread Group 1-11,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,7,0,0
+1796600845968,6,GET Patient Invoices,200,,Thread Group 1-11,text,true,,663,445,3,3,http://localhost:8080/api/billing/invoices/patient/1,6,0,0
+1796600845893,91,POST Login,200,,Thread Group 1-12,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,91,0,0
+1796600845985,7,GET Patients,200,,Thread Group 1-12,text,true,,3346,427,3,3,http://localhost:8080/api/patients,7,0,0
+1796600845992,7,GET Doctors,200,,Thread Group 1-12,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,7,0,0
+1796600845999,9,GET Patient Appointments,200,,Thread Group 1-12,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,9,0,0
+1796600845915,98,POST Login,200,,Thread Group 1-13,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,98,0,2
+1796600846008,8,GET Patient Invoices,200,,Thread Group 1-12,text,true,,663,445,3,3,http://localhost:8080/api/billing/invoices/patient/1,8,0,0
+1796600846014,8,GET Patients,200,,Thread Group 1-13,text,true,,3346,427,3,3,http://localhost:8080/api/patients,8,0,0
+1796600846022,7,GET Doctors,200,,Thread Group 1-13,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,7,0,0
+1796600846029,8,GET Patient Appointments,200,,Thread Group 1-13,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,8,0,0
+1796600846037,7,GET Patient Invoices,200,,Thread Group 1-13,text,true,,663,445,3,3,http://localhost:8080/api/billing/invoices/patient/1,7,0,0
+1796600845974,91,POST Login,200,,Thread Group 1-11,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,91,0,0
+1796600846066,5,GET Patients,200,,Thread Group 1-11,text,true,,3346,427,3,3,http://localhost:8080/api/patients,5,0,0
+1796600846071,5,GET Doctors,200,,Thread Group 1-11,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,5,0,0
+1796600846076,6,GET Patient Appointments,200,,Thread Group 1-11,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,6,0,0
+1796600846083,6,GET Patient Invoices,200,,Thread Group 1-11,text,true,,663,445,3,3,http://localhost:8080/api/billing/invoices/patient/1,6,0,0
+1796600846017,83,POST Login,200,,Thread Group 1-12,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,83,0,0
+1796600846100,5,GET Patients,200,,Thread Group 1-12,text,true,,3346,427,3,3,http://localhost:8080/api/patients,5,0,0
+1796600846105,5,GET Doctors,200,,Thread Group 1-12,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,5,0,0
+1796600846110,7,GET Patient Appointments,200,,Thread Group 1-12,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,7,0,0
+1796600846118,5,GET Patient Invoices,200,,Thread Group 1-12,text,true,,663,445,3,3,http://localhost:8080/api/billing/invoices/patient/1,5,0,0
+1796600846044,83,POST Login,200,,Thread Group 1-13,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,83,0,0
+1796600846128,6,GET Patients,200,,Thread Group 1-13,text,true,,3346,427,3,3,http://localhost:8080/api/patients,6,0,0
+1796600846134,7,GET Doctors,200,,Thread Group 1-13,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,7,0,0
+1796600846141,7,GET Patient Appointments,200,,Thread Group 1-13,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,7,0,0
+1796600846148,7,GET Patient Invoices,200,,Thread Group 1-13,text,true,,663,445,3,3,http://localhost:8080/api/billing/invoices/patient/1,7,0,0
+1796600846089,84,POST Login,200,,Thread Group 1-11,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,84,0,0
+1796600846173,7,GET Patients,200,,Thread Group 1-11,text,true,,3346,427,3,3,http://localhost:8080/api/patients,7,0,0
+1796600846180,7,GET Doctors,200,,Thread Group 1-11,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,7,0,0
+1796600846187,7,GET Patient Appointments,200,,Thread Group 1-11,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,7,0,0
+1796600846195,6,GET Patient Invoices,200,,Thread Group 1-11,text,true,,663,445,3,3,http://localhost:8080/api/billing/invoices/patient/1,6,0,0
+1796600846123,91,POST Login,200,,Thread Group 1-12,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,91,0,0
+1796600846214,7,GET Patients,200,,Thread Group 1-12,text,true,,3346,427,3,3,http://localhost:8080/api/patients,7,0,0
+1796600846221,6,GET Doctors,200,,Thread Group 1-12,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,6,0,0
+1796600846228,7,GET Patient Appointments,200,,Thread Group 1-12,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,7,0,0
+1796600846235,6,GET Patient Invoices,200,,Thread Group 1-12,text,true,,663,445,3,3,http://localhost:8080/api/billing/invoices/patient/1,6,0,0
+1796600846155,88,POST Login,200,,Thread Group 1-13,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,88,0,0
+1796600846243,5,GET Patients,200,,Thread Group 1-13,text,true,,3346,427,3,3,http://localhost:8080/api/patients,5,0,0
+1796600846248,6,GET Doctors,200,,Thread Group 1-13,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,6,0,0
+1796600846254,7,GET Patient Appointments,200,,Thread Group 1-13,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,6,0,0
+1796600846261,5,GET Patient Invoices,200,,Thread Group 1-13,text,true,,663,445,3,3,http://localhost:8080/api/billing/invoices/patient/1,5,0,0
+1796600846202,80,POST Login,200,,Thread Group 1-11,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,80,0,0
+1796600846283,5,GET Patients,200,,Thread Group 1-11,text,true,,3346,427,3,3,http://localhost:8080/api/patients,5,0,0
+1796600846288,4,GET Doctors,200,,Thread Group 1-11,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,4,0,0
+1796600846293,6,GET Patient Appointments,200,,Thread Group 1-11,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,5,0,0
+1796600846299,5,GET Patient Invoices,200,,Thread Group 1-11,text,true,,663,445,3,3,http://localhost:8080/api/billing/invoices/patient/1,5,0,0
+1796600846241,80,POST Login,200,,Thread Group 1-12,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,80,0,0
+1796600846322,6,GET Patients,200,,Thread Group 1-12,text,true,,3346,427,3,3,http://localhost:8080/api/patients,6,0,0
+1796600846328,7,GET Doctors,200,,Thread Group 1-12,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,7,0,0
+1796600846335,8,GET Patient Appointments,200,,Thread Group 1-12,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,8,0,0
+1796600846266,84,POST Login,200,,Thread Group 1-13,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,84,0,0
+1796600846343,8,GET Patient Invoices,200,,Thread Group 1-12,text,true,,663,445,3,3,http://localhost:8080/api/billing/invoices/patient/1,8,0,0
+1796600846350,6,GET Patients,200,,Thread Group 1-13,text,true,,3346,427,3,3,http://localhost:8080/api/patients,6,0,0
+1796600846357,5,GET Doctors,200,,Thread Group 1-13,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,5,0,0
+1796600846362,7,GET Patient Appointments,200,,Thread Group 1-13,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,7,0,0
+1796600846369,7,GET Patient Invoices,200,,Thread Group 1-13,text,true,,663,445,3,3,http://localhost:8080/api/billing/invoices/patient/1,7,0,0
+1796600846314,88,POST Login,200,,Thread Group 1-14,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,88,0,1
+1796600846403,7,GET Patients,200,,Thread Group 1-14,text,true,,3346,427,3,3,http://localhost:8080/api/patients,7,0,0
+1796600846410,6,GET Doctors,200,,Thread Group 1-14,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,6,0,0
+1796600846417,8,GET Patient Appointments,200,,Thread Group 1-14,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,8,0,0
+1796600846425,6,GET Patient Invoices,200,,Thread Group 1-14,text,true,,663,445,3,3,http://localhost:8080/api/billing/invoices/patient/1,6,0,0
+1796600846351,87,POST Login,200,,Thread Group 1-12,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,87,0,0
+1796600846438,7,GET Patients,200,,Thread Group 1-12,text,true,,3346,427,3,3,http://localhost:8080/api/patients,7,0,0
+1796600846445,7,GET Doctors,200,,Thread Group 1-12,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,7,0,0
+1796600846452,7,GET Patient Appointments,200,,Thread Group 1-12,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,7,0,0
+1796600846376,85,POST Login,200,,Thread Group 1-13,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,85,0,0
+1796600846459,7,GET Patient Invoices,200,,Thread Group 1-12,text,true,,663,445,3,3,http://localhost:8080/api/billing/invoices/patient/1,7,0,0
+1796600846461,7,GET Patients,200,,Thread Group 1-13,text,true,,3346,427,3,3,http://localhost:8080/api/patients,7,0,0
+1796600846468,7,GET Doctors,200,,Thread Group 1-13,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,7,0,0
+1796600846475,8,GET Patient Appointments,200,,Thread Group 1-13,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,8,0,0
+1796600846483,7,GET Patient Invoices,200,,Thread Group 1-13,text,true,,663,445,3,3,http://localhost:8080/api/billing/invoices/patient/1,7,0,0
+1796600846432,86,POST Login,200,,Thread Group 1-14,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,86,0,0
+1796600846519,7,GET Patients,200,,Thread Group 1-14,text,true,,3346,427,3,3,http://localhost:8080/api/patients,7,0,0
+1796600846526,7,GET Doctors,200,,Thread Group 1-14,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,7,0,0
+1796600846533,7,GET Patient Appointments,200,,Thread Group 1-14,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,7,0,0
+1796600846540,7,GET Patient Invoices,200,,Thread Group 1-14,text,true,,663,445,3,3,http://localhost:8080/api/billing/invoices/patient/1,7,0,0
+1796600846466,89,POST Login,200,,Thread Group 1-12,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,88,0,0
+1796600846555,7,GET Patients,200,,Thread Group 1-12,text,true,,3346,427,3,3,http://localhost:8080/api/patients,7,0,0
+1796600846562,6,GET Doctors,200,,Thread Group 1-12,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,6,0,0
+1796600846568,8,GET Patient Appointments,200,,Thread Group 1-12,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,8,0,0
+1796600846490,88,POST Login,200,,Thread Group 1-13,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,87,0,0
+1796600846577,7,GET Patient Invoices,200,,Thread Group 1-12,text,true,,663,445,3,3,http://localhost:8080/api/billing/invoices/patient/1,7,0,0
+1796600846578,6,GET Patients,200,,Thread Group 1-13,text,true,,3346,427,3,3,http://localhost:8080/api/patients,6,0,0
+1796600846585,6,GET Doctors,200,,Thread Group 1-13,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,6,0,0
+1796600846591,9,GET Patient Appointments,200,,Thread Group 1-13,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,9,0,0
+1796600846600,7,GET Patient Invoices,200,,Thread Group 1-13,text,true,,663,445,3,3,http://localhost:8080/api/billing/invoices/patient/1,7,0,0
+1796600846547,89,POST Login,200,,Thread Group 1-14,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,89,0,0
+1796600846637,6,GET Patients,200,,Thread Group 1-14,text,true,,3346,427,3,3,http://localhost:8080/api/patients,6,0,0
+1796600846643,7,GET Doctors,200,,Thread Group 1-14,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,7,0,0
+1796600846650,8,GET Patient Appointments,200,,Thread Group 1-14,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,8,0,0
+1796600846658,7,GET Patient Invoices,200,,Thread Group 1-14,text,true,,663,445,3,3,http://localhost:8080/api/billing/invoices/patient/1,7,0,0
+1796600846585,88,POST Login,200,,Thread Group 1-12,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,88,0,0
+1796600846673,6,GET Patients,200,,Thread Group 1-12,text,true,,3343,427,3,3,http://localhost:8080/api/patients,6,0,0
+1796600846679,7,GET Doctors,200,,Thread Group 1-12,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,7,0,0
+1796600846686,9,GET Patient Appointments,200,,Thread Group 1-12,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,9,0,0
+1796600846607,89,POST Login,200,,Thread Group 1-13,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,89,0,0
+1796600846696,6,GET Patients,200,,Thread Group 1-13,text,true,,3346,427,3,3,http://localhost:8080/api/patients,6,0,0
+1796600846695,7,GET Patient Invoices,200,,Thread Group 1-12,text,true,,663,445,3,3,http://localhost:8080/api/billing/invoices/patient/1,7,0,0
+1796600846702,7,GET Doctors,200,,Thread Group 1-13,text,true,,1891,426,2,2,http://localhost:8080/api/doctors,7,0,0
+1796600846709,9,GET Patient Appointments,200,,Thread Group 1-13,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,9,0,0
+1796600846718,7,GET Patient Invoices,200,,Thread Group 1-13,text,true,,663,445,3,3,http://localhost:8080/api/billing/invoices/patient/1,7,0,0
+1796600846665,90,POST Login,200,,Thread Group 1-14,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,89,0,0
+1796600846755,5,GET Patients,200,,Thread Group 1-14,text,true,,3346,427,3,3,http://localhost:8080/api/patients,5,0,0
+1796600846760,6,GET Doctors,200,,Thread Group 1-14,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,6,0,0
+1796600846767,8,GET Patient Appointments,200,,Thread Group 1-14,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,8,0,0
+1796600846775,6,GET Patient Invoices,200,,Thread Group 1-14,text,true,,663,445,3,3,http://localhost:8080/api/billing/invoices/patient/1,6,0,0
+1796600846725,87,POST Login,200,,Thread Group 1-13,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,87,0,0
+1796600846713,103,POST Login,200,,Thread Group 1-15,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,103,0,2
+1796600846812,7,GET Patients,200,,Thread Group 1-13,text,true,,3346,427,3,3,http://localhost:8080/api/patients,7,0,0
+1796600846817,6,GET Patients,200,,Thread Group 1-15,text,true,,3346,427,3,3,http://localhost:8080/api/patients,6,0,0
+1796600846819,7,GET Doctors,200,,Thread Group 1-13,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,7,0,0
+1796600846823,6,GET Doctors,200,,Thread Group 1-15,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,6,0,0
+1796600846826,8,GET Patient Appointments,200,,Thread Group 1-13,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,8,0,0
+1796600846830,7,GET Patient Appointments,200,,Thread Group 1-15,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,7,0,0
+1796600846834,7,GET Patient Invoices,200,,Thread Group 1-13,text,true,,663,445,3,3,http://localhost:8080/api/billing/invoices/patient/1,7,0,0
+1796600846838,6,GET Patient Invoices,200,,Thread Group 1-15,text,true,,663,445,3,3,http://localhost:8080/api/billing/invoices/patient/1,6,0,0
+1796600846781,87,POST Login,200,,Thread Group 1-14,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,87,0,0
+1796600846868,6,GET Patients,200,,Thread Group 1-14,text,true,,3346,427,3,3,http://localhost:8080/api/patients,6,0,0
+1796600846875,5,GET Doctors,200,,Thread Group 1-14,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,5,0,0
+1796600846881,6,GET Patient Appointments,200,,Thread Group 1-14,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,6,0,0
+1796600846888,7,GET Patient Invoices,200,,Thread Group 1-14,text,true,,663,445,3,3,http://localhost:8080/api/billing/invoices/patient/1,7,0,0
+1796600846841,84,POST Login,200,,Thread Group 1-13,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,84,0,0
+1796600846926,5,GET Patients,200,,Thread Group 1-13,text,true,,3346,427,3,3,http://localhost:8080/api/patients,5,0,0
+1796600846844,89,POST Login,200,,Thread Group 1-15,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,89,0,0
+1796600846932,6,GET Doctors,200,,Thread Group 1-13,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,6,0,0
+1796600846933,5,GET Patients,200,,Thread Group 1-15,text,true,,3346,427,3,3,http://localhost:8080/api/patients,5,0,0
+1796600846938,6,GET Doctors,200,,Thread Group 1-15,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,6,0,0
+1796600846938,7,GET Patient Appointments,200,,Thread Group 1-13,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,7,0,0
+1796600846944,7,GET Patient Appointments,200,,Thread Group 1-15,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,7,0,0
+1796600846945,7,GET Patient Invoices,200,,Thread Group 1-13,text,true,,663,445,3,3,http://localhost:8080/api/billing/invoices/patient/1,7,0,0
+1796600846951,7,GET Patient Invoices,200,,Thread Group 1-15,text,true,,663,445,3,3,http://localhost:8080/api/billing/invoices/patient/1,7,0,0
+1796600846895,89,POST Login,200,,Thread Group 1-14,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,89,0,0
+1796600846985,6,GET Patients,200,,Thread Group 1-14,text,true,,3346,427,3,3,http://localhost:8080/api/patients,6,0,0
+1796600846991,6,GET Doctors,200,,Thread Group 1-14,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,6,0,0
+1796600846997,8,GET Patient Appointments,200,,Thread Group 1-14,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,8,0,0
+1796600847005,6,GET Patient Invoices,200,,Thread Group 1-14,text,true,,663,445,3,3,http://localhost:8080/api/billing/invoices/patient/1,6,0,0
+1796600846953,86,POST Login,200,,Thread Group 1-13,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,85,0,0
+1796600846958,84,POST Login,200,,Thread Group 1-15,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,84,0,0
+1796600847039,8,GET Patients,200,,Thread Group 1-13,text,true,,3346,427,3,3,http://localhost:8080/api/patients,8,0,0
+1796600847043,9,GET Patients,200,,Thread Group 1-15,text,true,,3346,427,3,3,http://localhost:8080/api/patients,9,0,0
+1796600847047,7,GET Doctors,200,,Thread Group 1-13,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,7,0,0
+1796600847052,6,GET Doctors,200,,Thread Group 1-15,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,6,0,0
+1796600847054,8,GET Patient Appointments,200,,Thread Group 1-13,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,7,0,0
+1796600847059,7,GET Patient Appointments,200,,Thread Group 1-15,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,7,0,0
+1796600847062,6,GET Patient Invoices,200,,Thread Group 1-13,text,true,,663,445,3,3,http://localhost:8080/api/billing/invoices/patient/1,6,0,0
+1796600847067,6,GET Patient Invoices,200,,Thread Group 1-15,text,true,,663,445,2,2,http://localhost:8080/api/billing/invoices/patient/1,6,0,0
+1796600847012,89,POST Login,200,,Thread Group 1-14,text,true,,1157,232,2,2,http://localhost:8080/api/auth/login,89,0,0
+1796600847101,6,GET Patients,200,,Thread Group 1-14,text,true,,3346,427,2,2,http://localhost:8080/api/patients,6,0,0
+1796600847108,5,GET Doctors,200,,Thread Group 1-14,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,5,0,0
+1796600847113,9,GET Patient Appointments,200,,Thread Group 1-14,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,9,0,0
+1796600847122,7,GET Patient Invoices,200,,Thread Group 1-14,text,true,,663,445,3,3,http://localhost:8080/api/billing/invoices/patient/1,7,0,0
+1796600847073,89,POST Login,200,,Thread Group 1-15,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,89,0,0
+1796600847163,6,GET Patients,200,,Thread Group 1-15,text,true,,3346,427,3,3,http://localhost:8080/api/patients,6,0,0
+1796600847169,6,GET Doctors,200,,Thread Group 1-15,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,6,0,0
+1796600847175,6,GET Patient Appointments,200,,Thread Group 1-15,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,6,0,0
+1796600847182,6,GET Patient Invoices,200,,Thread Group 1-15,text,true,,663,445,3,3,http://localhost:8080/api/billing/invoices/patient/1,6,0,0
+1796600847113,96,POST Login,200,,Thread Group 1-16,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,96,0,2
+1796600847209,6,GET Patients,200,,Thread Group 1-16,text,true,,3346,427,3,3,http://localhost:8080/api/patients,6,0,0
+1796600847129,87,POST Login,200,,Thread Group 1-14,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,87,0,0
+1796600847215,6,GET Doctors,200,,Thread Group 1-16,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,6,0,0
+1796600847216,7,GET Patients,200,,Thread Group 1-14,text,true,,3346,427,3,3,http://localhost:8080/api/patients,7,0,0
+1796600847222,7,GET Patient Appointments,200,,Thread Group 1-16,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,7,0,0
+1796600847223,6,GET Doctors,200,,Thread Group 1-14,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,6,0,0
+1796600847229,7,GET Patient Invoices,200,,Thread Group 1-16,text,true,,663,445,3,3,http://localhost:8080/api/billing/invoices/patient/1,7,0,0
+1796600847229,8,GET Patient Appointments,200,,Thread Group 1-14,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,8,0,0
+1796600847237,7,GET Patient Invoices,200,,Thread Group 1-14,text,true,,663,445,3,3,http://localhost:8080/api/billing/invoices/patient/1,7,0,0
+1796600847188,87,POST Login,200,,Thread Group 1-15,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,87,0,0
+1796600847276,6,GET Patients,200,,Thread Group 1-15,text,true,,3346,427,3,3,http://localhost:8080/api/patients,6,0,0
+1796600847282,6,GET Doctors,200,,Thread Group 1-15,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,6,0,0
+1796600847288,7,GET Patient Appointments,200,,Thread Group 1-15,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,7,0,0
+1796600847295,6,GET Patient Invoices,200,,Thread Group 1-15,text,true,,663,445,3,3,http://localhost:8080/api/billing/invoices/patient/1,6,0,0
+1796600847237,82,POST Login,200,,Thread Group 1-16,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,82,0,0
+1796600847320,6,GET Patients,200,,Thread Group 1-16,text,true,,3346,427,3,3,http://localhost:8080/api/patients,6,0,0
+1796600847244,85,POST Login,200,,Thread Group 1-14,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,85,0,0
+1796600847326,6,GET Doctors,200,,Thread Group 1-16,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,6,0,0
+1796600847330,6,GET Patients,200,,Thread Group 1-14,text,true,,3346,427,3,3,http://localhost:8080/api/patients,6,0,0
+1796600847333,7,GET Patient Appointments,200,,Thread Group 1-16,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,7,0,0
+1796600847336,7,GET Doctors,200,,Thread Group 1-14,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,7,0,0
+1796600847340,7,GET Patient Invoices,200,,Thread Group 1-16,text,true,,663,445,3,3,http://localhost:8080/api/billing/invoices/patient/1,7,0,0
+1796600847343,8,GET Patient Appointments,200,,Thread Group 1-14,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,8,0,0
+1796600847351,6,GET Patient Invoices,200,,Thread Group 1-14,text,true,,663,445,3,3,http://localhost:8080/api/billing/invoices/patient/1,6,0,0
+1796600847301,86,POST Login,200,,Thread Group 1-15,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,86,0,0
+1796600847387,7,GET Patients,200,,Thread Group 1-15,text,true,,3346,427,3,3,http://localhost:8080/api/patients,7,0,0
+1796600847394,6,GET Doctors,200,,Thread Group 1-15,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,6,0,0
+1796600847400,7,GET Patient Appointments,200,,Thread Group 1-15,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,7,0,0
+1796600847407,7,GET Patient Invoices,200,,Thread Group 1-15,text,true,,663,445,3,3,http://localhost:8080/api/billing/invoices/patient/1,7,0,0
+1796600847348,89,POST Login,200,,Thread Group 1-16,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,89,0,0
+1796600847438,5,GET Patients,200,,Thread Group 1-16,text,true,,3346,427,3,3,http://localhost:8080/api/patients,5,0,0
+1796600847358,90,POST Login,200,,Thread Group 1-14,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,90,0,0
+1796600847444,6,GET Doctors,200,,Thread Group 1-16,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,6,0,0
+1796600847449,6,GET Patients,200,,Thread Group 1-14,text,true,,3346,427,3,3,http://localhost:8080/api/patients,6,0,0
+1796600847450,7,GET Patient Appointments,200,,Thread Group 1-16,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,7,0,0
+1796600847455,6,GET Doctors,200,,Thread Group 1-14,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,6,0,0
+1796600847457,7,GET Patient Invoices,200,,Thread Group 1-16,text,true,,663,445,3,3,http://localhost:8080/api/billing/invoices/patient/1,7,0,0
+1796600847461,8,GET Patient Appointments,200,,Thread Group 1-14,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,8,0,0
+1796600847469,5,GET Patient Invoices,200,,Thread Group 1-14,text,true,,663,445,3,3,http://localhost:8080/api/billing/invoices/patient/1,5,0,0
+1796600847415,83,POST Login,200,,Thread Group 1-15,text,true,,1157,232,2,2,http://localhost:8080/api/auth/login,83,0,0
+1796600847498,6,GET Patients,200,,Thread Group 1-15,text,true,,3346,427,2,2,http://localhost:8080/api/patients,6,0,0
+1796600847504,6,GET Doctors,200,,Thread Group 1-15,text,true,,1891,426,2,2,http://localhost:8080/api/doctors,6,0,0
+1796600847511,9,GET Patient Appointments,200,,Thread Group 1-15,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,8,0,0
+1796600847520,6,GET Patient Invoices,200,,Thread Group 1-15,text,true,,663,445,3,3,http://localhost:8080/api/billing/invoices/patient/1,5,0,0
+1796600847464,86,POST Login,200,,Thread Group 1-16,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,86,0,0
+1796600847550,6,GET Patients,200,,Thread Group 1-16,text,true,,3346,427,3,3,http://localhost:8080/api/patients,6,0,0
+1796600847556,6,GET Doctors,200,,Thread Group 1-16,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,6,0,0
+1796600847562,7,GET Patient Appointments,200,,Thread Group 1-16,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,7,0,0
+1796600847569,6,GET Patient Invoices,200,,Thread Group 1-16,text,true,,663,445,3,3,http://localhost:8080/api/billing/invoices/patient/1,6,0,0
+1796600847513,90,POST Login,200,,Thread Group 1-17,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,90,0,2
+1796600847603,6,GET Patients,200,,Thread Group 1-17,text,true,,3346,427,3,3,http://localhost:8080/api/patients,6,0,0
+1796600847526,83,POST Login,200,,Thread Group 1-15,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,83,0,0
+1796600847610,7,GET Patients,200,,Thread Group 1-15,text,true,,3346,427,3,3,http://localhost:8080/api/patients,7,0,0
+1796600847610,7,GET Doctors,200,,Thread Group 1-17,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,7,0,0
+1796600847617,7,GET Doctors,200,,Thread Group 1-15,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,7,0,0
+1796600847617,9,GET Patient Appointments,200,,Thread Group 1-17,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,9,0,0
+1796600847625,9,GET Patient Appointments,200,,Thread Group 1-15,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,9,0,0
+1796600847626,11,GET Patient Invoices,200,,Thread Group 1-17,text,true,,663,445,3,3,http://localhost:8080/api/billing/invoices/patient/1,11,0,0
+1796600847634,8,GET Patient Invoices,200,,Thread Group 1-15,text,true,,663,445,3,3,http://localhost:8080/api/billing/invoices/patient/1,8,0,0
+1796600847575,90,POST Login,200,,Thread Group 1-16,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,90,0,0
+1796600847665,6,GET Patients,200,,Thread Group 1-16,text,true,,3346,427,3,3,http://localhost:8080/api/patients,6,0,0
+1796600847672,5,GET Doctors,200,,Thread Group 1-16,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,5,0,0
+1796600847677,7,GET Patient Appointments,200,,Thread Group 1-16,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,7,0,0
+1796600847684,6,GET Patient Invoices,200,,Thread Group 1-16,text,true,,663,445,3,3,http://localhost:8080/api/billing/invoices/patient/1,6,0,0
+1796600847638,84,POST Login,200,,Thread Group 1-17,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,84,0,0
+1796600847642,81,POST Login,200,,Thread Group 1-15,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,81,0,0
+1796600847722,6,GET Patients,200,,Thread Group 1-17,text,true,,3346,427,3,3,http://localhost:8080/api/patients,6,0,0
+1796600847723,6,GET Patients,200,,Thread Group 1-15,text,true,,3346,427,3,3,http://localhost:8080/api/patients,6,0,0
+1796600847728,6,GET Doctors,200,,Thread Group 1-17,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,6,0,0
+1796600847729,6,GET Doctors,200,,Thread Group 1-15,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,6,0,0
+1796600847734,8,GET Patient Appointments,200,,Thread Group 1-17,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,8,0,0
+1796600847735,8,GET Patient Appointments,200,,Thread Group 1-15,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,8,0,0
+1796600847742,5,GET Patient Invoices,200,,Thread Group 1-17,text,true,,663,445,3,3,http://localhost:8080/api/billing/invoices/patient/1,5,0,0
+1796600847743,7,GET Patient Invoices,200,,Thread Group 1-15,text,true,,663,445,3,3,http://localhost:8080/api/billing/invoices/patient/1,6,0,0
+1796600847690,84,POST Login,200,,Thread Group 1-16,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,84,0,0
+1796600847775,5,GET Patients,200,,Thread Group 1-16,text,true,,3346,427,3,3,http://localhost:8080/api/patients,5,0,0
+1796600847780,6,GET Doctors,200,,Thread Group 1-16,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,6,0,0
+1796600847786,7,GET Patient Appointments,200,,Thread Group 1-16,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,7,0,0
+1796600847793,6,GET Patient Invoices,200,,Thread Group 1-16,text,true,,663,445,3,3,http://localhost:8080/api/billing/invoices/patient/1,6,0,0
+1796600847748,92,POST Login,200,,Thread Group 1-17,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,92,0,0
+1796600847750,92,POST Login,200,,Thread Group 1-15,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,91,0,0
+1796600847841,7,GET Patients,200,,Thread Group 1-17,text,true,,3346,427,3,3,http://localhost:8080/api/patients,7,0,0
+1796600847842,8,GET Patients,200,,Thread Group 1-15,text,true,,3346,427,3,3,http://localhost:8080/api/patients,8,0,0
+1796600847849,6,GET Doctors,200,,Thread Group 1-17,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,6,0,0
+1796600847850,7,GET Doctors,200,,Thread Group 1-15,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,7,0,0
+1796600847855,9,GET Patient Appointments,200,,Thread Group 1-17,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,8,0,0
+1796600847857,8,GET Patient Appointments,200,,Thread Group 1-15,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,8,0,0
+1796600847864,7,GET Patient Invoices,200,,Thread Group 1-17,text,true,,663,445,3,3,http://localhost:8080/api/billing/invoices/patient/1,7,0,0
+1796600847865,6,GET Patient Invoices,200,,Thread Group 1-15,text,true,,663,445,3,3,http://localhost:8080/api/billing/invoices/patient/1,6,0,0
+1796600847800,98,POST Login,200,,Thread Group 1-16,text,true,,1157,232,2,2,http://localhost:8080/api/auth/login,98,0,0
+1796600847898,6,GET Patients,200,,Thread Group 1-16,text,true,,3346,427,2,2,http://localhost:8080/api/patients,6,0,0
+1796600847905,6,GET Doctors,200,,Thread Group 1-16,text,true,,1891,426,2,2,http://localhost:8080/api/doctors,6,0,0
+1796600847911,9,GET Patient Appointments,200,,Thread Group 1-16,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,8,0,0
+1796600847920,6,GET Patient Invoices,200,,Thread Group 1-16,text,true,,663,445,3,3,http://localhost:8080/api/billing/invoices/patient/1,6,0,0
+1796600847872,90,POST Login,200,,Thread Group 1-17,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,89,0,0
+1796600847962,4,GET Patients,200,,Thread Group 1-17,text,true,,3346,427,3,3,http://localhost:8080/api/patients,4,0,0
+1796600847966,5,GET Doctors,200,,Thread Group 1-17,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,5,0,0
+1796600847971,6,GET Patient Appointments,200,,Thread Group 1-17,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,6,0,0
+1796600847977,6,GET Patient Invoices,200,,Thread Group 1-17,text,true,,663,445,3,3,http://localhost:8080/api/billing/invoices/patient/1,6,0,0
+1796600847912,83,POST Login,200,,Thread Group 1-18,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,83,0,2
+1796600847995,6,GET Patients,200,,Thread Group 1-18,text,true,,3346,427,3,3,http://localhost:8080/api/patients,6,0,0
+1796600848002,6,GET Doctors,200,,Thread Group 1-18,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,6,0,0
+1796600847927,82,POST Login,200,,Thread Group 1-16,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,82,0,0
+1796600848009,6,GET Patients,200,,Thread Group 1-16,text,true,,3346,427,3,3,http://localhost:8080/api/patients,6,0,0
+1796600848008,7,GET Patient Appointments,200,,Thread Group 1-18,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,7,0,0
+1796600848015,6,GET Doctors,200,,Thread Group 1-16,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,6,0,0
+1796600848015,6,GET Patient Invoices,200,,Thread Group 1-18,text,true,,663,445,3,3,http://localhost:8080/api/billing/invoices/patient/1,6,0,0
+1796600848021,6,GET Patient Appointments,200,,Thread Group 1-16,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,6,0,0
+1796600848028,5,GET Patient Invoices,200,,Thread Group 1-16,text,true,,663,445,3,3,http://localhost:8080/api/billing/invoices/patient/1,5,0,0
+1796600847983,80,POST Login,200,,Thread Group 1-17,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,80,0,0
+1796600848063,5,GET Patients,200,,Thread Group 1-17,text,true,,3346,427,3,3,http://localhost:8080/api/patients,5,0,0
+1796600848069,5,GET Doctors,200,,Thread Group 1-17,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,5,0,0
+1796600848074,6,GET Patient Appointments,200,,Thread Group 1-17,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,6,0,0
+1796600848081,5,GET Patient Invoices,200,,Thread Group 1-17,text,true,,663,445,3,3,http://localhost:8080/api/billing/invoices/patient/1,5,0,0
+1796600848021,78,POST Login,200,,Thread Group 1-18,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,78,0,0
+1796600848099,5,GET Patients,200,,Thread Group 1-18,text,true,,3346,427,3,3,http://localhost:8080/api/patients,5,0,0
+1796600848104,5,GET Doctors,200,,Thread Group 1-18,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,5,0,0
+1796600848033,77,POST Login,200,,Thread Group 1-16,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,77,0,0
+1796600848109,6,GET Patient Appointments,200,,Thread Group 1-18,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,6,0,0
+1796600848111,5,GET Patients,200,,Thread Group 1-16,text,true,,3346,427,3,3,http://localhost:8080/api/patients,5,0,0
+1796600848116,5,GET Patient Invoices,200,,Thread Group 1-18,text,true,,663,445,3,3,http://localhost:8080/api/billing/invoices/patient/1,5,0,0
+1796600848116,5,GET Doctors,200,,Thread Group 1-16,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,5,0,0
+1796600848121,6,GET Patient Appointments,200,,Thread Group 1-16,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,6,0,0
+1796600848127,5,GET Patient Invoices,200,,Thread Group 1-16,text,true,,663,445,3,3,http://localhost:8080/api/billing/invoices/patient/1,5,0,0
+1796600848086,76,POST Login,200,,Thread Group 1-17,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,76,0,0
+1796600848162,5,GET Patients,200,,Thread Group 1-17,text,true,,3346,427,3,3,http://localhost:8080/api/patients,5,0,0
+1796600848167,5,GET Doctors,200,,Thread Group 1-17,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,5,0,0
+1796600848172,6,GET Patient Appointments,200,,Thread Group 1-17,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,6,0,0
+1796600848178,5,GET Patient Invoices,200,,Thread Group 1-17,text,true,,663,445,3,3,http://localhost:8080/api/billing/invoices/patient/1,5,0,0
+1796600848121,75,POST Login,200,,Thread Group 1-18,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,75,0,0
+1796600848197,5,GET Patients,200,,Thread Group 1-18,text,true,,3346,427,3,3,http://localhost:8080/api/patients,5,0,0
+1796600848202,6,GET Doctors,200,,Thread Group 1-18,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,6,0,0
+1796600848132,76,POST Login,200,,Thread Group 1-16,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,76,0,0
+1796600848208,6,GET Patients,200,,Thread Group 1-16,text,true,,3346,427,3,3,http://localhost:8080/api/patients,6,0,0
+1796600848208,7,GET Patient Appointments,200,,Thread Group 1-18,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,7,0,0
+1796600848214,6,GET Doctors,200,,Thread Group 1-16,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,6,0,0
+1796600848215,6,GET Patient Invoices,200,,Thread Group 1-18,text,true,,663,445,3,3,http://localhost:8080/api/billing/invoices/patient/1,6,0,0
+1796600848220,7,GET Patient Appointments,200,,Thread Group 1-16,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,7,0,0
+1796600848227,6,GET Patient Invoices,200,,Thread Group 1-16,text,true,,663,445,3,3,http://localhost:8080/api/billing/invoices/patient/1,6,0,0
+1796600848183,79,POST Login,200,,Thread Group 1-17,text,true,,1157,232,2,2,http://localhost:8080/api/auth/login,79,0,0
+1796600848263,5,GET Patients,200,,Thread Group 1-17,text,true,,3346,427,2,2,http://localhost:8080/api/patients,5,0,0
+1796600848268,5,GET Doctors,200,,Thread Group 1-17,text,true,,1891,426,2,2,http://localhost:8080/api/doctors,5,0,0
+1796600848273,7,GET Patient Appointments,200,,Thread Group 1-17,text,true,,1828,441,2,2,http://localhost:8080/api/appointments/patient/1,7,0,0
+1796600848280,5,GET Patient Invoices,200,,Thread Group 1-17,text,true,,663,445,2,2,http://localhost:8080/api/billing/invoices/patient/1,5,0,0
+1796600848221,79,POST Login,200,,Thread Group 1-18,text,true,,1157,232,2,2,http://localhost:8080/api/auth/login,79,0,0
+1796600848300,5,GET Patients,200,,Thread Group 1-18,text,true,,3346,427,2,2,http://localhost:8080/api/patients,5,0,0
+1796600848305,5,GET Doctors,200,,Thread Group 1-18,text,true,,1891,426,2,2,http://localhost:8080/api/doctors,5,0,0
+1796600848310,8,GET Patient Appointments,200,,Thread Group 1-18,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,8,0,0
+1796600848318,7,GET Patient Invoices,200,,Thread Group 1-18,text,true,,663,445,3,3,http://localhost:8080/api/billing/invoices/patient/1,7,0,0
+1796600848285,78,POST Login,200,,Thread Group 1-17,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,78,0,0
+1796600848364,4,GET Patients,200,,Thread Group 1-17,text,true,,3346,427,3,3,http://localhost:8080/api/patients,4,0,0
+1796600848369,5,GET Doctors,200,,Thread Group 1-17,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,5,0,0
+1796600848374,5,GET Patient Appointments,200,,Thread Group 1-17,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,5,0,0
+1796600848379,6,GET Patient Invoices,200,,Thread Group 1-17,text,true,,663,445,3,3,http://localhost:8080/api/billing/invoices/patient/1,6,0,0
+1796600848314,83,POST Login,200,,Thread Group 1-19,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,83,0,2
+1796600848397,7,GET Patients,200,,Thread Group 1-19,text,true,,3346,427,3,3,http://localhost:8080/api/patients,6,0,0
+1796600848325,80,POST Login,200,,Thread Group 1-18,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,80,0,0
+1796600848404,6,GET Doctors,200,,Thread Group 1-19,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,6,0,0
+1796600848405,6,GET Patients,200,,Thread Group 1-18,text,true,,3346,427,3,3,http://localhost:8080/api/patients,6,0,0
+1796600848412,5,GET Doctors,200,,Thread Group 1-18,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,5,0,0
+1796600848410,7,GET Patient Appointments,200,,Thread Group 1-19,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,7,0,0
+1796600848417,6,GET Patient Invoices,200,,Thread Group 1-19,text,true,,663,445,3,3,http://localhost:8080/api/billing/invoices/patient/1,6,0,0
+1796600848417,7,GET Patient Appointments,200,,Thread Group 1-18,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,7,0,0
+1796600848425,5,GET Patient Invoices,200,,Thread Group 1-18,text,true,,663,445,3,3,http://localhost:8080/api/billing/invoices/patient/1,5,0,0
+1796600848385,82,POST Login,200,,Thread Group 1-17,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,82,0,0
+1796600848467,5,GET Patients,200,,Thread Group 1-17,text,true,,3346,427,3,3,http://localhost:8080/api/patients,5,0,0
+1796600848473,4,GET Doctors,200,,Thread Group 1-17,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,4,0,0
+1796600848478,6,GET Patient Appointments,200,,Thread Group 1-17,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,6,0,0
+1796600848484,6,GET Patient Invoices,200,,Thread Group 1-17,text,true,,663,445,3,3,http://localhost:8080/api/billing/invoices/patient/1,6,0,0
+1796600848423,75,POST Login,200,,Thread Group 1-19,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,75,0,0
+1796600848498,6,GET Patients,200,,Thread Group 1-19,text,true,,3346,427,3,3,http://localhost:8080/api/patients,6,0,0
+1796600848504,6,GET Doctors,200,,Thread Group 1-19,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,6,0,0
+1796600848430,82,POST Login,200,,Thread Group 1-18,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,81,0,0
+1796600848512,7,GET Patients,200,,Thread Group 1-18,text,true,,3346,427,3,3,http://localhost:8080/api/patients,7,0,0
+1796600848510,9,GET Patient Appointments,200,,Thread Group 1-19,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,9,0,0
+1796600848519,6,GET Doctors,200,,Thread Group 1-18,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,6,0,0
+1796600848519,6,GET Patient Invoices,200,,Thread Group 1-19,text,true,,663,445,3,3,http://localhost:8080/api/billing/invoices/patient/1,6,0,0
+1796600848525,6,GET Patient Appointments,200,,Thread Group 1-18,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,6,0,0
+1796600848532,6,GET Patient Invoices,200,,Thread Group 1-18,text,true,,663,445,3,3,http://localhost:8080/api/billing/invoices/patient/1,6,0,0
+1796600848490,88,POST Login,200,,Thread Group 1-17,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,88,0,0
+1796600848578,6,GET Patients,200,,Thread Group 1-17,text,true,,3346,427,3,3,http://localhost:8080/api/patients,6,0,0
+1796600848584,6,GET Doctors,200,,Thread Group 1-17,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,6,0,0
+1796600848590,17,GET Patient Appointments,200,,Thread Group 1-17,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,17,0,0
+1796600848607,6,GET Patient Invoices,200,,Thread Group 1-17,text,true,,663,445,3,3,http://localhost:8080/api/billing/invoices/patient/1,6,0,0
+1796600848525,95,POST Login,200,,Thread Group 1-19,text,true,,1157,232,2,2,http://localhost:8080/api/auth/login,95,0,0
+1796600848620,6,GET Patients,200,,Thread Group 1-19,text,true,,3346,427,2,2,http://localhost:8080/api/patients,6,0,0
+1796600848539,93,POST Login,200,,Thread Group 1-18,text,true,,1157,232,2,2,http://localhost:8080/api/auth/login,93,0,0
+1796600848626,7,GET Doctors,200,,Thread Group 1-19,text,true,,1891,426,2,2,http://localhost:8080/api/doctors,7,0,0
+1796600848632,7,GET Patients,200,,Thread Group 1-18,text,true,,3346,427,2,2,http://localhost:8080/api/patients,7,0,0
+1796600848633,8,GET Patient Appointments,200,,Thread Group 1-19,text,true,,1828,441,2,2,http://localhost:8080/api/appointments/patient/1,8,0,0
+1796600848639,7,GET Doctors,200,,Thread Group 1-18,text,true,,1891,426,2,2,http://localhost:8080/api/doctors,7,0,0
+1796600848642,7,GET Patient Invoices,200,,Thread Group 1-19,text,true,,663,445,2,2,http://localhost:8080/api/billing/invoices/patient/1,7,0,0
+1796600848646,10,GET Patient Appointments,200,,Thread Group 1-18,text,true,,1828,441,2,2,http://localhost:8080/api/appointments/patient/1,10,0,0
+1796600848656,7,GET Patient Invoices,200,,Thread Group 1-18,text,true,,663,445,2,2,http://localhost:8080/api/billing/invoices/patient/1,7,0,0
+1796600848650,79,POST Login,200,,Thread Group 1-19,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,79,0,0
+1796600848729,5,GET Patients,200,,Thread Group 1-19,text,true,,3346,427,3,3,http://localhost:8080/api/patients,5,0,0
+1796600848663,74,POST Login,200,,Thread Group 1-18,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,74,0,0
+1796600848734,5,GET Doctors,200,,Thread Group 1-19,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,5,0,0
+1796600848738,5,GET Patients,200,,Thread Group 1-18,text,true,,3346,427,3,3,http://localhost:8080/api/patients,5,0,0
+1796600848739,6,GET Patient Appointments,200,,Thread Group 1-19,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,6,0,0
+1796600848743,5,GET Doctors,200,,Thread Group 1-18,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,5,0,0
+1796600848745,6,GET Patient Invoices,200,,Thread Group 1-19,text,true,,663,445,3,3,http://localhost:8080/api/billing/invoices/patient/1,5,0,0
+1796600848748,6,GET Patient Appointments,200,,Thread Group 1-18,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,6,0,0
+1796600848755,4,GET Patient Invoices,200,,Thread Group 1-18,text,true,,663,445,3,3,http://localhost:8080/api/billing/invoices/patient/1,4,0,0
+1796600848713,79,POST Login,200,,Thread Group 1-20,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,79,0,1
+1796600848793,4,GET Patients,200,,Thread Group 1-20,text,true,,3346,427,3,3,http://localhost:8080/api/patients,4,0,0
+1796600848797,5,GET Doctors,200,,Thread Group 1-20,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,5,0,0
+1796600848802,5,GET Patient Appointments,200,,Thread Group 1-20,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,5,0,0
+1796600848808,5,GET Patient Invoices,200,,Thread Group 1-20,text,true,,663,445,3,3,http://localhost:8080/api/billing/invoices/patient/1,5,0,0
+1796600848751,73,POST Login,200,,Thread Group 1-19,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,73,0,0
+1796600848824,5,GET Patients,200,,Thread Group 1-19,text,true,,3346,427,3,3,http://localhost:8080/api/patients,5,0,0
+1796600848759,73,POST Login,200,,Thread Group 1-18,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,73,0,0
+1796600848829,4,GET Doctors,200,,Thread Group 1-19,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,4,0,0
+1796600848833,4,GET Patients,200,,Thread Group 1-18,text,true,,3346,427,3,3,http://localhost:8080/api/patients,4,0,0
+1796600848834,5,GET Patient Appointments,200,,Thread Group 1-19,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,5,0,0
+1796600848837,6,GET Doctors,200,,Thread Group 1-18,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,6,0,0
+1796600848840,5,GET Patient Invoices,200,,Thread Group 1-19,text,true,,663,445,3,3,http://localhost:8080/api/billing/invoices/patient/1,5,0,0
+1796600848843,7,GET Patient Appointments,200,,Thread Group 1-18,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,7,0,0
+1796600848850,6,GET Patient Invoices,200,,Thread Group 1-18,text,true,,663,445,3,3,http://localhost:8080/api/billing/invoices/patient/1,6,0,0
+1796600848813,77,POST Login,200,,Thread Group 1-20,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,77,0,0
+1796600848891,6,GET Patients,200,,Thread Group 1-20,text,true,,3346,427,3,3,http://localhost:8080/api/patients,6,0,0
+1796600848897,5,GET Doctors,200,,Thread Group 1-20,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,5,0,0
+1796600848903,9,GET Patient Appointments,200,,Thread Group 1-20,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,7,0,0
+1796600848912,6,GET Patient Invoices,200,,Thread Group 1-20,text,true,,663,445,3,3,http://localhost:8080/api/billing/invoices/patient/1,6,0,0
+1796600848845,86,POST Login,200,,Thread Group 1-19,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,86,0,0
+1796600848932,6,GET Patients,200,,Thread Group 1-19,text,true,,3346,427,3,3,http://localhost:8080/api/patients,6,0,0
+1796600848856,86,POST Login,200,,Thread Group 1-18,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,86,0,0
+1796600848938,7,GET Doctors,200,,Thread Group 1-19,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,7,0,0
+1796600848943,7,GET Patients,200,,Thread Group 1-18,text,true,,3346,427,3,3,http://localhost:8080/api/patients,7,0,0
+1796600848946,7,GET Patient Appointments,200,,Thread Group 1-19,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,7,0,0
+1796600848950,7,GET Doctors,200,,Thread Group 1-18,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,7,0,0
+1796600848954,7,GET Patient Invoices,200,,Thread Group 1-19,text,true,,663,445,3,3,http://localhost:8080/api/billing/invoices/patient/1,7,0,0
+1796600848957,9,GET Patient Appointments,200,,Thread Group 1-18,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,9,0,0
+1796600848966,7,GET Patient Invoices,200,,Thread Group 1-18,text,true,,663,445,3,3,http://localhost:8080/api/billing/invoices/patient/1,7,0,0
+1796600848919,100,POST Login,200,,Thread Group 1-20,text,true,,1157,232,2,2,http://localhost:8080/api/auth/login,100,0,0
+1796600849019,8,GET Patients,200,,Thread Group 1-20,text,true,,3346,427,2,2,http://localhost:8080/api/patients,7,0,0
+1796600849027,6,GET Doctors,200,,Thread Group 1-20,text,true,,1891,426,2,2,http://localhost:8080/api/doctors,6,0,0
+1796600849033,7,GET Patient Appointments,200,,Thread Group 1-20,text,true,,1828,441,2,2,http://localhost:8080/api/appointments/patient/1,7,0,0
+1796600849041,7,GET Patient Invoices,200,,Thread Group 1-20,text,true,,663,445,2,2,http://localhost:8080/api/billing/invoices/patient/1,7,0,0
+1796600848961,98,POST Login,200,,Thread Group 1-19,text,true,,1157,232,2,2,http://localhost:8080/api/auth/login,98,0,0
+1796600849059,12,GET Patients,200,,Thread Group 1-19,text,true,,3346,427,2,2,http://localhost:8080/api/patients,12,0,0
+1796600849072,6,GET Doctors,200,,Thread Group 1-19,text,true,,1891,426,2,2,http://localhost:8080/api/doctors,6,0,0
+1796600849078,9,GET Patient Appointments,200,,Thread Group 1-19,text,true,,1828,441,2,2,http://localhost:8080/api/appointments/patient/1,9,0,0
+1796600849087,7,GET Patient Invoices,200,,Thread Group 1-19,text,true,,663,445,2,2,http://localhost:8080/api/billing/invoices/patient/1,7,0,0
+1796600849049,90,POST Login,200,,Thread Group 1-20,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,90,0,0
+1796600849140,5,GET Patients,200,,Thread Group 1-20,text,true,,3346,427,3,3,http://localhost:8080/api/patients,5,0,0
+1796600849145,6,GET Doctors,200,,Thread Group 1-20,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,6,0,0
+1796600849152,7,GET Patient Appointments,200,,Thread Group 1-20,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,7,0,0
+1796600849159,6,GET Patient Invoices,200,,Thread Group 1-20,text,true,,663,445,3,3,http://localhost:8080/api/billing/invoices/patient/1,6,0,0
+1796600849094,79,POST Login,200,,Thread Group 1-19,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,79,0,0
+1796600849174,6,GET Patients,200,,Thread Group 1-19,text,true,,3346,427,3,3,http://localhost:8080/api/patients,5,0,0
+1796600849180,5,GET Doctors,200,,Thread Group 1-19,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,5,0,0
+1796600849186,6,GET Patient Appointments,200,,Thread Group 1-19,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,6,0,0
+1796600849113,84,POST Login,200,,Thread Group 1-21,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,84,0,1
+1796600849192,6,GET Patient Invoices,200,,Thread Group 1-19,text,true,,663,445,3,3,http://localhost:8080/api/billing/invoices/patient/1,6,0,0
+1796600849198,6,GET Patients,200,,Thread Group 1-21,text,true,,3346,427,3,3,http://localhost:8080/api/patients,6,0,0
+1796600849204,5,GET Doctors,200,,Thread Group 1-21,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,5,0,0
+1796600849209,6,GET Patient Appointments,200,,Thread Group 1-21,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,6,0,0
+1796600849216,4,GET Patient Invoices,200,,Thread Group 1-21,text,true,,663,445,3,3,http://localhost:8080/api/billing/invoices/patient/1,4,0,0
+1796600849165,84,POST Login,200,,Thread Group 1-20,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,84,0,0
+1796600849249,6,GET Patients,200,,Thread Group 1-20,text,true,,3346,427,3,3,http://localhost:8080/api/patients,6,0,0
+1796600849256,5,GET Doctors,200,,Thread Group 1-20,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,5,0,0
+1796600849261,5,GET Patient Appointments,200,,Thread Group 1-20,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,5,0,0
+1796600849267,4,GET Patient Invoices,200,,Thread Group 1-20,text,true,,663,445,3,3,http://localhost:8080/api/billing/invoices/patient/1,4,0,0
+1796600849198,86,POST Login,200,,Thread Group 1-19,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,86,0,0
+1796600849284,5,GET Patients,200,,Thread Group 1-19,text,true,,3346,427,3,3,http://localhost:8080/api/patients,5,0,0
+1796600849289,5,GET Doctors,200,,Thread Group 1-19,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,5,0,0
+1796600849294,7,GET Patient Appointments,200,,Thread Group 1-19,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,7,0,0
+1796600849220,82,POST Login,200,,Thread Group 1-21,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,82,0,0
+1796600849301,6,GET Patient Invoices,200,,Thread Group 1-19,text,true,,663,445,3,3,http://localhost:8080/api/billing/invoices/patient/1,6,0,0
+1796600849302,5,GET Patients,200,,Thread Group 1-21,text,true,,3346,427,3,3,http://localhost:8080/api/patients,5,0,0
+1796600849307,6,GET Doctors,200,,Thread Group 1-21,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,6,0,0
+1796600849313,6,GET Patient Appointments,200,,Thread Group 1-21,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,6,0,0
+1796600849319,5,GET Patient Invoices,200,,Thread Group 1-21,text,true,,663,445,3,3,http://localhost:8080/api/billing/invoices/patient/1,5,0,0
+1796600849271,83,POST Login,200,,Thread Group 1-20,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,83,0,0
+1796600849355,5,GET Patients,200,,Thread Group 1-20,text,true,,3346,427,3,3,http://localhost:8080/api/patients,5,0,0
+1796600849360,5,GET Doctors,200,,Thread Group 1-20,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,5,0,0
+1796600849365,6,GET Patient Appointments,200,,Thread Group 1-20,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,6,0,0
+1796600849372,5,GET Patient Invoices,200,,Thread Group 1-20,text,true,,663,445,3,3,http://localhost:8080/api/billing/invoices/patient/1,5,0,0
+1796600849307,81,POST Login,200,,Thread Group 1-19,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,81,0,0
+1796600849388,5,GET Patients,200,,Thread Group 1-19,text,true,,3346,427,3,3,http://localhost:8080/api/patients,5,0,0
+1796600849393,5,GET Doctors,200,,Thread Group 1-19,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,5,0,0
+1796600849324,78,POST Login,200,,Thread Group 1-21,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,78,0,0
+1796600849398,7,GET Patient Appointments,200,,Thread Group 1-19,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,7,0,0
+1796600849402,6,GET Patients,200,,Thread Group 1-21,text,true,,3343,427,3,3,http://localhost:8080/api/patients,6,0,0
+1796600849405,6,GET Patient Invoices,200,,Thread Group 1-19,text,true,,663,445,3,3,http://localhost:8080/api/billing/invoices/patient/1,6,0,0
+1796600849408,8,GET Doctors,200,,Thread Group 1-21,text,true,,1891,426,2,2,http://localhost:8080/api/doctors,8,0,0
+1796600849416,7,GET Patient Appointments,200,,Thread Group 1-21,text,true,,1828,441,2,2,http://localhost:8080/api/appointments/patient/1,7,0,0
+1796600849424,6,GET Patient Invoices,200,,Thread Group 1-21,text,true,,663,445,2,2,http://localhost:8080/api/billing/invoices/patient/1,5,0,0
+1796600849377,81,POST Login,200,,Thread Group 1-20,text,true,,1157,232,2,2,http://localhost:8080/api/auth/login,81,0,0
+1796600849458,6,GET Patients,200,,Thread Group 1-20,text,true,,3346,427,2,2,http://localhost:8080/api/patients,6,0,0
+1796600849464,5,GET Doctors,200,,Thread Group 1-20,text,true,,1891,426,2,2,http://localhost:8080/api/doctors,5,0,0
+1796600849469,7,GET Patient Appointments,200,,Thread Group 1-20,text,true,,1828,441,2,2,http://localhost:8080/api/appointments/patient/1,7,0,0
+1796600849476,5,GET Patient Invoices,200,,Thread Group 1-20,text,true,,663,445,2,2,http://localhost:8080/api/billing/invoices/patient/1,5,0,0
+1796600849430,78,POST Login,200,,Thread Group 1-21,text,true,,1157,232,2,2,http://localhost:8080/api/auth/login,78,0,0
+1796600849509,4,GET Patients,200,,Thread Group 1-21,text,true,,3346,427,3,3,http://localhost:8080/api/patients,4,0,0
+1796600849513,6,GET Doctors,200,,Thread Group 1-21,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,6,0,0
+1796600849520,6,GET Patient Appointments,200,,Thread Group 1-21,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,6,0,0
+1796600849526,4,GET Patient Invoices,200,,Thread Group 1-21,text,true,,663,445,3,3,http://localhost:8080/api/billing/invoices/patient/1,4,0,0
+1796600849481,77,POST Login,200,,Thread Group 1-20,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,77,0,0
+1796600849559,5,GET Patients,200,,Thread Group 1-20,text,true,,3346,427,3,3,http://localhost:8080/api/patients,5,0,0
+1796600849564,5,GET Doctors,200,,Thread Group 1-20,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,5,0,0
+1796600849569,5,GET Patient Appointments,200,,Thread Group 1-20,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,5,0,0
+1796600849575,4,GET Patient Invoices,200,,Thread Group 1-20,text,true,,663,445,3,3,http://localhost:8080/api/billing/invoices/patient/1,4,0,0
+1796600849513,79,POST Login,200,,Thread Group 1-22,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,79,0,1
+1796600849592,5,GET Patients,200,,Thread Group 1-22,text,true,,3346,427,3,3,http://localhost:8080/api/patients,5,0,0
+1796600849597,4,GET Doctors,200,,Thread Group 1-22,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,4,0,0
+1796600849531,72,POST Login,200,,Thread Group 1-21,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,72,0,0
+1796600849602,6,GET Patient Appointments,200,,Thread Group 1-22,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,6,0,0
+1796600849604,5,GET Patients,200,,Thread Group 1-21,text,true,,3346,427,3,3,http://localhost:8080/api/patients,5,0,0
+1796600849609,6,GET Patient Invoices,200,,Thread Group 1-22,text,true,,663,445,3,3,http://localhost:8080/api/billing/invoices/patient/1,6,0,0
+1796600849610,6,GET Doctors,200,,Thread Group 1-21,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,6,0,0
+1796600849617,8,GET Patient Appointments,200,,Thread Group 1-21,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,8,0,0
+1796600849625,7,GET Patient Invoices,200,,Thread Group 1-21,text,true,,663,445,3,3,http://localhost:8080/api/billing/invoices/patient/1,7,0,0
+1796600849579,85,POST Login,200,,Thread Group 1-20,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,85,0,0
+1796600849665,6,GET Patients,200,,Thread Group 1-20,text,true,,3346,427,3,3,http://localhost:8080/api/patients,6,0,0
+1796600849672,5,GET Doctors,200,,Thread Group 1-20,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,5,0,0
+1796600849678,7,GET Patient Appointments,200,,Thread Group 1-20,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,7,0,0
+1796600849686,6,GET Patient Invoices,200,,Thread Group 1-20,text,true,,663,445,3,3,http://localhost:8080/api/billing/invoices/patient/1,6,0,0
+1796600849615,94,POST Login,200,,Thread Group 1-22,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,94,0,0
+1796600849710,4,GET Patients,200,,Thread Group 1-22,text,true,,3346,427,3,3,http://localhost:8080/api/patients,4,0,0
+1796600849714,5,GET Doctors,200,,Thread Group 1-22,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,4,0,0
+1796600849632,89,POST Login,200,,Thread Group 1-21,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,89,0,0
+1796600849719,6,GET Patient Appointments,200,,Thread Group 1-22,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,6,0,0
+1796600849722,5,GET Patients,200,,Thread Group 1-21,text,true,,3346,427,3,3,http://localhost:8080/api/patients,5,0,0
+1796600849725,5,GET Patient Invoices,200,,Thread Group 1-22,text,true,,663,445,3,3,http://localhost:8080/api/billing/invoices/patient/1,5,0,0
+1796600849727,6,GET Doctors,200,,Thread Group 1-21,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,6,0,0
+1796600849733,7,GET Patient Appointments,200,,Thread Group 1-21,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,7,0,0
+1796600849740,6,GET Patient Invoices,200,,Thread Group 1-21,text,true,,663,445,3,3,http://localhost:8080/api/billing/invoices/patient/1,6,0,0
+1796600849692,82,POST Login,200,,Thread Group 1-20,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,82,0,0
+1796600849774,5,GET Patients,200,,Thread Group 1-20,text,true,,3346,427,3,3,http://localhost:8080/api/patients,5,0,0
+1796600849779,4,GET Doctors,200,,Thread Group 1-20,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,4,0,0
+1796600849784,5,GET Patient Appointments,200,,Thread Group 1-20,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,5,0,0
+1796600849789,4,GET Patient Invoices,200,,Thread Group 1-20,text,true,,663,445,3,3,http://localhost:8080/api/billing/invoices/patient/1,4,0,0
+1796600849731,76,POST Login,200,,Thread Group 1-22,text,true,,1157,232,2,2,http://localhost:8080/api/auth/login,76,0,0
+1796600849808,4,GET Patients,200,,Thread Group 1-22,text,true,,3346,427,2,2,http://localhost:8080/api/patients,4,0,0
+1796600849813,4,GET Doctors,200,,Thread Group 1-22,text,true,,1891,426,2,2,http://localhost:8080/api/doctors,4,0,0
+1796600849817,6,GET Patient Appointments,200,,Thread Group 1-22,text,true,,1828,441,2,2,http://localhost:8080/api/appointments/patient/1,6,0,0
+1796600849746,77,POST Login,200,,Thread Group 1-21,text,true,,1157,232,2,2,http://localhost:8080/api/auth/login,77,0,0
+1796600849823,5,GET Patients,200,,Thread Group 1-21,text,true,,3346,427,2,2,http://localhost:8080/api/patients,5,0,0
+1796600849823,5,GET Patient Invoices,200,,Thread Group 1-22,text,true,,663,445,2,2,http://localhost:8080/api/billing/invoices/patient/1,5,0,0
+1796600849828,5,GET Doctors,200,,Thread Group 1-21,text,true,,1891,426,2,2,http://localhost:8080/api/doctors,5,0,0
+1796600849833,6,GET Patient Appointments,200,,Thread Group 1-21,text,true,,1828,441,2,2,http://localhost:8080/api/appointments/patient/1,6,0,0
+1796600849839,5,GET Patient Invoices,200,,Thread Group 1-21,text,true,,663,445,2,2,http://localhost:8080/api/billing/invoices/patient/1,5,0,0
+1796600849828,73,POST Login,200,,Thread Group 1-22,text,true,,1157,232,2,2,http://localhost:8080/api/auth/login,73,0,0
+1796600849901,4,GET Patients,200,,Thread Group 1-22,text,true,,3346,427,2,2,http://localhost:8080/api/patients,4,0,0
+1796600849906,4,GET Doctors,200,,Thread Group 1-22,text,true,,1891,426,2,2,http://localhost:8080/api/doctors,4,0,0
+1796600849910,8,GET Patient Appointments,200,,Thread Group 1-22,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,8,0,0
+1796600849844,75,POST Login,200,,Thread Group 1-21,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,75,0,0
+1796600849919,5,GET Patient Invoices,200,,Thread Group 1-22,text,true,,663,445,3,3,http://localhost:8080/api/billing/invoices/patient/1,5,0,0
+1796600849919,5,GET Patients,200,,Thread Group 1-21,text,true,,3346,427,3,3,http://localhost:8080/api/patients,5,0,0
+1796600849925,5,GET Doctors,200,,Thread Group 1-21,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,5,0,0
+1796600849930,8,GET Patient Appointments,200,,Thread Group 1-21,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,8,0,0
+1796600849938,7,GET Patient Invoices,200,,Thread Group 1-21,text,true,,663,445,3,3,http://localhost:8080/api/billing/invoices/patient/1,7,0,0
+1796600849914,104,POST Login,200,,Thread Group 1-23,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,104,0,2
+1796600849925,95,POST Login,200,,Thread Group 1-22,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,95,0,0
+1796600850019,7,GET Patients,200,,Thread Group 1-23,text,true,,3346,427,3,3,http://localhost:8080/api/patients,7,0,0
+1796600850021,6,GET Patients,200,,Thread Group 1-22,text,true,,3346,427,3,3,http://localhost:8080/api/patients,6,0,0
+1796600850026,7,GET Doctors,200,,Thread Group 1-23,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,6,0,0
+1796600850028,5,GET Doctors,200,,Thread Group 1-22,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,5,0,0
+1796600850034,8,GET Patient Appointments,200,,Thread Group 1-22,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,8,0,0
+1796600849945,102,POST Login,200,,Thread Group 1-21,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,102,0,0
+1796600850042,10,GET Patient Invoices,200,,Thread Group 1-22,text,true,,663,445,3,3,http://localhost:8080/api/billing/invoices/patient/1,9,0,0
+1796600850033,22,GET Patient Appointments,200,,Thread Group 1-23,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,21,0,0
+1796600850048,8,GET Patients,200,,Thread Group 1-21,text,true,,3346,427,3,3,http://localhost:8080/api/patients,8,0,0
+1796600850055,10,GET Patient Invoices,200,,Thread Group 1-23,text,true,,663,445,3,3,http://localhost:8080/api/billing/invoices/patient/1,9,0,0
+1796600850056,11,GET Doctors,200,,Thread Group 1-21,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,11,0,0
+1796600850067,9,GET Patient Appointments,200,,Thread Group 1-21,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,9,0,0
+1796600850076,7,GET Patient Invoices,200,,Thread Group 1-21,text,true,,663,445,3,3,http://localhost:8080/api/billing/invoices/patient/1,7,0,0
+1796600850052,92,POST Login,200,,Thread Group 1-22,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,92,0,0
+1796600850145,5,GET Patients,200,,Thread Group 1-22,text,true,,3346,427,3,3,http://localhost:8080/api/patients,4,0,0
+1796600850065,88,POST Login,200,,Thread Group 1-23,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,88,0,0
+1796600850150,5,GET Doctors,200,,Thread Group 1-22,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,5,0,0
+1796600850153,6,GET Patients,200,,Thread Group 1-23,text,true,,3346,427,3,3,http://localhost:8080/api/patients,6,0,0
+1796600850155,7,GET Patient Appointments,200,,Thread Group 1-22,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,7,0,0
+1796600850159,6,GET Doctors,200,,Thread Group 1-23,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,6,0,0
+1796600850162,10,GET Patient Invoices,200,,Thread Group 1-22,text,true,,663,445,3,3,http://localhost:8080/api/billing/invoices/patient/1,10,0,0
+1796600850084,88,POST Login,200,,Thread Group 1-21,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,88,0,0
+1796600850165,10,GET Patient Appointments,200,,Thread Group 1-23,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,10,0,0
+1796600850173,5,GET Patients,200,,Thread Group 1-21,text,true,,3346,427,3,3,http://localhost:8080/api/patients,5,0,0
+1796600850175,6,GET Patient Invoices,200,,Thread Group 1-23,text,true,,663,445,3,3,http://localhost:8080/api/billing/invoices/patient/1,6,0,0
+1796600850179,5,GET Doctors,200,,Thread Group 1-21,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,5,0,0
+1796600850185,7,GET Patient Appointments,200,,Thread Group 1-21,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,7,0,0
+1796600850192,6,GET Patient Invoices,200,,Thread Group 1-21,text,true,,663,445,3,3,http://localhost:8080/api/billing/invoices/patient/1,6,0,0
+1796600850173,83,POST Login,200,,Thread Group 1-22,text,true,,1157,232,2,2,http://localhost:8080/api/auth/login,83,0,0
+1796600850256,4,GET Patients,200,,Thread Group 1-22,text,true,,3346,427,2,2,http://localhost:8080/api/patients,4,0,0
+1796600850181,83,POST Login,200,,Thread Group 1-23,text,true,,1157,232,2,2,http://localhost:8080/api/auth/login,83,0,0
+1796600850261,5,GET Doctors,200,,Thread Group 1-22,text,true,,1891,426,2,2,http://localhost:8080/api/doctors,5,0,0
+1796600850264,6,GET Patients,200,,Thread Group 1-23,text,true,,3346,427,2,2,http://localhost:8080/api/patients,6,0,0
+1796600850266,7,GET Patient Appointments,200,,Thread Group 1-22,text,true,,1828,441,2,2,http://localhost:8080/api/appointments/patient/1,7,0,0
+1796600850271,5,GET Doctors,200,,Thread Group 1-23,text,true,,1891,426,2,2,http://localhost:8080/api/doctors,5,0,0
+1796600850273,5,GET Patient Invoices,200,,Thread Group 1-22,text,true,,663,445,2,2,http://localhost:8080/api/billing/invoices/patient/1,5,0,0
+1796600850276,6,GET Patient Appointments,200,,Thread Group 1-23,text,true,,1828,441,2,2,http://localhost:8080/api/appointments/patient/1,6,0,0
+1796600850282,5,GET Patient Invoices,200,,Thread Group 1-23,text,true,,663,445,2,2,http://localhost:8080/api/billing/invoices/patient/1,5,0,0
+1796600850278,73,POST Login,200,,Thread Group 1-22,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,73,0,0
+1796600850352,4,GET Patients,200,,Thread Group 1-22,text,true,,3346,427,3,3,http://localhost:8080/api/patients,4,0,0
+1796600850356,4,GET Doctors,200,,Thread Group 1-22,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,4,0,0
+1796600850287,75,POST Login,200,,Thread Group 1-23,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,75,0,0
+1796600850361,6,GET Patient Appointments,200,,Thread Group 1-22,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,6,0,0
+1796600850363,5,GET Patients,200,,Thread Group 1-23,text,true,,3346,427,3,3,http://localhost:8080/api/patients,5,0,0
+1796600850368,4,GET Patient Invoices,200,,Thread Group 1-22,text,true,,663,445,3,3,http://localhost:8080/api/billing/invoices/patient/1,4,0,0
+1796600850368,5,GET Doctors,200,,Thread Group 1-23,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,5,0,0
+1796600850373,6,GET Patient Appointments,200,,Thread Group 1-23,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,6,0,0
+1796600850379,5,GET Patient Invoices,200,,Thread Group 1-23,text,true,,663,445,3,3,http://localhost:8080/api/billing/invoices/patient/1,5,0,0
+1796600850313,80,POST Login,200,,Thread Group 1-24,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,80,0,1
+1796600850394,5,GET Patients,200,,Thread Group 1-24,text,true,,3346,427,3,3,http://localhost:8080/api/patients,5,0,0
+1796600850399,6,GET Doctors,200,,Thread Group 1-24,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,5,0,0
+1796600850405,6,GET Patient Appointments,200,,Thread Group 1-24,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,6,0,0
+1796600850412,5,GET Patient Invoices,200,,Thread Group 1-24,text,true,,663,445,3,3,http://localhost:8080/api/billing/invoices/patient/1,5,0,0
+1796600850372,79,POST Login,200,,Thread Group 1-22,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,79,0,0
+1796600850451,5,GET Patients,200,,Thread Group 1-22,text,true,,3346,427,3,3,http://localhost:8080/api/patients,5,0,0
+1796600850456,5,GET Doctors,200,,Thread Group 1-22,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,5,0,0
+1796600850461,7,GET Patient Appointments,200,,Thread Group 1-22,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,7,0,0
+1796600850385,85,POST Login,200,,Thread Group 1-23,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,85,0,0
+1796600850468,6,GET Patient Invoices,200,,Thread Group 1-22,text,true,,663,445,3,3,http://localhost:8080/api/billing/invoices/patient/1,6,0,0
+1796600850470,6,GET Patients,200,,Thread Group 1-23,text,true,,3346,427,3,3,http://localhost:8080/api/patients,6,0,0
+1796600850476,6,GET Doctors,200,,Thread Group 1-23,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,6,0,0
+1796600850482,6,GET Patient Appointments,200,,Thread Group 1-23,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,6,0,0
+1796600850489,6,GET Patient Invoices,200,,Thread Group 1-23,text,true,,663,445,3,3,http://localhost:8080/api/billing/invoices/patient/1,6,0,0
+1796600850418,85,POST Login,200,,Thread Group 1-24,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,85,0,0
+1796600850504,5,GET Patients,200,,Thread Group 1-24,text,true,,3346,427,3,3,http://localhost:8080/api/patients,5,0,0
+1796600850510,5,GET Doctors,200,,Thread Group 1-24,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,5,0,0
+1796600850515,6,GET Patient Appointments,200,,Thread Group 1-24,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,6,0,0
+1796600850522,5,GET Patient Invoices,200,,Thread Group 1-24,text,true,,663,445,3,3,http://localhost:8080/api/billing/invoices/patient/1,5,0,0
+1796600850474,91,POST Login,200,,Thread Group 1-22,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,91,0,0
+1796600850565,6,GET Patients,200,,Thread Group 1-22,text,true,,3346,427,3,3,http://localhost:8080/api/patients,6,0,0
+1796600850572,5,GET Doctors,200,,Thread Group 1-22,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,5,0,0
+1796600850577,6,GET Patient Appointments,200,,Thread Group 1-22,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,6,0,0
+1796600850495,88,POST Login,200,,Thread Group 1-23,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,88,0,0
+1796600850584,5,GET Patients,200,,Thread Group 1-23,text,true,,3346,427,3,3,http://localhost:8080/api/patients,5,0,0
+1796600850584,5,GET Patient Invoices,200,,Thread Group 1-22,text,true,,663,445,3,3,http://localhost:8080/api/billing/invoices/patient/1,5,0,0
+1796600850589,6,GET Doctors,200,,Thread Group 1-23,text,true,,1891,426,2,2,http://localhost:8080/api/doctors,6,0,0
+1796600850596,7,GET Patient Appointments,200,,Thread Group 1-23,text,true,,1828,441,2,2,http://localhost:8080/api/appointments/patient/1,7,0,0
+1796600850603,6,GET Patient Invoices,200,,Thread Group 1-23,text,true,,663,445,2,2,http://localhost:8080/api/billing/invoices/patient/1,6,0,0
+1796600850527,86,POST Login,200,,Thread Group 1-24,text,true,,1157,232,2,2,http://localhost:8080/api/auth/login,86,0,0
+1796600850613,6,GET Patients,200,,Thread Group 1-24,text,true,,3346,427,2,2,http://localhost:8080/api/patients,6,0,0
+1796600850619,5,GET Doctors,200,,Thread Group 1-24,text,true,,1891,426,2,2,http://localhost:8080/api/doctors,5,0,0
+1796600850625,6,GET Patient Appointments,200,,Thread Group 1-24,text,true,,1828,441,2,2,http://localhost:8080/api/appointments/patient/1,6,0,0
+1796600850632,5,GET Patient Invoices,200,,Thread Group 1-24,text,true,,663,445,2,2,http://localhost:8080/api/billing/invoices/patient/1,5,0,0
+1796600850609,81,POST Login,200,,Thread Group 1-23,text,true,,1157,232,2,2,http://localhost:8080/api/auth/login,81,0,0
+1796600850690,6,GET Patients,200,,Thread Group 1-23,text,true,,3346,427,2,2,http://localhost:8080/api/patients,6,0,0
+1796600850696,5,GET Doctors,200,,Thread Group 1-23,text,true,,1891,426,2,2,http://localhost:8080/api/doctors,5,0,0
+1796600850701,6,GET Patient Appointments,200,,Thread Group 1-23,text,true,,1828,441,2,2,http://localhost:8080/api/appointments/patient/1,6,0,0
+1796600850708,6,GET Patient Invoices,200,,Thread Group 1-23,text,true,,663,445,3,3,http://localhost:8080/api/billing/invoices/patient/1,6,0,0
+1796600850637,82,POST Login,200,,Thread Group 1-24,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,82,0,0
+1796600850720,6,GET Patients,200,,Thread Group 1-24,text,true,,3346,427,3,3,http://localhost:8080/api/patients,6,0,0
+1796600850727,5,GET Doctors,200,,Thread Group 1-24,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,5,0,0
+1796600850733,7,GET Patient Appointments,200,,Thread Group 1-24,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,7,0,0
+1796600850740,7,GET Patient Invoices,200,,Thread Group 1-24,text,true,,663,445,3,3,http://localhost:8080/api/billing/invoices/patient/1,7,0,0
+1796600850714,89,POST Login,200,,Thread Group 1-23,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,89,0,0
+1796600850804,5,GET Patients,200,,Thread Group 1-23,text,true,,3346,427,3,3,http://localhost:8080/api/patients,5,0,0
+1796600850713,97,POST Login,200,,Thread Group 1-25,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,97,0,2
+1796600850810,5,GET Doctors,200,,Thread Group 1-23,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,5,0,0
+1796600850810,6,GET Patients,200,,Thread Group 1-25,text,true,,3346,427,3,3,http://localhost:8080/api/patients,6,0,0
+1796600850817,5,GET Doctors,200,,Thread Group 1-25,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,5,0,0
+1796600850815,7,GET Patient Appointments,200,,Thread Group 1-23,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,7,0,0
+1796600850822,6,GET Patient Invoices,200,,Thread Group 1-23,text,true,,663,445,3,3,http://localhost:8080/api/billing/invoices/patient/1,6,0,0
+1796600850822,7,GET Patient Appointments,200,,Thread Group 1-25,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,7,0,0
+1796600850747,87,POST Login,200,,Thread Group 1-24,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,87,0,0
+1796600850829,5,GET Patient Invoices,200,,Thread Group 1-25,text,true,,663,445,3,3,http://localhost:8080/api/billing/invoices/patient/1,5,0,0
+1796600850835,5,GET Patients,200,,Thread Group 1-24,text,true,,3346,427,3,3,http://localhost:8080/api/patients,5,0,0
+1796600850840,6,GET Doctors,200,,Thread Group 1-24,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,6,0,0
+1796600850846,7,GET Patient Appointments,200,,Thread Group 1-24,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,7,0,0
+1796600850853,6,GET Patient Invoices,200,,Thread Group 1-24,text,true,,663,445,3,3,http://localhost:8080/api/billing/invoices/patient/1,6,0,0
+1796600850828,82,POST Login,200,,Thread Group 1-23,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,82,0,0
+1796600850910,5,GET Patients,200,,Thread Group 1-23,text,true,,3346,427,3,3,http://localhost:8080/api/patients,5,0,0
+1796600850835,83,POST Login,200,,Thread Group 1-25,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,83,0,0
+1796600850916,5,GET Doctors,200,,Thread Group 1-23,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,5,0,0
+1796600850918,5,GET Patients,200,,Thread Group 1-25,text,true,,3346,427,3,3,http://localhost:8080/api/patients,5,0,0
+1796600850921,8,GET Patient Appointments,200,,Thread Group 1-23,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,8,0,0
+1796600850924,6,GET Doctors,200,,Thread Group 1-25,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,6,0,0
+1796600850929,7,GET Patient Invoices,200,,Thread Group 1-23,text,true,,663,445,3,3,http://localhost:8080/api/billing/invoices/patient/1,7,0,0
+1796600850931,7,GET Patient Appointments,200,,Thread Group 1-25,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,7,0,0
+1796600850938,6,GET Patient Invoices,200,,Thread Group 1-25,text,true,,663,445,3,3,http://localhost:8080/api/billing/invoices/patient/1,6,0,0
+1796600850859,85,POST Login,200,,Thread Group 1-24,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,85,0,0
+1796600850945,10,GET Patients,200,,Thread Group 1-24,text,true,,3346,427,3,3,http://localhost:8080/api/patients,10,0,0
+1796600850955,5,GET Doctors,200,,Thread Group 1-24,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,5,0,0
+1796600850960,7,GET Patient Appointments,200,,Thread Group 1-24,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,7,0,0
+1796600850967,5,GET Patient Invoices,200,,Thread Group 1-24,text,true,,663,445,3,3,http://localhost:8080/api/billing/invoices/patient/1,5,0,0
+1796600850936,81,POST Login,200,,Thread Group 1-23,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,81,0,0
+1796600851017,4,GET Patients,200,,Thread Group 1-23,text,true,,3346,427,3,3,http://localhost:8080/api/patients,4,0,0
+1796600850945,79,POST Login,200,,Thread Group 1-25,text,true,,1157,232,3,3,http://localhost:8080/api/auth/login,79,0,0
+1796600851021,6,GET Doctors,200,,Thread Group 1-23,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,6,0,0
+1796600851024,5,GET Patients,200,,Thread Group 1-25,text,true,,3346,427,3,3,http://localhost:8080/api/patients,5,0,0
+1796600851027,7,GET Patient Appointments,200,,Thread Group 1-23,text,true,,1828,441,3,3,http://localhost:8080/api/appointments/patient/1,7,0,0
+1796600851030,5,GET Doctors,200,,Thread Group 1-25,text,true,,1891,426,3,3,http://localhost:8080/api/doctors,5,0,0
+1796600851034,6,GET Patient Invoices,200,,Thread Group 1-23,text,true,,663,445,3,3,http://localhost:8080/api/billing/invoices/patient/1,5,0,0
+1796600851036,7,GET Patient Appointments,200,,Thread Group 1-25,text,true,,1828,441,2,2,http://localhost:8080/api/appointments/patient/1,7,0,0
+1796600851043,6,GET Patient Invoices,200,,Thread Group 1-25,text,true,,663,445,2,2,http://localhost:8080/api/billing/invoices/patient/1,6,0,0
+1796600850972,81,POST Login,200,,Thread Group 1-24,text,true,,1157,232,2,2,http://localhost:8080/api/auth/login,81,0,0
+1796600851053,6,GET Patients,200,,Thread Group 1-24,text,true,,3346,427,2,2,http://localhost:8080/api/patients,6,0,0
+1796600851059,6,GET Doctors,200,,Thread Group 1-24,text,true,,1891,426,2,2,http://localhost:8080/api/doctors,6,0,0
+1796600851065,12,GET Patient Appointments,200,,Thread Group 1-24,text,true,,1828,441,2,2,http://localhost:8080/api/appointments/patient/1,12,0,0
+1796600851077,14,GET Patient Invoices,200,,Thread Group 1-24,text,true,,663,445,2,2,http://localhost:8080/api/billing/invoices/patient/1,14,0,0
+1796600851050,108,POST Login,200,,Thread Group 1-25,text,true,,1157,232,2,2,http://localhost:8080/api/auth/login,108,0,0
+1796600851158,6,GET Patients,200,,Thread Group 1-25,text,true,,3346,427,2,2,http://localhost:8080/api/patients,6,0,0
+1796600851164,6,GET Doctors,200,,Thread Group 1-25,text,true,,1891,426,2,2,http://localhost:8080/api/doctors,6,0,0
+1796600851170,6,GET Patient Appointments,200,,Thread Group 1-25,text,true,,1828,441,2,2,http://localhost:8080/api/appointments/patient/1,6,0,0
+1796600851177,6,GET Patient Invoices,200,,Thread Group 1-25,text,true,,663,445,2,2,http://localhost:8080/api/billing/invoices/patient/1,6,0,0
+1796600851091,96,POST Login,200,,Thread Group 1-24,text,true,,1157,232,2,2,http://localhost:8080/api/auth/login,96,0,0
+1796600851188,4,GET Patients,200,,Thread Group 1-24,text,true,,3346,427,2,2,http://localhost:8080/api/patients,4,0,0
+1796600851193,5,GET Doctors,200,,Thread Group 1-24,text,true,,1891,426,2,2,http://localhost:8080/api/doctors,5,0,0
+1796600851198,6,GET Patient Appointments,200,,Thread Group 1-24,text,true,,1828,441,2,2,http://localhost:8080/api/appointments/patient/1,5,0,0
+1796600851204,6,GET Patient Invoices,200,,Thread Group 1-24,text,true,,663,445,2,2,http://localhost:8080/api/billing/invoices/patient/1,5,0,0
+1796600851183,78,POST Login,200,,Thread Group 1-25,text,true,,1157,232,2,2,http://localhost:8080/api/auth/login,78,0,0
+1796600851261,6,GET Patients,200,,Thread Group 1-25,text,true,,3346,427,2,2,http://localhost:8080/api/patients,6,0,0
+1796600851267,6,GET Doctors,200,,Thread Group 1-25,text,true,,1891,426,2,2,http://localhost:8080/api/doctors,6,0,0
+1796600851273,7,GET Patient Appointments,200,,Thread Group 1-25,text,true,,1828,441,2,2,http://localhost:8080/api/appointments/patient/1,7,0,0
+1796600851280,6,GET Patient Invoices,200,,Thread Group 1-25,text,true,,663,445,2,2,http://localhost:8080/api/billing/invoices/patient/1,6,0,0
+1796600851210,79,POST Login,200,,Thread Group 1-24,text,true,,1157,232,2,2,http://localhost:8080/api/auth/login,79,0,0
+1796600851289,7,GET Patients,200,,Thread Group 1-24,text,true,,3346,427,2,2,http://localhost:8080/api/patients,7,0,0
+1796600851296,6,GET Doctors,200,,Thread Group 1-24,text,true,,1891,426,2,2,http://localhost:8080/api/doctors,6,0,0
+1796600851302,7,GET Patient Appointments,200,,Thread Group 1-24,text,true,,1828,441,2,2,http://localhost:8080/api/appointments/patient/1,7,0,0
+1796600851309,7,GET Patient Invoices,200,,Thread Group 1-24,text,true,,663,445,2,2,http://localhost:8080/api/billing/invoices/patient/1,7,0,0
+1796600851286,93,POST Login,200,,Thread Group 1-25,text,true,,1157,232,2,2,http://localhost:8080/api/auth/login,92,0,0
+1796600851379,6,GET Patients,200,,Thread Group 1-25,text,true,,3346,427,2,2,http://localhost:8080/api/patients,6,0,0
+1796600851385,6,GET Doctors,200,,Thread Group 1-25,text,true,,1891,426,2,2,http://localhost:8080/api/doctors,6,0,0
+1796600851391,7,GET Patient Appointments,200,,Thread Group 1-25,text,true,,1828,441,2,2,http://localhost:8080/api/appointments/patient/1,7,0,0
+1796600851398,6,GET Patient Invoices,200,,Thread Group 1-25,text,true,,663,445,2,2,http://localhost:8080/api/billing/invoices/patient/1,6,0,0
+1796600851316,88,POST Login,200,,Thread Group 1-24,text,true,,1157,232,2,2,http://localhost:8080/api/auth/login,88,0,0
+1796600851404,6,GET Patients,200,,Thread Group 1-24,text,true,,3346,427,2,2,http://localhost:8080/api/patients,6,0,0
+1796600851410,7,GET Doctors,200,,Thread Group 1-24,text,true,,1891,426,2,2,http://localhost:8080/api/doctors,7,0,0
+1796600851417,9,GET Patient Appointments,200,,Thread Group 1-24,text,true,,1828,441,2,2,http://localhost:8080/api/appointments/patient/1,9,0,0
+1796600851426,6,GET Patient Invoices,200,,Thread Group 1-24,text,true,,663,445,2,2,http://localhost:8080/api/billing/invoices/patient/1,6,0,0
+1796600851404,79,POST Login,200,,Thread Group 1-25,text,true,,1157,232,1,1,http://localhost:8080/api/auth/login,79,0,0
+1796600851483,6,GET Patients,200,,Thread Group 1-25,text,true,,3346,427,1,1,http://localhost:8080/api/patients,6,0,0
+1796600851490,6,GET Doctors,200,,Thread Group 1-25,text,true,,1891,426,1,1,http://localhost:8080/api/doctors,6,0,0
+1796600851496,7,GET Patient Appointments,200,,Thread Group 1-25,text,true,,1828,441,1,1,http://localhost:8080/api/appointments/patient/1,7,0,0
+1796600851503,6,GET Patient Invoices,200,,Thread Group 1-25,text,true,,663,445,1,1,http://localhost:8080/api/billing/invoices/patient/1,6,0,0
+1796600851509,85,POST Login,200,,Thread Group 1-25,text,true,,1157,232,1,1,http://localhost:8080/api/auth/login,84,0,0
+1796600851594,5,GET Patients,200,,Thread Group 1-25,text,true,,3346,427,1,1,http://localhost:8080/api/patients,5,0,0
+1796600851600,6,GET Doctors,200,,Thread Group 1-25,text,true,,1891,426,1,1,http://localhost:8080/api/doctors,6,0,0
+1796600851606,7,GET Patient Appointments,200,,Thread Group 1-25,text,true,,1828,441,1,1,http://localhost:8080/api/appointments/patient/1,7,0,0
+1796600851613,5,GET Patient Invoices,200,,Thread Group 1-25,text,true,,663,445,1,1,http://localhost:8080/api/billing/invoices/patient/1,5,0,0
+1796600851618,71,POST Login,200,,Thread Group 1-25,text,true,,1157,232,1,1,http://localhost:8080/api/auth/login,71,0,0
+1796600851690,4,GET Patients,200,,Thread Group 1-25,text,true,,3346,427,1,1,http://localhost:8080/api/patients,4,0,0
+1796600851694,5,GET Doctors,200,,Thread Group 1-25,text,true,,1891,426,1,1,http://localhost:8080/api/doctors,5,0,0
+1796600851699,5,GET Patient Appointments,200,,Thread Group 1-25,text,true,,1828,441,1,1,http://localhost:8080/api/appointments/patient/1,5,0,0
+1796600851705,4,GET Patient Invoices,200,,Thread Group 1-25,text,true,,663,445,1,1,http://localhost:8080/api/billing/invoices/patient/1,4,0,0
+1796600851710,70,POST Login,200,,Thread Group 1-25,text,true,,1157,232,1,1,http://localhost:8080/api/auth/login,70,0,0
+1796600851780,5,GET Patients,200,,Thread Group 1-25,text,true,,3346,427,1,1,http://localhost:8080/api/patients,5,0,0
+1796600851786,4,GET Doctors,200,,Thread Group 1-25,text,true,,1891,426,1,1,http://localhost:8080/api/doctors,4,0,0
+1796600851790,6,GET Patient Appointments,200,,Thread Group 1-25,text,true,,1828,441,1,1,http://localhost:8080/api/appointments/patient/1,6,0,0
+1796600851796,4,GET Patient Invoices,200,,Thread Group 1-25,text,true,,663,445,1,1,http://localhost:8080/api/billing/invoices/patient/1,4,0,0
