@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<suite name="HMS Automation Suite">
+
+    <listeners>
+        <listener class-name="com.hms.listeners.TestListener"/>
+    </listeners>
+
+    <test name="Core Framework Tests">
+        <classes>
+            <class name="com.hms.tests.SmokeTest"/>
+            <class name="com.hms.tests.LoginTest"/>
+            <class name="com.hms.tests.AdminSessionTest"/>
+            <class name="com.hms.tests.NavigationTest"/>
+        </classes>
+    </test>
+
+    <test name="Doctors Module Tests">
+        <classes>
+            <class name="com.hms.tests.doctors.DoctorsTest"/>
+        </classes>
+    </test>
+
+    <test name="Patients Module Tests">
+        <classes>
+            <class name="com.hms.tests.patients.PatientsTest"/>
+        </classes>
+    </test>
+
+    <test name="Admissions Module Tests">
+        <classes>
+            <class name="com.hms.tests.admissions.PositiveAdmissionE2ETest"/>
+            <class name="com.hms.tests.admissions.NegativeAdmissionE2ETest"/>
+            <class name="com.hms.tests.admissions.EdgeCaseAdmissionE2ETest"/>
+        </classes>
+    </test>
+
+    <test name="Billing Module Tests">
+        <classes>
+            <class name="com.hms.tests.billing.BillingE2ETest"/>
+        </classes>
+    </test>
+
+    <test name="Appointments Module Tests">
+        <classes>
+            <class name="com.hms.tests.appointments.AppointmentsTest"/>
+        </classes>
+    </test>
+
+</suite>
