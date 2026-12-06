@@ -77,7 +77,7 @@ Sprint 4/
 | **Phase 1** | Environment Setup & Requirements Analysis | 2 Days | Environment Baseline, Requirements Matrix |
 | **Phase 2** | Manual Testing & Test Case Design | 10 Days | Manual Test Suites, Bug Reports |
 | **Phase 3** | API Testing (Postman & Newman) | 7 Days | Postman Collections, Newman CLI Reports |
-| **Phase 4** | UI Test Automation (POM & BDD) | 14 Days | Selenium Automation Framework, BDD Feature Files |
+| **Phase 4** | UI Test Automation (POM & BDD) | 14 Days | Selenium/TestNG/Cucumber Framework, BDD Feature Files |
 | **Phase 5** | Performance & Load Testing | 7 Days | JMeter Test Plans (`.jmx`), Summary Report |
 | **Phase 6** | CI/CD Pipeline & Tool Integration | 3 Days | Jenkinsfile Pipeline, Traceability Matrix |
 | **Phase 7** | System Regression & Retesting | 3 Days | Retest Execution Logs, Final Defect Report |
@@ -85,14 +85,9 @@ Sprint 4/
 
 ---
 
-## 👥 QA Team & Roles (DEPI Project)
+## 👥 Author & QA Lead
 
-- **Ahmed Hussein** — Team Leader / Senior QA Specialist *(Schedule, Strategy, Automation Architecture, Integration)*
-- **Shaza Rabee** — QA Engineer / Business Analyst *(Product Analysis, Scope Definition, Manual Test Suite Design)*
-- **Esraa Fathy** — QA Engineer / Test Strategist *(SMART Objectives, Quality Metrics, Entry/Exit Criteria)*
-- **Alaa Shehata** — QA Engineer / Infrastructure Lead *(Test Environment Setup, DB Configuration, CI/CD Integration)*
-- **Madeha Mahmoud** — QA Engineer / Deliverables Lead *(Test Deliverables Tracking, RACI Matrix, Status Reporting)*
-- **Toqa Adel** — QA Engineer / Risk Analyst *(Risk Management, Bottlenecks, Contingency Planning)*
+- **Ahmed Hussein** — QA Engineer & Team Lead (Test Strategy, Automation Architecture, API & UI Automation, Performance Testing, Integration)*
 
 ---
 
@@ -106,12 +101,36 @@ Sprint 4/
 
 ### 1. Clone the Repository
 ```bash
-git clone [https://github.com/Ghonem23/HMS-Software-Testing-Suite.git](https://github.com/Ghonem23/HMS-Software-Testing-Suite.git)
-cd HMS-Software-Testing-Suite
+git clone [https://github.com/Ghonem23/GIZ5_SWD6_G1--DEPI5-AMIT-Team-D.git](https://github.com/Ghonem23/GIZ5_SWD6_G1--DEPI5-AMIT-Team-D.git)
+cd GIZ5_SWD6_G1--DEPI5-AMIT-Team-D
 ```
 
-### 2. Execute UI Automation Suite (Selenium + Cucumber BDD)
+### 2. Execute UI Automation Suite (Sprint 4 — Selenium + TestNG + Cucumber BDD)
+
+- Windows (Command Prompt):
+
 ```bash
+cd "Sprint 4"
+set "HMS_USERNAME=admin"
+set "HMS_PASSWORD=admin123"
+mvn clean test
+```
+
+- Windows (PowerShell):
+
+```bash
+cd "Sprint 4"
+$env:HMS_USERNAME="admin"
+$env:HMS_PASSWORD="admin123"
+mvn clean test
+```
+
+- Linux / macOS:
+
+```bash
+cd "Sprint 4"
+export HMS_USERNAME=admin
+export HMS_PASSWORD=admin123
 mvn clean test
 ```
 
@@ -120,8 +139,13 @@ mvn clean test
 newman run collections/HMS_API_Collection.json -e environments/HMS_Local_Env.json -r cli,html
 ```
 ## 📄 Documentation & Reports
-All official test deliverables, including the finalized Integrated Test Plan (PDF), Jira bug export logs, JMeter execution graphs, and Newman HTML execution reports, are stored under the /docs directory.
+Test deliverables—including test plans, Jira defect logs, JMeter execution summaries, and Cucumber HTML/JSON execution reports (Sprint 4/target/cucumber-reports)—are organized across the respective sprint folders in this repository.
+---
 
-<FollowUp>
-Would you also like me to generate the full directory tree structure (folder layout) to add right under that documentation section?
-</FollowUp>
+### How to Apply and Push This `README.md`
+
+```bat
+git add "Sprint 4/README.md"
+git commit -m "Update README with Sprint 4 architecture and remove former team members"
+git push origin main
+```
