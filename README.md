@@ -2,12 +2,12 @@
 
 ![Project Type](https://img.shields.io/badge/Project-DEPI%20Graduation%20Project-blue)
 ![Testing Types](https://img.shields.io/badge/Testing-Manual%20%7C%20API%20%7C%20UI%20Automation%20%7C%20Performance-green)
-![Tech Stack](https://img.shields.io/badge/Stack-Java%2017%20%7C%20Selenium%20%7C%20Cucumber%20BDD%20%7C%20Postman%20%7C%20JMeter-orange)
+![Tech Stack](https://img.shields.io/badge/Stack-Java%2017%20%7C%20Selenium%20%7C%20TestNG%20%7C%20Cucumber%20BDD%20%7C%20Postman%20%7C%20JMeter-orange)
 
 ## 📌 Project Overview
-This repository contains the complete Quality Assurance and Software Testing suite for the **Hospital Management System (HMS)**, developed as part of the Digital Egypt Pioneers Initiative (DEPI) software testing track.
+This repository contains the end-to-end Quality Assurance and Software Testing suite for the **Hospital Management System (HMS)**, developed as part of the Digital Egypt Pioneers Initiative (DEPI) Software Testing track.
 
-The target system under test (SUT) is a full-stack hospital management web application designed to digitize administrative workflows, role-based access control (RBAC), appointment scheduling, patient admissions, billing, and automated transactional WhatsApp notifications.
+The system under test (SUT) is a full-stack hospital management web application designed to digitize administrative workflows, role-based access control (RBAC), doctor and patient management, patient admissions and discharges, appointment scheduling, billing, and transactional notifications.
 
 ---
 
@@ -20,13 +20,13 @@ The target system under test (SUT) is a full-stack hospital management web appli
 ---
 
 ## 🧪 Testing Scope & Methodology
-Our QA strategy spans multiple testing methodologies to ensure functional reliability, security, data integrity, and performance:
+The QA strategy spans multiple testing layers to validate functional accuracy, security, data integrity, and system performance:
 
-1. **Requirements Analysis & Manual Testing:** Comprehensive test suite design covering 100% of core user workflows (Admin, Doctor, Receptionist).
-2. **Backend API Testing:** Functional, authentication, RBAC, and payload validation using **Postman** and CLI automated runs via **Newman**.
-3. **UI Test Automation:** Automated end-to-end regression testing using **Selenium WebDriver (Java 17)** with **Page Object Model (POM)** architecture and **Cucumber BDD (Gherkin syntax)**.
-4. **Performance & Load Testing:** System baseline, load, and stress testing using **Apache JMeter**.
-5. **Defect Management:** Centralized tracking, severity mapping, and sprint traceability using **Jira Software**.
+1. **Requirements Analysis & Manual Testing:** Comprehensive test case design covering core administrative and clinical workflows (positive, negative, and boundary scenarios).
+2. **Backend API Testing:** Functional, authentication, RBAC, and JSON payload validation using **Postman** and automated CLI runs via **Newman**.
+3. **UI Test Automation (Sprint 4):** Automated end-to-end regression suite (**23 Gherkin scenarios**) built with **Java 17**, **Selenium WebDriver**, **TestNG**, and **Cucumber BDD** following the **Page Object Model (POM)** design pattern.
+4. **Performance & Load Testing:** Baseline, load, and stress testing using **Apache JMeter**.
+5. **Defect Management & Traceability:** Centralized defect tracking, severity classification, and sprint traceability using **Jira Software**.
 
 ---
 
@@ -34,13 +34,39 @@ Our QA strategy spans multiple testing methodologies to ensure functional reliab
 
 | Domain | Tools & Technologies |
 | :--- | :--- |
-| **Language & Frameworks** | Java 17, Maven |
-| **UI Automation** | Selenium WebDriver, Page Object Model (POM), Cucumber BDD |
+| **Language & Build** | Java 17, Apache Maven |
+| **UI Automation** | Selenium WebDriver, TestNG, Cucumber BDD, Page Object Model (POM) |
 | **API Testing** | Postman, Newman CLI, Swagger UI / OpenAPI |
 | **Performance Testing** | Apache JMeter |
-| **Environment & Deployment**| Docker, Docker Compose, PostgreSQL 16 |
-| **Defect Tracking & Management** | Jira Software, Xray |
-| **Version Control & CI** | Git, GitHub, Jenkins CI |
+| **Environment & Deployment** | Docker, Docker Compose, PostgreSQL 16 |
+| **Defect Tracking & Management** | Jira Software |
+| **Version Control & CI** | Git, GitHub |
+
+---
+
+## 📂 Sprint 4 UI Automation Architecture
+
+```text
+Sprint 4/
+├── pom.xml
+├── testng.xml
+└── src/test/
+    ├── java/com/hms/
+    │   ├── base/             # BaseTest, AdminBaseTest, and BasePage (React input & wait helpers)
+    │   ├── config/           # Configuration loader (config.properties & env overrides)
+    │   ├── driver/           # Thread-safe WebDriver lifecycle management
+    │   ├── hooks/            # Cucumber Before/After hooks and screenshot capture on failure
+    │   ├── listeners/        # TestNG execution listeners
+    │   ├── pages/            # Page Objects (Login, Dashboard, Doctors, Patients, Admissions, Appointments, Billing)
+    │   ├── runners/          # Cucumber-TestNG runner (TestRunner)
+    │   ├── stepdefinitions/  # Gherkin step definitions and shared TestContext
+    │   ├── tests/            # Standalone TestNG E2E verification suites
+    │   └── utils/            # Screenshot utilities and dynamic test data builders
+    └── resources/
+        ├── config.properties
+        └── features/         # 01_AuthenticationAndNavigation through 06_Appointments (23 scenarios)
+
+```
 
 ---
 
