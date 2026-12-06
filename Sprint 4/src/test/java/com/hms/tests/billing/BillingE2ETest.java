@@ -5,14 +5,15 @@ import com.hms.pages.billing.BillingPage;
 import org.testng.Assert;
 import org.testng.annotations.Test;
 
+/**
+ * Automated TestNG verification suite for BillingE2ETest.
+ */
 public class BillingE2ETest extends AdminBaseTest {
 
     private String unique(String prefix) {
         return prefix + " " + System.currentTimeMillis();
     }
 
-    // E2E-01 (Positive): create an invoice, load it, pay it.
-    // Based on manual TC-01, TC-24, TC-33, TC-34.
     @Test(description = "E2E-01 Positive: create invoice, load it and pay it")
     public void verifyCreateLoadAndPayInvoice() {
 
@@ -75,8 +76,6 @@ public class BillingE2ETest extends AdminBaseTest {
         System.out.println("E2E-01 create, load and pay invoice successful!");
     }
 
-    // E2E-02 (Negative): invalid invoices are not saved.
-    // Based on manual TC-08, TC-11, TC-12.
     @Test(description = "E2E-02 Negative: invalid invoices are not saved")
     public void verifyInvalidInvoicesAreNotSaved() {
 
@@ -86,7 +85,6 @@ public class BillingE2ETest extends AdminBaseTest {
         String rejectedDescription = unique("E2E invalid");
         String controlDescription = unique("E2E control");
 
-        // 1) Empty form: the browser must block the submission
         billingPage.clickCreateInvoice();
 
         Assert.assertFalse(
@@ -99,14 +97,10 @@ public class BillingE2ETest extends AdminBaseTest {
                 "Patient is required but no validation message was shown!"
         );
 
-        // 2) Negative amount
         billingPage.createInvoice("manal", "-500", rejectedDescription);
 
-        // 3) Zero amount
         billingPage.createInvoice("manal", "0", rejectedDescription);
 
-        // 4) Control invoice: proves the system still works and that the
-        //    requests above were already processed before we check the list
         billingPage.createInvoice("manal", "100", controlDescription);
 
         Assert.assertTrue(
@@ -136,8 +130,6 @@ public class BillingE2ETest extends AdminBaseTest {
         System.out.println("E2E-02 invalid invoices were not saved!");
     }
 
-    // E2E-03 (Edge): minimum amount, Arabic description, double-click on Create Invoice.
-    // Based on manual TC-07, TC-19, TC-20.
     @Test(description = "E2E-03 Edge: minimum amount and Arabic description")
     public void verifyMinimumAmountAndArabicDescription() {
 
@@ -157,8 +149,6 @@ public class BillingE2ETest extends AdminBaseTest {
 
         billingPage.loadInvoicesFor("sara");
 
-        // The row is found by the exact Arabic text, so a match means
-        // the description was saved and displayed without garbled characters.
         Assert.assertTrue(
                 billingPage.waitForInvoiceRow(description),
                 "Invoice with the Arabic description was not listed!"
@@ -182,7 +172,6 @@ public class BillingE2ETest extends AdminBaseTest {
                 "New invoice should be UNPAID!"
         );
 
-        // Reload once more to catch a late duplicate
         billingPage.loadInvoicesFor("sara");
 
         Assert.assertTrue(

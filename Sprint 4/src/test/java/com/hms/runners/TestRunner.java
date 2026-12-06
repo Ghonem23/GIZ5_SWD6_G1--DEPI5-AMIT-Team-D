@@ -13,5 +13,8 @@ import io.cucumber.testng.CucumberOptions;
         },
         monochrome = true
 )
+/**
+ * Core framework component for TestRunner.
+ */
 public class TestRunner extends AbstractTestNGCucumberTests {
 }

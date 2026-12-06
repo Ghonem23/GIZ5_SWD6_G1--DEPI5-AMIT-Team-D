@@ -43,8 +43,8 @@ public class NegativeAdmissionE2ETest extends AdmissionsBaseTest {
         Assert.assertTrue(errorToast.contains("Patient already admitted"), "Duplicate admission message: " + errorToast);
 
         step("5. Submit the admit form with all fields empty -> blocked by validation");
-        admissionsPage.clearAdmissionForm();          // the app keeps old values after a rejected attempt
-        admissionsPage.waitForToastToDisappear();     // so the previous toast cannot be mistaken for a new one
+        admissionsPage.clearAdmissionForm();
+        admissionsPage.waitForToastToDisappear();
         Assert.assertFalse(admissionsPage.isAdmissionFormValid(),
                 "Empty admit form must be invalid (required fields)");
         admissionsPage.submitAdmission();

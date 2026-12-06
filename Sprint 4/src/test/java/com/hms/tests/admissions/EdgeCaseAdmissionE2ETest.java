@@ -21,7 +21,7 @@ import java.util.stream.Collectors;
  */
 public class EdgeCaseAdmissionE2ETest extends AdmissionsBaseTest {
 
-    private static final int WARD_MAX_LENGTH = 255; // default length of a JPA String column
+    private static final int WARD_MAX_LENGTH = 255;
 
     @Test(description = "EDGE-E2E-01: Special characters, whitespace ward, 255-char ward, re-admission after discharge")
     public void boundaryValuesAndReadmissionAfterDischarge() {

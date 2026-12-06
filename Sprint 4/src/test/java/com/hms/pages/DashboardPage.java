@@ -5,9 +5,11 @@ import com.hms.base.BasePage;
 import org.openqa.selenium.By;
 import org.openqa.selenium.WebDriver;
 
+/**
+ * Page Object encapsulating UI locators and user interactions for DashboardPage.
+ */
 public class DashboardPage extends BasePage {
 
-    // Dashboard Locators
     private final By dashboardHeading =
             By.xpath("//h1[normalize-space()='Administrator Console']");
 
@@ -20,7 +22,6 @@ public class DashboardPage extends BasePage {
     private final By logoutButton =
             By.xpath("//button[span[normalize-space()='Logout']]");
 
-    // Navigation Locators
     private final By overviewButton =
             By.xpath("//nav//button[normalize-space()='Overview']");
 
@@ -39,12 +40,10 @@ public class DashboardPage extends BasePage {
     private final By billingButton =
             By.xpath("//nav//button[normalize-space()='Billing']");
 
-    // Constructor
     public DashboardPage(WebDriver driver) {
         super(driver);
     }
 
-    // Dashboard Information
     public String getDashboardHeading() {
         return getText(dashboardHeading);
     }
@@ -61,7 +60,6 @@ public class DashboardPage extends BasePage {
         return isDisplayed(logoutButton);
     }
 
-    // Navigation Actions
     public void openOverview() {
         click(overviewButton);
     }
@@ -86,7 +84,6 @@ public class DashboardPage extends BasePage {
         click(billingButton);
     }
 
-    // Logout Action
     public void logout() {
         click(logoutButton);
     }

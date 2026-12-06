@@ -6,6 +6,9 @@ import com.hms.pages.DashboardPage;
 import org.testng.Assert;
 import org.testng.annotations.BeforeMethod;
 
+/**
+ * Automated TestNG verification suite for AdminBaseTest.
+ */
 public abstract class AdminBaseTest extends BaseTest {
 
     protected DashboardPage dashboardPage;

@@ -9,9 +9,11 @@ import org.openqa.selenium.TimeoutException;
 import org.openqa.selenium.interactions.Actions;
 import org.openqa.selenium.support.ui.ExpectedConditions;
 
+/**
+ * Page Object encapsulating UI locators and user interactions for DoctorsPage.
+ */
 public class DoctorsPage extends BasePage {
 
-    // ================= Locators =================
 
     private final By fullNameInput =
             By.cssSelector("input[placeholder='Dr. Smith']");
@@ -33,13 +35,11 @@ public class DoctorsPage extends BasePage {
             By.xpath("//div[@class='toast' and "
                     + "normalize-space()='Doctor email already exists']");
 
-    // ================= Constructor =================
 
     public DoctorsPage(WebDriver driver) {
         super(driver);
     }
 
-    // ================= Form Actions =================
 
     public void fillDoctorForm(String fullName,
                                String specialization,
@@ -73,7 +73,6 @@ public class DoctorsPage extends BasePage {
                 .perform();
     }
 
-    // ================= Directory Actions =================
 
     private String doctorRowXPath(String email) {
 
@@ -141,7 +140,6 @@ public class DoctorsPage extends BasePage {
         return getDoctorCellText(email, 4);
     }
 
-    // ================= Validation Message =================
 
     public boolean isDuplicateEmailMessageDisplayed() {
 

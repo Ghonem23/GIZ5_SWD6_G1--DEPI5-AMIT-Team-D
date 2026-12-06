@@ -9,6 +9,9 @@ import io.cucumber.java.en.Then;
 import io.cucumber.java.en.When;
 import org.testng.Assert;
 
+/**
+ * Cucumber step definitions mapping Gherkin scenarios for BillingSteps.
+ */
 public class BillingSteps {
 
     private final TestContext context;

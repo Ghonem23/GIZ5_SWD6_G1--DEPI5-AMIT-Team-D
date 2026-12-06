@@ -10,6 +10,9 @@ import org.testng.asserts.SoftAssert;
 
 import java.util.UUID;
 
+/**
+ * Cucumber step definitions mapping Gherkin scenarios for DoctorsSteps.
+ */
 public class DoctorsSteps {
 
     private final TestContext context;

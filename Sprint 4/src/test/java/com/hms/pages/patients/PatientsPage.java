@@ -4,6 +4,9 @@ import com.hms.base.BasePage;
 import org.openqa.selenium.By;
 import org.openqa.selenium.WebDriver;
 
+/**
+ * Page Object encapsulating UI locators and user interactions for PatientsPage.
+ */
 public class PatientsPage extends BasePage {
 
     private final By nameField = By.cssSelector("input[placeholder='John Doe']");

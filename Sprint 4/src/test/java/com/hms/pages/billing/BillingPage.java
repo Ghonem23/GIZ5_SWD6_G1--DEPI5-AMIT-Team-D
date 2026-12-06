@@ -10,15 +10,16 @@ import org.openqa.selenium.interactions.Actions;
 import org.openqa.selenium.support.ui.ExpectedConditions;
 import org.openqa.selenium.support.ui.Select;
 
+/**
+ * Page Object encapsulating UI locators and user interactions for BillingPage.
+ */
 public class BillingPage extends BasePage {
 
-    // The page has no ids, so each card is found by its heading text.
     private static final String CREATE_PANEL =
             "//article[.//h3[normalize-space()='Create Invoice']]";
     private static final String INVOICES_PANEL =
             "//article[.//h3[normalize-space()='Invoices by Patient']]";
 
-    // Create Invoice locators
     private final By createPatientSelect =
             By.xpath(CREATE_PANEL + "//label[starts-with(normalize-space(),'Patient')]//select");
 
@@ -31,25 +32,20 @@ public class BillingPage extends BasePage {
     private final By createInvoiceButton =
             By.xpath(CREATE_PANEL + "//form//button[normalize-space()='Create Invoice']");
 
-    // Invoices by Patient locators
     private final By invoicesPatientSelect =
             By.xpath(INVOICES_PANEL + "//label[starts-with(normalize-space(),'Patient')]//select");
 
     private final By loadInvoicesButton =
             By.xpath(INVOICES_PANEL + "//button[normalize-space()='Load Invoices']");
 
-    // Success toast shown after creating an invoice:
-    // <div class="toast">Invoice created successfully</div>
     private final By successMessage = By.xpath(
             "//div[contains(concat(' ', normalize-space(@class), ' '), ' toast ')]"
                     + "[contains(normalize-space(.), 'Invoice created successfully')]");
 
-    // Constructor
     public BillingPage(WebDriver driver) {
         super(driver);
     }
 
-    // Create Invoice actions
     public void selectPatientForInvoice(String patientName) {
         new Select(waitForVisibility(createPatientSelect)).selectByVisibleText(patientName);
     }
@@ -87,7 +83,6 @@ public class BillingPage extends BasePage {
         }
     }
 
-    // Form validation (browser built-in "required" validation)
     public boolean isCreateFormValid() {
         return (Boolean) ((JavascriptExecutor) driver).executeScript(
                 "return arguments[0].form.checkValidity();",
@@ -100,13 +95,11 @@ public class BillingPage extends BasePage {
                 waitForVisibility(createPatientSelect)));
     }
 
-    // Invoices by Patient actions
     public void loadInvoicesFor(String patientName) {
         new Select(waitForVisibility(invoicesPatientSelect)).selectByVisibleText(patientName);
         click(loadInvoicesButton);
     }
 
-    // Invoice row helpers (the row is found by its unique description)
     private String invoiceRowXpath(String description) {
         return INVOICES_PANEL + "//tbody/tr[count(td)=6][td[5][normalize-space()="
                 + xpathLiteral(description) + "]]";

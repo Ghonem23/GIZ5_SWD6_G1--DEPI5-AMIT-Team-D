@@ -15,6 +15,9 @@ import org.testng.Assert;
 
 import java.time.Duration;
 
+/**
+ * Cucumber step definitions mapping Gherkin scenarios for CommonSteps.
+ */
 public class CommonSteps {
 
     private final TestContext context;

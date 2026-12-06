@@ -8,6 +8,9 @@ import org.testng.ITestListener;
 import org.testng.ITestResult;
 import org.testng.Reporter;
 
+/**
+ * Core framework component for TestListener.
+ */
 public class TestListener implements ITestListener {
 
     @Override

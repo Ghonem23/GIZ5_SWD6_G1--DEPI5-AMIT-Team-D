@@ -11,6 +11,9 @@ import com.hms.config.ConfigReader;
 
 import java.time.Duration;
 
+/**
+ * Automated TestNG verification suite for NavigationTest.
+ */
 public class NavigationTest extends AdminBaseTest {
 
     private void verifyActiveModule(String moduleName) {

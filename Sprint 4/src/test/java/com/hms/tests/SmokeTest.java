@@ -6,6 +6,9 @@ import com.hms.config.ConfigReader;
 import org.testng.Assert;
 import org.testng.annotations.Test;
 
+/**
+ * Automated TestNG verification suite for SmokeTest.
+ */
 public class SmokeTest extends BaseTest {
 
     @Test

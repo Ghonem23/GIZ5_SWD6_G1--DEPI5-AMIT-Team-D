@@ -6,9 +6,11 @@ import com.hms.config.ConfigReader;
 import org.openqa.selenium.By;
 import org.openqa.selenium.WebDriver;
 
+/**
+ * Page Object encapsulating UI locators and user interactions for LoginPage.
+ */
 public class LoginPage extends BasePage {
 
-    // Locators
     private final By usernameField =
             By.cssSelector("input[placeholder='Enter your username']");
 
@@ -18,12 +20,10 @@ public class LoginPage extends BasePage {
     private final By signInButton =
             By.cssSelector("button[type='submit']");
 
-    // Constructor
     public LoginPage(WebDriver driver) {
         super(driver);
     }
 
-    // Actions
     public void openPage() {
         driver.get(ConfigReader.getBaseUrl());
     }

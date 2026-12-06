@@ -9,6 +9,9 @@ import org.testng.asserts.SoftAssert;
 
 import java.util.UUID;
 
+/**
+ * Automated TestNG verification suite for DoctorsTest.
+ */
 public class DoctorsTest extends AdminBaseTest {
 
     private DoctorsPage doctorsPage;
@@ -20,8 +23,6 @@ public class DoctorsTest extends AdminBaseTest {
         doctorsPage = new DoctorsPage(driver);
     }
 
-    // ================= Happy Scenario =================
-    // TC-01 & TC-03
 
     @Test(description = "TC-01, TC-03: Add doctor and verify persistence")
     public void addDoctorWithValidDataAndVerifyPersistence() {
@@ -55,15 +56,12 @@ public class DoctorsTest extends AdminBaseTest {
         );
     }
 
-    // ================= Negative Scenario =================
-    // TC-09
 
     @Test(description = "TC-09: Reject duplicate doctor email")
     public void duplicateDoctorEmailIsRejected() {
 
         String email = uniqueEmail();
 
-        // Create the first doctor
         doctorsPage.addDoctor(
                 "Dr. Original",
                 "Cardiology",
@@ -78,7 +76,6 @@ public class DoctorsTest extends AdminBaseTest {
                 "Precondition: first doctor must exist"
         );
 
-        // Attempt to create a duplicate doctor
         doctorsPage.addDoctor(
                 "Dr. Duplicate",
                 "Neurology",
@@ -117,8 +114,6 @@ public class DoctorsTest extends AdminBaseTest {
         softAssert.assertAll();
     }
 
-    // ================= Edge Scenario =================
-    // TC-14
 
     @Test(description = "TC-14: Double-click Create Doctor creates one record")
     public void doubleClickSaveCreatesOnlyOneDoctor() {
@@ -156,7 +151,6 @@ public class DoctorsTest extends AdminBaseTest {
         verifyDoctorDetails(name, specialization, email);
     }
 
-    // ================= Helper Methods =================
 
     private String uniqueEmail() {
 

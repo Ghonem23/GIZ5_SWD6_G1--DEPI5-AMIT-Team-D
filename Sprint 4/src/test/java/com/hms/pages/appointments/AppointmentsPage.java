@@ -9,6 +9,9 @@ import org.openqa.selenium.support.ui.WebDriverWait;
 
 import java.time.Duration;
 
+/**
+ * Page Object encapsulating UI locators and user interactions for AppointmentsPage.
+ */
 public class AppointmentsPage extends BasePage {
 
     private static final String BOOK_FORM = "//form[.//button[contains(normalize-space(.),'Book')]]";

@@ -19,14 +19,12 @@ public class AdmissionsPage extends AdmissionsPageBase {
     public record AdmissionRow(String id, String ward, String status, boolean canDischarge) {
     }
 
-    // ----- Admit Patient form -----
     private final By formPatientSelect = By.xpath("//form//label[normalize-space(text())='Patient']//select");
     private final By wardInput = By.xpath("//form//input[@placeholder='General / ICU']");
     private final By reasonInput = By.xpath("//form//input[@placeholder='Observation']");
     private final By admitDateInput = By.xpath("//form//label[contains(normalize-space(.),'Admit Date/Time')]//input");
     private final By admitButton = By.xpath("//form//button[normalize-space()='Admit Patient']");
 
-    // ----- Admissions list panel (the <article> that contains the "Load Admissions" button) -----
     private static final String LIST_PANEL = "//article[.//button[normalize-space()='Load Admissions']]";
     private final By listPatientSelect = By.xpath(LIST_PANEL + "//select");
     private final By loadButton = By.xpath(LIST_PANEL + "//button[normalize-space()='Load Admissions']");
@@ -34,18 +32,14 @@ public class AdmissionsPage extends AdmissionsPageBase {
     private final By dischargeButton = By.xpath(LIST_PANEL
             + "//tbody/tr[.//span[contains(@class,'badge')][normalize-space()='ADMITTED']]//button[normalize-space()='Discharge']");
 
-    // ----- Login screen (used to confirm a logout) -----
     private final By loginHeading = By.xpath("//h1[normalize-space()='Welcome Back']");
 
     public AdmissionsPage(WebDriver driver) {
         super(driver);
     }
 
-    // ---------- admit ----------
 
     public AdmissionsPage fillAdmissionForm(String patientName, AdmissionData data) {
-        // The app refreshes the right-hand list for the patient selected there after every admission,
-        // so keep that selection in sync with the patient being admitted.
         selectByVisibleText(listPatientSelect, patientName);
         selectByVisibleText(formPatientSelect, patientName);
         type(wardInput, data.ward());
@@ -86,7 +80,6 @@ public class AdmissionsPage extends AdmissionsPageBase {
         return visible(wardInput).getDomProperty("value");
     }
 
-    // ---------- list / discharge ----------
 
     public AdmissionsPage loadAdmissionsFor(String patientName) {
         selectByVisibleText(listPatientSelect, patientName);
@@ -131,7 +124,6 @@ public class AdmissionsPage extends AdmissionsPageBase {
         return isPresentNow(dischargeButton);
     }
 
-    // ---------- after logout ----------
 
     public boolean isLoginScreenDisplayed() {
         return isVisibleWithin(loginHeading, 10);

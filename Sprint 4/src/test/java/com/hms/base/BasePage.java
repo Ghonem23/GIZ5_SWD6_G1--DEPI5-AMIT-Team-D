@@ -8,6 +8,9 @@ import org.openqa.selenium.support.ui.WebDriverWait;
 
 import java.time.Duration;
 
+/**
+ * Page Object encapsulating UI locators and user interactions for BasePage.
+ */
 public abstract class BasePage {
 
     protected final WebDriver driver;

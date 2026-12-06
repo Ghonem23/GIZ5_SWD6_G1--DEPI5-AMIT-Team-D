@@ -7,6 +7,9 @@ import com.hms.pages.DashboardPage;
 import org.testng.Assert;
 import org.testng.annotations.Test;
 
+/**
+ * Automated TestNG verification suite for LoginTest.
+ */
 public class LoginTest extends BaseTest {
 
     @Test

@@ -12,6 +12,9 @@ import java.time.LocalDateTime;
 import java.time.format.DateTimeFormatter;
 import java.util.UUID;
 
+/**
+ * Core framework component for ScreenshotUtils.
+ */
 public class ScreenshotUtils {
 
     public static String captureScreenshot(
