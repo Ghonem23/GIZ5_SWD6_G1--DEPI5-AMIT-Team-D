@@ -37,35 +37,17 @@ The QA strategy spans multiple testing layers to validate functional accuracy, s
 | **Language & Build** | Java 17, Apache Maven |
 | **UI Automation** | Selenium WebDriver, TestNG, Cucumber BDD, Page Object Model (POM) |
 | **API Testing** | Postman, Newman CLI, Swagger UI / OpenAPI |
-| **Performance Testing** | Apache JMeter |
+| **Performance Testing** | Apache JMeter 5.6.3 |
 | **Environment & Deployment** | Docker, Docker Compose, PostgreSQL 16 |
 | **Defect Tracking & Management** | Jira Software |
 | **Version Control & CI** | Git, GitHub |
 
 ---
 
-# Performance Testing — Hospital Management System (HMS)
+## ⚡ Performance & Load Testing (Apache JMeter)
+Concurrent load testing was executed against the containerized HMS REST API backend (`http://localhost:8080`) using **Apache JMeter 5.6.3** with **25 virtual users**, a **10-second ramp-up**, and **10 loops** (`1,255` total samples), incorporating dynamic JWT correlation (`$.data.accessToken`) from `POST /api/auth/login`.
 
-Load and performance validation for the Hospital Management System REST API backend using **Apache JMeter 5.6.3**.
-
-## Test Environment & Configuration
-* **Target Base URL:** `http://localhost:8080` (Docker containerized Spring Boot + PostgreSQL stack)
-* **Tooling:** Apache JMeter `5.6.3`
-* **Authentication Flow:** Dynamic JWT extraction via JSON Post-Processor (`$.data.accessToken`) from `POST /api/auth/login`, passed as a `Bearer` token in the `Authorization` header across all protected endpoints.
-* **Load Profile:**
-  * **Concurrent Virtual Users (Threads):** 25
-  * **Ramp-Up Period:** 10 seconds
-  * **Loop Count:** 10 iterations per user
-  * **Total Requests Executed:** 1,255 samples across 5 core endpoints
-
-## Endpoints Tested
-1. `POST /api/auth/login` — Admin authentication & JWT token generation
-2. `GET /api/patients` — Retrieve patient directory
-3. `GET /api/doctors` — Retrieve doctor directory
-4. `GET /api/appointments/patient/1` — Retrieve patient appointment records
-5. `GET /api/billing/invoices/patient/1` — Retrieve patient billing invoices
-
-## Load Test Results Summary
+### Load Test Results Summary
 
 | Sampler / Endpoint | # Samples | Average (ms) | Min (ms) | Max (ms) | Std. Dev. | Error % | Throughput |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
@@ -76,108 +58,11 @@ Load and performance validation for the Hospital Management System REST API back
 | **GET Patient Invoices** (`/api/billing/invoices/patient/1`) | 251 | 6 | 4 | 18 | 1.76 | 0.00% | 2.1/sec |
 | **TOTAL** | **1,255** | **22** | **4** | **112** | **32.17** | **0.00%** | **10.3/sec** |
 
-## Key Observations
-* **Zero Failures:** 100% success rate (`0.00%` error) across all 1,255 concurrent requests with no connection timeouts, HTTP `5xx` errors, or token expiration issues.
-* **Sub-10ms Read Latency:** Authenticated `GET` endpoints averaged `6–8 ms` with peak latencies remaining under `25 ms`.
-* **Authentication Overhead:** `POST /api/auth/login` averaged `86 ms` (max `112 ms`), reflecting expected password-hashing and JWT signing overhead under concurrent load.
-
-## Repository Artifacts
-* `HMS_Load_Test.jmx` — JMeter test plan with HTTP Request Defaults, JSON Extractor, and Bearer Header Managers
-* `load_results.jtl` — Raw execution sample log
-* `html_report/index.html` — Interactive Apache JMeter HTML Dashboard Report (APDEX, percentiles, response time & throughput charts)
-
-## How to Reproduce
-1. Start the HMS Docker containers (`hms-backend` listening on port `8080`).
-2. Run the test plan in non-GUI mode and generate the HTML dashboard:
-   ```bash
-   jmeter -n -t HMS_Load_Test.jmx -l load_results.jtl -e -o html_report
-
-- Open html_report/index.html in any web browser to inspect full percentile distributions and graphs.
-
-Two ready-to-paste Markdown templates are provided below: a dedicated `PerformanceTesting/README.md` focused purely on the JMeter load testing suite, and a section block you can drop directly into your main root `README.md`.
-
-### 1. Dedicated `PerformanceTesting/README.md`
-
-Save this inside `PerformanceTesting/README.md`:
-
-```markdown
-# Performance Testing — Hospital Management System (HMS)
-
-Load and performance validation for the Hospital Management System REST API backend using **Apache JMeter 5.6.3**.
-
-## Test Environment & Configuration
-* **Target Base URL:** `http://localhost:8080` (Docker containerized Spring Boot + PostgreSQL stack)
-* **Tooling:** Apache JMeter `5.6.3`
-* **Authentication Flow:** Dynamic JWT extraction via JSON Post-Processor (`$.data.accessToken`) from `POST /api/auth/login`, passed as a `Bearer` token in the `Authorization` header across all protected endpoints.
-* **Load Profile:**
-  * **Concurrent Virtual Users (Threads):** 25
-  * **Ramp-Up Period:** 10 seconds
-  * **Loop Count:** 10 iterations per user
-  * **Total Requests Executed:** 1,255 samples across 5 core endpoints
-
-## Endpoints Tested
-1. `POST /api/auth/login` — Admin authentication & JWT token generation
-2. `GET /api/patients` — Retrieve patient directory
-3. `GET /api/doctors` — Retrieve doctor directory
-4. `GET /api/appointments/patient/1` — Retrieve patient appointment records
-5. `GET /api/billing/invoices/patient/1` — Retrieve patient billing invoices
-
-## Load Test Results Summary
-
-| Sampler / Endpoint | # Samples | Average (ms) | Min (ms) | Max (ms) | Std. Dev. | Error % | Throughput |
-| :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| **POST Login** (`/api/auth/login`) | 251 | 86 | 70 | 112 | 8.10 | 0.00% | 2.1/sec |
-| **GET Patients** (`/api/patients`) | 251 | 6 | 4 | 16 | 1.77 | 0.00% | 2.1/sec |
-| **GET Doctors** (`/api/doctors`) | 251 | 6 | 4 | 20 | 1.84 | 0.00% | 2.1/sec |
-| **GET Patient Appointments** (`/api/appointments/patient/1`) | 251 | 8 | 5 | 24 | 2.35 | 0.00% | 2.1/sec |
-| **GET Patient Invoices** (`/api/billing/invoices/patient/1`) | 251 | 6 | 4 | 18 | 1.76 | 0.00% | 2.1/sec |
-| **TOTAL** | **1,255** | **22** | **4** | **112** | **32.17** | **0.00%** | **10.3/sec** |
-
-## Key Observations
-* **Zero Failures:** 100% success rate (`0.00%` error) across all 1,255 concurrent requests with no connection timeouts, HTTP `5xx` errors, or token expiration issues.
-* **Sub-10ms Read Latency:** Authenticated `GET` endpoints averaged `6–8 ms` with peak latencies remaining under `25 ms`.
-* **Authentication Overhead:** `POST /api/auth/login` averaged `86 ms` (max `112 ms`), reflecting expected password-hashing and JWT signing overhead under concurrent load.
-
-## Repository Artifacts
-* `HMS_Load_Test.jmx` — JMeter test plan with HTTP Request Defaults, JSON Extractor, and Bearer Header Managers
-* `load_results.jtl` — Raw execution sample log
-* `html_report/index.html` — Interactive Apache JMeter HTML Dashboard Report (APDEX, percentiles, response time & throughput charts)
-
-## How to Reproduce
-1. Start the HMS Docker containers (`hms-backend` listening on port `8080`).
-2. Run the test plan in non-GUI mode and generate the HTML dashboard:
-   ```bash
-   jmeter -n -t HMS_Load_Test.jmx -l load_results.jtl -e -o html_report
-
-```
-
-3. Open `html_report/index.html` in any web browser to inspect full percentile distributions and graphs.
-
-```
-
----
-
-### 2. Root `README.md` Section Block
-Paste this section into your main repository `README.md` alongside your API testing, UI testing, and bug report sections:
-
-```markdown
-## Performance Testing (Apache JMeter)
-
-Concurrent load testing was executed against the containerized HMS backend (`http://localhost:8080`) using **Apache JMeter 5.6.3** with **25 virtual users**, a **10-second ramp-up**, and **10 loops** (`1,255` total requests), incorporating dynamic JWT correlation (`$.data.accessToken`).
-
-| Endpoint | Samples | Avg (ms) | Min (ms) | Max (ms) | Error % | Throughput |
-| :--- | :---: | :---: | :---: | :---: | :---: | :---: |
-| `POST /api/auth/login` | 251 | 86 | 70 | 112 | 0.00% | 2.1/sec |
-| `GET /api/patients` | 251 | 6 | 4 | 16 | 0.00% | 2.1/sec |
-| `GET /api/doctors` | 251 | 6 | 4 | 20 | 0.00% | 2.1/sec |
-| `GET /api/appointments/patient/1` | 251 | 8 | 5 | 24 | 0.00% | 2.1/sec |
-| `GET /api/billing/invoices/patient/1` | 251 | 6 | 4 | 18 | 0.00% | 2.1/sec |
-| **TOTAL** | **1,255** | **22** | **4** | **112** | **0.00%** | **10.3/sec** |
-
-* **Result:** Passed with `0.00%` error rate, `22 ms` overall average response time, and `10.3 req/sec` aggregate throughput.
-* **Deliverables:** Full test plan, raw `.jtl` logs, and the interactive HTML dashboard are located in [`PerformanceTesting/`](./PerformanceTesting/).
-
-```
+### Key Observations
+- **Zero Failures:** 100% success rate (`0.00%` error) across all 1,255 concurrent requests with no connection timeouts, HTTP `5xx` errors, or token expiration issues.
+- **Sub-10ms Read Latency:** Authenticated `GET` endpoints averaged `6–8 ms` with peak latencies remaining under `25 ms`.
+- **Authentication Overhead:** `POST /api/auth/login` averaged `86 ms` (max `112 ms`), reflecting expected password-hashing and JWT signing overhead under concurrent load.
+- **Deliverables:** The JMeter test plan (`HMS_Load_Test.jmx`), raw sample logs (`load_results.jtl`), and interactive HTML dashboard (`html_report/index.html`) are available in [`PerformanceTesting/`](./PerformanceTesting/).
 
 ---
 
@@ -202,29 +87,7 @@ Sprint 4/
     └── resources/
         ├── config.properties
         └── features/         # 01_AuthenticationAndNavigation through 06_Appointments (23 scenarios)
-
 ```
-
----
-
-## 📅 Project Milestones & Execution Schedule
-
-| Phase | Activity | Duration | Deliverables |
-| :---: | :--- | :---: | :--- |
-| **Phase 1** | Environment Setup & Requirements Analysis | 2 Days | Environment Baseline, Requirements Matrix |
-| **Phase 2** | Manual Testing & Test Case Design | 10 Days | Manual Test Suites, Bug Reports |
-| **Phase 3** | API Testing (Postman & Newman) | 7 Days | Postman Collections, Newman CLI Reports |
-| **Phase 4** | UI Test Automation (POM & BDD) | 14 Days | Selenium/TestNG/Cucumber Framework, BDD Feature Files |
-| **Phase 5** | Performance & Load Testing | 7 Days | JMeter Test Plans (`.jmx`), Summary Report |
-| **Phase 6** | CI/CD Pipeline & Tool Integration | 3 Days | Jenkinsfile Pipeline, Traceability Matrix |
-| **Phase 7** | System Regression & Retesting | 3 Days | Retest Execution Logs, Final Defect Report |
-| **Phase 8** | Document Integration & Final Submission | 2 Days | Integrated Test Plan PDF & Project Package |
-
----
-
-## 👥 Author & QA Lead
-
-- **Ahmed Hussein** — QA Engineer & Team Lead (Test Strategy, Automation Architecture, API & UI Automation, Performance Testing, Integration)*
 
 ---
 
@@ -234,7 +97,7 @@ Sprint 4/
 - Java 17 (JDK) & Apache Maven installed
 - Node.js & npm
 - Docker Desktop (for backend/frontend/PostgreSQL stack)
-- Apache JMeter & Postman / Newman CLI
+- Apache JMeter 5.6.3 & Postman / Newman CLI
 
 ### 1. Clone the Repository
 ```bash
@@ -275,14 +138,37 @@ mvn clean test
 ```bash
 newman run collections/HMS_API_Collection.json -e environments/HMS_Local_Env.json -r cli,html
 ```
-## 📄 Documentation & Reports
-Test deliverables—including test plans, Jira defect logs, JMeter execution summaries, and Cucumber HTML/JSON execution reports (Sprint 4/target/cucumber-reports)—are organized across the respective sprint folders in this repository.
+
+### 4. Execute Performance Tests via Apache JMeter CLI
+```bash
+cd PerformanceTesting
+jmeter -n -t HMS_Load_Test.jmx -l load_results.jtl -e -o html_report
+```
+
+## 📅 Project Milestones & Execution Schedule
+
+| Phase | Activity | Duration | Deliverables |
+| :---: | :--- | :---: | :--- |
+| **Phase 1** | Environment Setup & Requirements Analysis | 2 Days | Environment Baseline, Requirements Matrix |
+| **Phase 2** | Manual Testing & Test Case Design | 10 Days | Manual Test Suites, Bug Reports |
+| **Phase 3** | API Testing (Postman & Newman) | 7 Days | Postman Collections, Newman CLI Reports |
+| **Phase 4** | UI Test Automation (POM & BDD) | 14 Days | Selenium/TestNG/Cucumber Framework, BDD Feature Files |
+| **Phase 5** | Performance & Load Testing | 7 Days | JMeter Test Plans (`.jmx`), Summary Report |
+| **Phase 6** | CI/CD Pipeline & Tool Integration | 3 Days | Jenkinsfile Pipeline, Traceability Matrix |
+| **Phase 7** | System Regression & Retesting | 3 Days | Retest Execution Logs, Final Defect Report |
+| **Phase 8** | Document Integration & Final Submission | 2 Days | Integrated Test Plan PDF & Project Package |
+
 ---
 
-### How to Apply and Push This `README.md`
+## 👥 Author & QA Lead
 
-```bat
-git add "Sprint 4/README.md"
-git commit -m "Update README with Sprint 4 architecture and remove former team members"
-git push origin main
-```
+- **Ahmed Hussein** — QA Engineer & Team Lead (Test Strategy, Automation Architecture, API & UI Automation, Performance Testing, Integration)*
+
+---
+
+## 📄 Documentation & Reports
+Test deliverables—including test plans, Jira defect logs, JMeter HTML execution reports (PerformanceTesting/html_report/), and Cucumber HTML/JSON execution reports (Sprint 4/target/cucumber-reports/)—are organized across the respective folders in this repository.
+
+---
+
+
